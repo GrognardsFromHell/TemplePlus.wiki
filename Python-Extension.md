@@ -1,5 +1,9 @@
 ## PyObjHandle
 Refers to a Python class of objects dubbed "PyObjHandle". These are used for things like game characters and static objects.
+
+PyObjHandle is based on a generic PyObject. Its specifications are defined at `0x102CF3B8`.
+
+
 ### Creating New Properties
 To do so, you need to edit the function `pyObjHandleType_getAttrNew`. 
 
