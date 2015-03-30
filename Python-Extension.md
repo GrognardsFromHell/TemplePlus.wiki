@@ -1,7 +1,7 @@
 ## PyObjHandle
 Refers to a Python class of objects dubbed "PyObjHandle". These are used for things like game characters and static objects.
 
-PyObjHandle is based on a generic PyObject. Its specifications are defined at `0x102CF3B8`.
+PyObjHandle is based on a generic PyObject. Its specifications are defined in the DLL at `0x102CF3B8`. TemplePlus alters these definitions in order to extend the Python functionality.
 
 
 ### Creating New Properties
