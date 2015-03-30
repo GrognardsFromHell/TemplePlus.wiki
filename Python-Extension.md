@@ -17,8 +17,8 @@ There is actually not a lot of difference between methods and properties. The co
 
 Example:<br>
 `obj.location` returns a PyLong object. This is not a function.<br>
-`obj.move` returns a PyCFunction object.<br>
-`obj.move()` simply executes that function!
+`obj.destroy` returns a PyCFunction object.<br>
+`obj.destroy()` simply executes that function!
 
 To create new python methods, you need to add an entry to the struct
 
