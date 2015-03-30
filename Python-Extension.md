@@ -1,4 +1,7 @@
-To create a new Python property (or function), you need to insert a new entry inside the function `pyObjHandleType_getAttrNew`. 
+## PyObjHandle
+Refers to a Python class of objects dubbed "PyObjHandle". These are used for things like game characters and static objects.
+### Creating New Properties
+To do so, you need to edit the function `pyObjHandleType_getAttrNew`. 
 
 `name` is the attribute name which the python looks up. Example: <br>
 `obj.map` will run this function (`pyObjHandleType_getAttrNew`) with input `name = 'map'`.<br>
