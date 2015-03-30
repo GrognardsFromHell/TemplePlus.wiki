@@ -7,9 +7,18 @@ The specifications of PyObjHandle are defined in the DLL at `0x102CF3B8`. Temple
 ### Creating New Properties
 To do so, you need to edit the function `pyObjHandleType_getAttrNew`. 
 
-`name` is the attribute name which the python looks up. Example: <br>
+`name` is the attribute name which the python looks up. Example: <br><br>
 `obj.map` will run this function (`pyObjHandleType_getAttrNew`) with input `name = 'map'`.<br>
 It is then up to you to do whatever you want with that - you can return a value, or you can return a method (function).
+
+### Creating New Methods
+
+There is actually not a lot of difference between methods and properties. The concept is very similar: you look up a property (e.g. `obj.move`), but instead of returning something like a PyInt or PyString, it returns a PyCFunction object. This function can then be executed. So it's really just up to you to return a function.
+
+Example:<br>
+`obj.location` returns a PyLong object. This is not a function.<br>
+`obj.move` returns a PyCFunction object.<br>
+`obj.move()` simply executes that function!
 
 To create new python methods, you need to add an entry to the struct
 
