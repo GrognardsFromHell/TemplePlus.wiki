@@ -9,7 +9,7 @@
 9. [ ] inspire_courage_fix.txt
 10. [ ] movement_speed_fixes.txt
 11. [ ] multicaster_sorcerer_spellcount_fix.txt
-12. [ ] NPC_usePotion_AoO_fix.txt
+12. [x] NPC_usePotion_AoO_fix.txt
 13. [ ] partypool_crash_fix.txt
 14. [ ] PersistentData_mod.txt
 15. [ ] portrait_fix.txt
