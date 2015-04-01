@@ -5,7 +5,7 @@
 5. [x] D20STDF_fix.txt
 6. [x] dwarven_waraxe_fix.txt (seems legit (relative jumps only) but keep an eye on it neverthelss)
 7. [ ] hazelnutMonksBeltDllChanges(v10).txt
-8. [ ] heavy_armor_prof_fix.txt
+8. [x] heavy_armor_prof_fix.txt
 9. [ ] inspire_courage_fix.txt
 10. [ ] movement_speed_fixes.txt
 11. [ ] multicaster_sorcerer_spellcount_fix.txt
