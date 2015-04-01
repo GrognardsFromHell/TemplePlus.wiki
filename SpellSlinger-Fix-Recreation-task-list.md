@@ -1,1 +1,1 @@
--[ ] bonus_spells_fix.txt
+- [ ] bonus_spells_fix.txt
