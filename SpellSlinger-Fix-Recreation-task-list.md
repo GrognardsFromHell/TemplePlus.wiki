@@ -2,7 +2,7 @@
 2. [x] breakfree_on_entanglement.txt (just NOPd a relative jump)
 3. [x] caravan_encounter_fix.txt (just data changes)
 4. [ ] crafting_fixes.txt
-5. [ ] D20STDF_fix.txt
+5. [x] D20STDF_fix.txt
 6. [ ] dwarven_waraxe_fix.txt
 7. [ ] hazelnutMonksBeltDllChanges(v10).txt
 8. [ ] heavy_armor_prof_fix.txt
