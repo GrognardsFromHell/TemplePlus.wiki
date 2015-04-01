@@ -16,7 +16,7 @@
 16. [ ] rep_fallen_paladin.txt
 17. [ ] rgr_fav_enemy_fix.txt
 18. [ ] rgr_pal_classSpellList_fix.txt
-19. [ ] rogue_feat_fix.txt
+19. [x] rogue_feat_fix.txt
 20. [ ] sp125_discern_lies_fix.txt
 21. [ ] sp404_righteous_might_fix.txt
 22. [ ] spontaneous_casting_cleric_fix.txt
