@@ -3,7 +3,7 @@
 3. [x] caravan_encounter_fix.txt (just data changes)
 4. [ ] crafting_fixes.txt
 5. [x] D20STDF_fix.txt
-6. [ ] dwarven_waraxe_fix.txt
+6. [x] dwarven_waraxe_fix.txt (seems legit (relative jumps only) but keep an eye on it neverthelss)
 7. [ ] hazelnutMonksBeltDllChanges(v10).txt
 8. [ ] heavy_armor_prof_fix.txt
 9. [ ] inspire_courage_fix.txt
