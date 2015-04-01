@@ -1,1 +1,1 @@
-- [ ] @Shais2304 bonus_spells_fix.txt
+- [ ] <del>asd</del> bonus_spells_fix.txt
