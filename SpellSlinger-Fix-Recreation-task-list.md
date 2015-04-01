@@ -1,5 +1,5 @@
 - [ ] 1. bonus_spells_fix.txt
-- [x] 1. breakfree_on_entanglement.txt (it was just NOP'd code)
+- [x] 2. breakfree_on_entanglement.txt (it was just NOP'd code)
 - [ ] caravan_encounter_fix.txt
 - [ ] crafting_fixes.txt
 - [ ] D20STDF_fix.txt
