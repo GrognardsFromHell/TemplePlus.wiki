@@ -11,7 +11,7 @@
 11. [ ] multicaster_sorcerer_spellcount_fix.txt
 12. [x] NPC_usePotion_AoO_fix.txt
 13. [ ] partypool_crash_fix.txt
-14. [ ] PersistentData_mod.txt
+14. [x] PersistentData_mod.txt
 15. [ ] portrait_fix.txt
 16. [x] rep_fallen_paladin.txt
 17. [x] rgr_fav_enemy_fix.txt
