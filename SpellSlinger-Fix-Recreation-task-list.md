@@ -22,3 +22,6 @@
 22. [ ] spontaneous_casting_cleric_fix.txt
 23. [ ] spontaneous_casting_druid_fix.txt
 24. [ ] worldmap_enhancement.txt
+
+My Animal Companion mod suffers the same issue actually, damnit :P
+25. [ ] Animal Companion mod
