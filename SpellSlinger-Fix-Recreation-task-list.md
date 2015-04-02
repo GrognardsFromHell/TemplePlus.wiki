@@ -23,6 +23,10 @@
 23. [ ] spontaneous_casting_druid_fix.txt
 24. [ ] worldmap_enhancement.txt
 
-My Animal Companion mod suffers the same issue actually, damnit ><
+My Animal Companion mod suffers the same issue actually, damnit >< <br>Or does it? I used the write() method to write an absolute address to my array - should it be ok?
 
 25. [ ] Animal Companion mod
+
+
+Crash logs:
+Crashed when rebasing image when loading Scripts system
