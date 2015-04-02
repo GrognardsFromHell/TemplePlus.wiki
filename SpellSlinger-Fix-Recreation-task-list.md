@@ -27,7 +27,3 @@ My Animal Companion mod suffers the same issue actually, damnit >< <br>Or does i
 
 25. [ ] Animal Companion mod
 
-
-Crash logs:
-Crashed when rebasing image when loading Scripts system<br>
-Unhandled exception at 0x02A56626 (temple.dll) in TemplePlus.exe: 0xC0000005: Access violation writing location 0x103073B8.
