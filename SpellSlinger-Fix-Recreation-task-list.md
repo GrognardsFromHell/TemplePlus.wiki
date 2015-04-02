@@ -21,7 +21,7 @@
 21. [ ] sp404_righteous_might_fix.txt
 22. [x] spontaneous_casting_cleric_fix.txt
 23. [x] spontaneous_casting_druid_fix.txt
-24. [ ] worldmap_enhancement.txt
+24. [ ] worldmap_enhancement.txt @shartte
 
 My Animal Companion mod suffers the same issue actually, damnit >< <br>Or does it? I used the write() method to write an absolute address to my array - should it be ok?
 
