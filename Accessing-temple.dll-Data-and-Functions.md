@@ -1,4 +1,4 @@
-This is supposed to be a short guide on how to properly access global data items and functions from temple.dll properly using the infrastructure provided by TemplePlus.
+This is a short guide on how to properly access global data items and functions from temple.dll using the infrastructure provided by TemplePlus.
 
 Imagine for example the following structure that has been identified in temple.dll as a global variable:
 ```c
