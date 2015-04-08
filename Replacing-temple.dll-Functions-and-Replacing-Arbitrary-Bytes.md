@@ -35,6 +35,7 @@ void apply() override {
     writeHex(0x10079FEE, "90 90 90 90 90"); // print debug message
 }
 ```
+
 ## Replace a Function
 
 If you identified a function you want to rewrite in C/C++ without having to redirect all calls to it one-by-one, you can use the `replaceFunction` method to automatically write a redirection call into the function in question. This is accomplished using the excellent [MinHook](https://github.com/TsudaKageyu/minhook) library.
