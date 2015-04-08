@@ -51,6 +51,8 @@ void apply() override {
 }
 ```
 
+The method will automatically rebase the given memory address to the correct temple.dll offset. It returns a callable function pointer to the original method after it replaces the start of it at the given address with a call to the given hook function.
+
 ## Unprotect Memory
 
 This is an advanced technique you'll only need if the base class methods are not enough to implement your fix and you need dirty pointer magic to manipulate temple.dll directly.
