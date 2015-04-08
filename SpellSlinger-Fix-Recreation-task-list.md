@@ -1,6 +1,6 @@
 Addresses<br> affected|  Description                                      | Status
 ---------|----------------------------------------------------------------|---------
-|||SpellSlinger Stuff
+SpellSlinger Stuff|||
 0x00000000 - 0x00000000 |bonus_spells_fix.txt                     |
 0x00000000 - 0x00000000 |breakfree_on_entanglement.txt (NOP insert)  |
 0x00000000 - 0x00000000 |caravan_encounter_fix.txt  (data changes) |
