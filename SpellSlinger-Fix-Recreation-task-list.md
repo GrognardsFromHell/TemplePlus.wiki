@@ -1,8 +1,7 @@
-Issue # | Descr. | status
-------|------- |-------
-asd|fds|fds
+Issue # | Descr.                   | Addresses affected |status
+------  |--------------------      |------------        |-----
+1.      | bonus_spells_fix.txt     |                    |[ ] 
 
-1. [ ] bonus_spells_fix.txt
 2. [x] breakfree_on_entanglement.txt (just NOPd a relative jump)
 3. [x] caravan_encounter_fix.txt (just data changes)
 4. [ ] crafting_fixes.txt
