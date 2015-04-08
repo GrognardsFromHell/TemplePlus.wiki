@@ -1,7 +1,7 @@
 Issue # | Descr.                   | Addresses affected |Status
 -----   |--------------------      |------------        |---------------
 1.      | bonus_spells_fix.txt     |                    | 
-2.      | breakfree_on_entanglement.txt     |                    | 
+1.      | breakfree_on_entanglement.txt     |                    | 
 
 
 - [x]  (just NOPd a relative jump) 
