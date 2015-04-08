@@ -1,4 +1,5 @@
-|------- |
+Issue # | Descr. | status
+------|------- |-------
 asd|fds|fds
 
 1. [ ] bonus_spells_fix.txt
