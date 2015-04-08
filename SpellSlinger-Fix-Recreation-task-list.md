@@ -1,10 +1,10 @@
 Issue # | Descr.                   | Addresses affected |Status
 -----   |--------------------      |------------        |---------------
-1.      | bonus_spells_fix.txt     |                    | - [ ] as
 1.      | bonus_spells_fix.txt     |                    | 
+2.      | breakfree_on_entanglement.txt     |                    | 
 
-- [ ] s
-- [x] breakfree_on_entanglement.txt (just NOPd a relative jump) 
+
+- [x]  (just NOPd a relative jump) 
 2. [x] breakfree_on_entanglement.txt (just NOPd a relative jump)
 3. [x] caravan_encounter_fix.txt (just data changes)
 4. [ ] crafting_fixes.txt
