@@ -1,7 +1,6 @@
 Addresses affected|  Descr.                                       | Status
 ------------------------|-----------------------------------------|---------
 0x00000000 - 0x00000000 |bonus_spells_fix.txt                     |
-
 0x00000000 - 0x00000000 |breakfree_on_entanglement.txt (NOP insert)  |
 0x00000000 - 0x00000000 |caravan_encounter_fix.txt  (data changes) |
 0x00000000 - 0x00000000 |crafting_fixes.txt  |
