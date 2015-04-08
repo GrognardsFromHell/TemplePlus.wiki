@@ -1,16 +1,35 @@
-Issue # | Descr.                   | Addresses affected |Status
------   |--------------------      |------------        |---------------
-1.      | bonus_spells_fix.txt     |                    | 
-1.      | breakfree_on_entanglement.txt     |                    | 
-
-
-- [x]  (just NOPd a relative jump) 
-2. [x] breakfree_on_entanglement.txt (just NOPd a relative jump)
-3. [x] caravan_encounter_fix.txt (just data changes)
-4. [ ] crafting_fixes.txt
-5. [x] D20STDF_fix.txt
-6. [x] dwarven_waraxe_fix.txt (seems legit (relative jumps only) but keep an eye on it neverthelss)
-7. [ ] hazelnutMonksBeltDllChanges(v10).txt
+Addresses affected|  Descr.                                       | Status
+------------------------|-----------------------------------------|---------
+0x00000000 - 0x00000000 |bonus_spells_fix.txt                     |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+0x00000000 - 0x00000000 |  |
+breakfree_on_entanglement.txt     |                    | jus NOP a relative jump
+caravan_encounter_fix.txt | | just data changes
+crafting_fixes.txt | |
+D20STDF_fix.txt | |
+dwarven_waraxe_fix.txt | |
+hazelnutMonksBeltDllChanges(v10).txt | |
 8. [x] heavy_armor_prof_fix.txt
 9. [ ] inspire_courage_fix.txt
 10. [ ] movement_speed_fixes.txt
