@@ -24,6 +24,17 @@ By instantiating it on the last line, this fix will be automatically applied by 
 
 Within the apply function, you can use the helper functions provided by the `TempleFix` base class to manipulate temple.dll in memory.
 
+## Write Arbitrary Bytes
+
+To enable fixes that have to write some raw binary data into the temple.dll address space `writeHex` is provided as a convenience function.
+
+The following example replaces a debug message function call with noops at a specific address:
+
+```c
+void apply() override {
+    writeHex(0x10079FEE, "90 90 90 90 90"); // print debug message
+}
+```
 ## Replace a Function
 
 If you identified a function you want to rewrite in C/C++ without having to redirect all calls to it one-by-one, you can use the `replaceFunction` method to automatically write a redirection call into the function in question. This is accomplished using the excellent [MinHook](https://github.com/TsudaKageyu/minhook) library.
