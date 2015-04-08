@@ -1,4 +1,4 @@
-Addresses affected|  Descr.                                       | Status
+Addresses<br> affected|  Descr.                                       | Status
 ---------|-----------------------------------------|---------
 0x00000000 - 0x00000000 |bonus_spells_fix.txt                     |
 0x00000000 - 0x00000000 |breakfree_on_entanglement.txt (NOP insert)  |
