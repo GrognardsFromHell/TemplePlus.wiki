@@ -1,6 +1,6 @@
-Issue # | Descr.                   | Addresses affected |status
------   |--------------------      |------------        |-----
-1.      | bonus_spells_fix.txt     |                    | - [ ] j<br>
+Issue # | Descr.                   | Addresses affected |Status
+-----   |--------------------      |------------        |---------------
+1.      | bonus_spells_fix.txt     |                    | - [ ] as
 1.      | bonus_spells_fix.txt     |                    | 
 
 - [ ] s
