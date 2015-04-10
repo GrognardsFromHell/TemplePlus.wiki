@@ -1,4 +1,3 @@
 Welcome to the TemplePlus wiki!
 
-I killed Iuz in three rounds 
-and all I got was this lousy T-shirt
+You will find here documentation of the hooking system at your disposal. If you have any questions, don't hesitate to ask on [the forum](http://www.co8.org/forum/forumdisplay.php?f=72)!
