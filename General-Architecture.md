@@ -37,3 +37,5 @@ TIG encompasses the following subsystems:
 22. font (font rendering)
 23. console (the console window)
 24. loadscreen (generic loading screens)
+
+Since TIG is designed as a game independent library and even resides in its own static library (according to the build log that leaked in one of the patches), each subsystem only has a ``load`` and ``unload`` function and is loaded even before the actual game data has been made available. The only data file it relies on is `tig.dat`.
