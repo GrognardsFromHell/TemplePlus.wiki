@@ -51,4 +51,9 @@ See [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/t
 
 The `<value>` is contextual to the feat prereq code. <br>
 e.g. if the feat code is MinCasterLevel (-2) then the value specified is the required minimum caster level. <br>
-For feats set the value at 1, and for the special codes it's not always relevant, check out the _FeatPrereqsCheck  function in [feats.cpp](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/feat.cpp#L1045).
+
+For the special codes the value isn't always relevant; check out the _FeatPrereqsCheck function in [feats.cpp](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/feat.cpp#L1045) for more info.
+
+Still have to add support for prerequisite definitions that correspond to new feats, which you'll probably want for creating new general feats (i.e. ones that are not part of a class list of feats).
+
+## 2. Create a PythonModifier to handle the actual effect
