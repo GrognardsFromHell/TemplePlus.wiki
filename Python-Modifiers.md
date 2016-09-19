@@ -4,7 +4,7 @@ Background:<br>
  [Conditions list pt. 2](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-List-Pt2-(spell-effects))
 
 Event Type and Event Key enums:<br>
-tpdata/templeplus/lib/templeplus/constants.py
+See [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py)
 
 Relevant C file:<br>
 https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_dispatcher.cpp
