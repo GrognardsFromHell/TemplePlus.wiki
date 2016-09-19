@@ -3,6 +3,7 @@ To override Temple+ files with your own modified files, use the overrides\ folde
 
 The folder is equivalent to the data folder in terms of path.
 
-For example, if you want to replace a file from scr\tpModifiers, you should create the following structure:
+For example, if you want to replace a file from `scr\tpModifiers` or `rules\char_class`, you should create the following structure:
 
     <ToEE Folder>\overrides\scr\tpModifiers\<filename>
+    <ToEE Folder>\overrides\rules\char_class\<filename>
