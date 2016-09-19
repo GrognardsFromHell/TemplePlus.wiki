@@ -7,7 +7,7 @@ The format is
     name: <feat name>
     flags: <flags>
     prereqs: <code> <value> <code> <value> ... <code> <value>
-    description: <description; must be one line; use vertical tab character if you need line breaks ( 0xB in hex, see the help.tab file for example) >
+    description: <description shown in the Character UI info box; must be one line; use vertical tab character if you need line breaks ( 0xB in hex, see the help.tab file for example) >
     prereq descr: <short prerequisitive description>
 
 The **feat name** will be used as an ID for the feat as well.
@@ -58,7 +58,7 @@ Still have to add support for prerequisite definitions that correspond to new fe
 
 ## 2. Create a PythonModifier to handle the actual effect
 
-This is a topic of its own, covered here.
+This is a topic of its own, covered [here](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers).
 
 To link a Modifier to the feat use the PythonModifier method `.MapToFeat("<FEAT NAME>")`<br>
 Where `<FEAT NAME>` must be the same as the feat name in the .txt file.<br>
