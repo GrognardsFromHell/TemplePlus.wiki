@@ -31,12 +31,15 @@ Or, just check out the CPP file:<br>
 ## EventObjD20Query
 Used for d20_query calls.
 
-* return_val - integer return value
+* return_val - integer return value for the d20_query. 
 * data1 - generic piece of data. Can be a C++ pointer to another object.
 * data2 - second generic piece of data
 * get_spell_packet() - Used for CasterLevelMod events to get a SpellPacket from the data1 field
 
 ## EventObjD20Signal
+* data1 - generic piece of data. Can be a C++ pointer to another object (such as D20Action).
+* data2 - second generic piece of data
+* return_val - integer return value. Not really used as a return value, but you can manipulate it nonetheless for communicating with other callbacks.
 
 ## EventObjBonusList
 
