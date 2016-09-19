@@ -7,7 +7,9 @@ To add a callback hook to a Python Modifier, use the `.AddHook` class method. Ex
     tripBite = PythonModifier("Tripping Bite", 0)
     tripBite.AddHook(ET_OnDealingDamage2, EK_NONE, OnDamage2, ())
 
-For now you should just extract it and learn by example :) Starts with pymod_example.py, and check out the Modifier definitions for the various Classes.
+For a full list of Event Types and Keys, check out [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py).
+
+For now you should just extract tpgamefiles.dat and learn by example :) Starts with pymod_example.py, and check out the Modifier definitions for the various Classes.
 
 
 ## Extending Existing Modifiers
@@ -21,8 +23,7 @@ This should be done with care however, since sometimes ToEE references its hardc
 
 ***
 
-Event Type and Event Key enums:<br>
-See [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py)
+
 
 Relevant C file:<br>
 [python_dispatcher.cpp](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_dispatcher.cpp)
