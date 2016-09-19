@@ -14,12 +14,12 @@ Before getting started with Python Modifiers, **please thoroughly review the ToE
 
 ## Files
 
-The Python Modifier files distributed with Temple+ are located inside the file tpdata\tpgamefiles.dat. <br>
+The Python Modifier files distributed with Temple+ are located inside the file `tpdata\tpgamefiles.dat.` <br>
 After extracting it, go to scr\tpModifiers.
 
 For adding custom or edited Python Modifier files, you can place them in the ToEE overrides folder - i.e.
 
-<ToEE folder>\overrides\scr\tpModifiers 
+    <ToEE folder>\overrides\scr\tpModifiers 
 
 and they will be automatically registered.
 
