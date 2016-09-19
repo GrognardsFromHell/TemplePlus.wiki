@@ -13,3 +13,4 @@ Temple+ exposes many previously hardcoded systems to the Python script layer.
 
 The relevant sections for the Python-level modder are:<br>
 * [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers)
+* [Making New Feats](https://github.com/GrognardsFromHell/TemplePlus/wiki/Making-New-Feats)
