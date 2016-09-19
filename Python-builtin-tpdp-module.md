@@ -29,6 +29,12 @@ Or, just check out the CPP file:<br>
 # Event Objects
 
 ## EventObjD20Query
+Used for d20_query calls.
+
+* return_val - integer return value
+* data1 - generic piece of data. Can be a C++ pointer to another object.
+* data2 - second generic piece of data
+* get_spell_packet() - Used for CasterLevelMod events to get a SpellPacket from the data1 field
 
 ## EventObjD20Signal
 
@@ -46,6 +52,7 @@ Or, just check out the CPP file:<br>
 Used for getting the critter's attack dice
 
 ## EventObjD20Action
+Used for D20 Action Checks/Performance events and obtaining number of attacks (base/bonus/natural)
 
 ## EventObjTurnBasedStatus
 
@@ -55,6 +62,7 @@ Used for getting the critter's attack dice
 Used for retrieving spell caster specs. New for Temple+!
 
 ## EventObjTooltip
+Tooltip event for mouse-overed objects.
 
 ## EventObjEffectTooltip
 Used creating status effect indicators in the party portrait row and their associated tooltips.
@@ -65,11 +73,13 @@ Used for Object Events (triggered by entering/leaveing AoE)
 ## EventObjModifier
 
 ## EventObjDispelCheck
+Dispel Check Event
 
 ## EventObjImmunityTrigger
 Used for triggering the immunity handling query
 
 ## EventObjMoveSpeed
+Used for getting move speed, and also for model size scaling with Temple+.
 
 ## EventObjGetAbilityLoss
 Used for Ability Loss status
