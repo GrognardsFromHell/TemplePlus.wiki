@@ -1,4 +1,4 @@
-Python Modifiers are python objects used to expose ToEE's [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) and to create new **Modifiers** (a.k.a Conditions). 
+**Python Modifiers** are python objects used to expose ToEE's [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) and to create new Modifiers (a.k.a Conditions). 
 
 **Please review the above topic since the concepts are identical.**
 
