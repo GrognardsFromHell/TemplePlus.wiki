@@ -7,7 +7,7 @@
 The Python Modifier files are currently located inside the file tpdata\tpgamefiles.dat. <br>
 After extracting it, go to scr\tpModifiers.
 
-In the future you will be able to add files to the ToEE scr\tpModifiers folder and they will be automatically registered. Right now they need to be manually added to the __init.py file inside that folder.
+In the future you will be able to add files to the ToEE scr\tpModifiers folder and they will be automatically registered. Right now they need to be manually added to the __init.py file inside that folder in order to register them on game start.
 
 
 ## Defining Python Modifiers
