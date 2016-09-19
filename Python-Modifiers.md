@@ -16,7 +16,15 @@ Example usage:
     
     pmEx = PythonModifier("PyMod Example", 0) # creates and registers a Modifier with 0 args; prevents duplicates by default!
 
-The Python Modifiers are located in scr\tpModifiers inside tpgamefiles.dat.
+The first argument is the Modifier Name - this is used as a key in ToEE's hashtable of Modifiers.
+The second argument is the number of Arguments the Modifier has.
+A third optional modifier is whether to add the PreventDuplicate hook, which prevents more than one instance of the Modifier on any given game object. By default it is set to true.
+
+
+***
+
+
+The Python Modifier files are located in scr\tpModifiers inside tpgamefiles.dat.
 
 To add a callback hook to a Python Modifier, use the `.AddHook` class method. Example usage:
 
