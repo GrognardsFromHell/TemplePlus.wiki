@@ -14,7 +14,7 @@ Example usage:
     from templeplus.pymod import PythonModifier
     import tpdp
     
-    pmEx = PythonModifier("PyMod Example", 0) # creates and registers a condition with 0 args; prevents duplicates!
+    pmEx = PythonModifier("PyMod Example", 0) # creates and registers a Modifier with 0 args; prevents duplicates by default!
 
 The Python Modifiers are located in scr\tpModifiers inside tpgamefiles.dat.
 
