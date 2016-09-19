@@ -11,6 +11,14 @@ For a full list of Event Types and Keys, check out [constants.py](https://github
 
 For now you should just extract tpgamefiles.dat and learn by example :) Starts with pymod_example.py, and check out the Modifier definitions for the various Classes.
 
+## Python Queries & Signals
+
+Temple+ allows you to define new Query and Signal Events via a string key.
+
+For example, you can add a hook that corresponds to d20_query("Sneak Attack Dice") by adding the following:
+
+    classSpecObj.AddHook(ET_OnD20PythonQuery, "Sneak Attack Dice", AssassinSneakAttackDice, ())
+
 
 ## Extending Existing Modifiers
 You can also extending existing modifiers, such as the vanilla Classes. The relevant class method is `.ExtendExisting("<name>")`. For example:
