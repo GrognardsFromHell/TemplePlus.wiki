@@ -64,5 +64,6 @@ To link a Modifier to the feat use the PythonModifier method `.MapToFeat("<FEAT 
 Where `<FEAT NAME>` must be the same as the feat name in the .txt file.<br>
 
 Example:<br>
+
     death_attack_feat = PythonModifier("Death Attack Feat", 3)
     death_attack_feat.MapToFeat("Death Attack")
