@@ -9,6 +9,7 @@ For example, if you want to replace a file from `scr\tpModifiers` or `rules\char
     <ToEE Folder>\overrides\rules\char_class\<filename>
 
 ## Python-level modding
-Temple+ exposes many previously hardcoded systems to the Python script layer.<br>
-The relevant sections for the Python modder are:<br>
+Temple+ exposes many previously hardcoded systems to the Python script layer.
+
+The relevant sections for the Python-level modder are:<br>
 * [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers)
