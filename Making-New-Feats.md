@@ -22,6 +22,11 @@ The ones relevant for common usage are:<br>
 
 Example: <br>
 Let's say we want the flags <br>
-`FPF_CAN_GAIN_MULTIPLE_TIMES, FPF_RACE_AUTOMATIC and FPF_MULTI_SELECT_ITEM`
+`FPF_CAN_GAIN_MULTIPLE_TIMES, FPF_CLASS_AUTOMATIC and FPF_MULTI_SELECT_ITEM`
 The hex number is then <br>
 `0x1 | 0x8 | 0x100 = 0x109 = 265`
+
+Making general Multiselect feats (a la Weapon Focus) is not yet supported. I want to generalize it as well since the current method is very shitty (you have to create a feat entry for each and every item).
+
+The **prereqs** field is more interesting, this is where the prerequisites for the feat are listed.<br>
+Prerequisite definitions come in pairs of <code> <value>, where the codes are either:
