@@ -73,6 +73,28 @@ For a full list of Event Types and Keys, check out [constants.py](https://github
 
 It's highly recommend to just extract tpgamefiles.dat and learn by example :) <br>Start with pymod_example.py, and check out the Modifier definitions for the various Classes.
 
+## tpdp built-in module
+
+Temple+ introduces a new built-in python module called [tpdp](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module) (short for Temple+ Dispatcher). 
+
+This module exposes all the Event Objects are exposed to the Python layer, as well as many useful ToEE data types (Classes) such as:
+
+* BonusList
+* AttackPacket
+* DamagePacket
+* D20Action
+* RadialMenuEntry (and its subclasses, RadialMenuEntryAction, RadialMenuEntryToggle and RadialMenuEntryParent)
+* and many more...
+
+These data types appear as fields in the various Event Objects. You can instantiate new objects via `tpdp.<Class Name>()`.
+
+E.g. for Radial Menu entries, you'll often see code of the sort:
+
+    radial_entry = tpdp.RadialMenuEntryAction("text", D20A_xxx, x, "TAG_xxxx") # instantiates a new RadialMenuEntryAction object
+    radial_entry.add_child_to_standard(attachee, tpdp.RadialMenuStandardNode.Class) # copies it to attachee's radial menu
+
+
+
 ## New Python Queries & Signals
 
 Temple+ allows you to define new Query and Signal Events via a string key.
