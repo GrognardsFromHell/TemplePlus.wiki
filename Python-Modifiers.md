@@ -44,8 +44,18 @@ The PythonModifier Constructor generally takes three arguments:
 Whenever you instantiate a PythonModifier, it automatically registers it in ToEE's table of Modifiers. It will replace any previously existing Modifiers, so you can overwrite vanilla modifiers if you wish. 
 
 ## Adding Callback Hooks
-To add a callback hook to a Python Modifier, use the `.AddHook` class method. Example usage:
+To add a callback hook to a Python Modifier, use the `.AddHook` class method. 
 
+Example usage:
+
+
+	def OnDamage2(attachee, args, evt_obj):
+		target = evt_obj.attack_packet.target
+		if (target != OBJ_HANDLE_NULL):
+			if (target.d20_query(Q_Prone) == 0 and attachee.trip_check(target)):
+				target.fall_down()
+				target.condition_add("Prone")
+				target.float_mesfile_line( 'mes\\combat.mes', 104, 1 ) # Tripped!
     tripBite = PythonModifier("Tripping Bite", 0)
     tripBite.AddHook(ET_OnDealingDamage2, EK_NONE, OnDamage2, ())
 
