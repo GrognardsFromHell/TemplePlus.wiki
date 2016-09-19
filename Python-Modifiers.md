@@ -1,5 +1,8 @@
 **Python Modifiers** are python objects used in Temple+ to expose ToEE's [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) and to create new Modifiers (a.k.a Conditions). 
 
+Those familiar with ToEE scripting know their use from scripts:<br>
+    zuggtmoy.condition_add_with_args( "Invisible", 0, 0 )
+
 **Please thoroughly review the above topic since the concepts are identical.**
 
 ## Files
