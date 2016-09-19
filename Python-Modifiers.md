@@ -70,7 +70,7 @@ The relevant methods are `args.get_arg(n)`   and  `args.set_arg(n, value)`
 For a full list of Event Types and Keys, check out [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py).
 
 
-It's highly recommend to just extract tpgamefiles.dat and learn by example :) Starts with pymod_example.py, and check out the Modifier definitions for the various Classes.
+It's highly recommend to just extract tpgamefiles.dat and learn by example :) <br>Start with pymod_example.py, and check out the Modifier definitions for the various Classes.
 
 ## New Python Queries & Signals
 
