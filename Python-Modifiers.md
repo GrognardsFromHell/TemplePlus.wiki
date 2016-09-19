@@ -1,9 +1,16 @@
 **Python Modifiers** are python objects used in Temple+ to expose ToEE's [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) and to create new Modifiers (a.k.a Conditions). 
 
-Those familiar with ToEE scripting know their use from scripts:<br>
+Those familiar with ToEE scripting know the use of Modifiers/Conditions from scripts:
+
     zuggtmoy.condition_add_with_args( "Invisible", 0, 0 )
 
-**Please thoroughly review the above topic since the concepts are identical.**
+And the Property fields in protos.tab, such as `UseableItem`.
+
+Python Modifiers allow you to create brand new effects for either of the above. 
+
+In addition, Feats and Classes also make use of Modifiers for many of their actual effects, such as the level of Save values from classes, as well as Radial Menu entries which trigger game actions.
+
+Before getting started with Python Modifiers, **please thoroughly review the ToEE [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) since the concepts are identical.**
 
 ## Files
 
