@@ -2,6 +2,10 @@ Python Modifiers are python objects used to expose ToEE's [Dispatcher System](ht
 
 **Please review the above topic since the concepts are identical.**
 
+
+***
+
+
 The Python Modifiers are located in scr\tpModifiers inside tpgamefiles.dat.
 
 To add a callback hook to a Python Modifier, use the `.AddHook` class method. Example usage:
