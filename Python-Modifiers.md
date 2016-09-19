@@ -8,7 +8,7 @@ Likewise, the Property fields in protos.tab, such as `UseableItem`, also refer t
 
 Python Modifiers allow you to create brand new effects for either of the above. 
 
-In addition, Feats and Classes also make use of Modifiers for many of their actual effects, such as the level of Save values from classes, as well as Radial Menu entries which trigger game actions.
+In addition, Feats and Classes also make use of Modifiers for many of their actual effects, such as Save/BAB values, special Class / Feat bonuses, and even defining the Radial Menu entries which in turn trigger game actions.
 
 Before getting started with Python Modifiers, **please thoroughly review the ToEE [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) since the concepts are identical.**
 
