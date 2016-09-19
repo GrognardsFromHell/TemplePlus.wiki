@@ -39,7 +39,7 @@ The PythonModifier Constructor generally takes three arguments:
 
 1. The first argument is the Modifier Name - this is used as a key in ToEE's hashtable of Modifiers.<br>
 1. The second argument is the number of Arguments the Modifier has.<br>
-1. A third optional modifier is whether to add the PreventDuplicate hook, which prevents more than one instance of the Modifier on any given game object. By default it is set to true.
+1. A third optional modifier is whether to add the PreventDuplicate hook, which prevents more than one instance of the Modifier on any given game object. <br>The default value is set to true, and most of the time you won't even see it specified.
 
 Whenever you instantiate a PythonModifier, it automatically registers it in ToEE's table of Modifiers. It will replace any previously existing Modifiers, so you can overwrite vanilla modifiers if you wish. 
 
