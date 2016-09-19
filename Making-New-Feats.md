@@ -37,5 +37,8 @@ feat_dodge, the number is 1000 + 24 ; see [constants.py](https://github.com/Grog
 * One of the following special codes:
 
 
+
+
+
 	featReqCodeMinCasterLevel = -2,
 	featReqCodeTurnUndeadRelated = -3,
