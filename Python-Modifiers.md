@@ -20,18 +20,20 @@ A third optional modifier is whether to add the PreventDuplicate hook, which pre
 
 Whenever you instantiate a PythonModifier, it automatically registers it in ToEE's table of Modifiers. It will replace any previously existing Modifiers, so you can overwrite vanilla modifiers if you wish. 
 
-
-## Files
-
-
-The Python Modifier files are located in scr\tpModifiers inside tpgamefiles.dat.
-
+## Adding Callback Hooks
 To add a callback hook to a Python Modifier, use the `.AddHook` class method. Example usage:
 
     tripBite = PythonModifier("Tripping Bite", 0)
     tripBite.AddHook(ET_OnDealingDamage2, EK_NONE, OnDamage2, ())
 
 For a full list of Event Types and Keys, check out [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py).
+
+
+## Files
+
+
+The Python Modifier files are located in scr\tpModifiers inside tpgamefiles.dat.
+
 
 For now you should just extract tpgamefiles.dat and learn by example :) Starts with pymod_example.py, and check out the Modifier definitions for the various Classes.
 
