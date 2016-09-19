@@ -60,7 +60,7 @@ Still have to add support for prerequisite definitions that correspond to new fe
 
 This is a topic of its own, covered [here](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers).
 
-To link a Modifier to the feat use the PythonModifier method `.MapToFeat("<FEAT NAME>")`<br>
+To link a Modifier to the feat, use the PythonModifier method `.MapToFeat("<FEAT NAME>")`<br>
 Where `<FEAT NAME>` must be the same as the feat name in the .txt file.<br>
 
 Example:<br>
