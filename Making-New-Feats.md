@@ -10,9 +10,9 @@ The format is
     description: <description; must be one line; use vertical tab character if you need line breaks ( 0xB in hex, see the help.tab file for example) >
     prereq descr: <short prerequisitive description>
 
-The feat name will be used as an ID for the feat as well.
+The **feat name** will be used as an ID for the feat as well.
 
-The flags field is a number representing a bitfield. The full list of flags can be found [here](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/feat.h#L9)
+The **flags **field is a number representing a bitfield. The full list of flags can be found [here](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/feat.h#L9)
 
 You have to choose the relevant flag values, OR them, and input the resultant number in decimal. 
 The ones relevant for common usage are:<br>
