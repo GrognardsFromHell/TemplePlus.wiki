@@ -73,7 +73,7 @@ For a full list of Event Types and Keys, check out [constants.py](https://github
 
 It's highly recommend to just extract tpgamefiles.dat and learn by example :) <br>Start with pymod_example.py, and check out the Modifier definitions for the various Classes.
 
-## tpdp built-in module
+## Data types and the tpdp built-in module
 
 Temple+ introduces a new built-in python module called [tpdp](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module) (short for Temple+ Dispatcher). 
 
