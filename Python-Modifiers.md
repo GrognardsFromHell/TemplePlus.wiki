@@ -14,9 +14,11 @@ Example usage:
     
     pmEx = PythonModifier("PyMod Example", 0) # creates and registers a Modifier with 0 args; prevents duplicates by default!
 
-The first argument is the Modifier Name - this is used as a key in ToEE's hashtable of Modifiers.
-The second argument is the number of Arguments the Modifier has.
+The first argument is the Modifier Name - this is used as a key in ToEE's hashtable of Modifiers.<br>
+The second argument is the number of Arguments the Modifier has.<br>
 A third optional modifier is whether to add the PreventDuplicate hook, which prevents more than one instance of the Modifier on any given game object. By default it is set to true.
+
+Whenever you instantiate a PythonModifier, it automatically registers it in ToEE's table of Modifiers. It will replace any previously existing Modifiers, so you can overwrite vanilla modifiers if you wish. You can also extend them instead - see further below.
 
 
 ***
