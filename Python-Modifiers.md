@@ -11,7 +11,7 @@ For a full list of Event Types and Keys, check out [constants.py](https://github
 
 For now you should just extract tpgamefiles.dat and learn by example :) Starts with pymod_example.py, and check out the Modifier definitions for the various Classes.
 
-## Python Queries & Signals
+## New Python Queries & Signals
 
 Temple+ allows you to define new Query and Signal Events via a string key.
 
