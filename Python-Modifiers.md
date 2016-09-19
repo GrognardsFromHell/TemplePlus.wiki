@@ -2,8 +2,12 @@ Python Modifiers are python objects used to expose ToEE's [Dispatcher System](ht
 
 The Python Modifiers are located in scr\tpModifiers inside tpgamefiles.dat.
 
+For now you should just extract it and learn by example :) Starts with pymod_example.py, and check out the Modifier definitions for the various Classes.
 
 
+## Extending Existing Modifiers
+You can also extending existing modifiers, such as the vanilla Classes.
+This should be done with care however, since in some cases ToEE references its hardcoded modifiers by address. Consult the Temple+ crew if in doubt :)
 
 ***
 
