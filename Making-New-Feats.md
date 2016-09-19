@@ -35,6 +35,6 @@ Prerequisite definitions come in pairs of <code> <value>, where the codes are ei
 feat_dodge, the number is 1000 + 24 ; see [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py) for the list of feat enums.
 
 * One of the following special codes
-
-	featReqCodeMinCasterLevel = -2
-	featReqCodeTurnUndeadRelated = -3
+> 
+> 	featReqCodeMinCasterLevel = -2
+> 	featReqCodeTurnUndeadRelated = -3
