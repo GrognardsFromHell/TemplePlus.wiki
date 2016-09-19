@@ -3,8 +3,6 @@
 **Please thoroughly review the above topic since the concepts are identical.**
 
 
-***
-
 ## Defining Python Modifiers
 
 You define a Python Modifier by instantiating a PythonModifier object.
