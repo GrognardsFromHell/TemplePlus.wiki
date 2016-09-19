@@ -1,3 +1,5 @@
+Python Modifiers are python objects used to expose the Dispatcher / Condition system.
+
 Background:<br>
  [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System)<br>
  [Conditions list pt. 1](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List))<br>
