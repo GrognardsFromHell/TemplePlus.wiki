@@ -49,15 +49,22 @@ To add a callback hook to a Python Modifier, use the `.AddHook` class method.
 Example usage:
 
 
-	def OnDamage2(attachee, args, evt_obj):
+	def OnDamage2(attachee, args, evt_obj): # this callback makes your target fall down after taking damage (i.e. on a successful hit, in the damage post-processing stage)
 		target = evt_obj.attack_packet.target
 		if (target != OBJ_HANDLE_NULL):
 			if (target.d20_query(Q_Prone) == 0 and attachee.trip_check(target)):
 				target.fall_down()
 				target.condition_add("Prone")
 				target.float_mesfile_line( 'mes\\combat.mes', 104, 1 ) # Tripped!
+	
     tripBite = PythonModifier("Tripping Bite", 0)
     tripBite.AddHook(ET_OnDealingDamage2, EK_NONE, OnDamage2, ())
+
+As you can see, the PythonModifier callbacks have three inputs:
+1. attachee - this is the game object (PyObjHandle object) to which the Modifier is applied. It's the same as what you're used to from the ToEE san_ scripts and such. <br>Note that for item effects, this actually refers to the **_item Wielder_**.
+1. args - an object that allows you to access and modify the Condition Node arguments.<br>
+`args.get_arg(n)`   and  `args.set_arg(n, value)`
+1. evt_obj - The Event Object.
 
 For a full list of Event Types and Keys, check out [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py).
 
