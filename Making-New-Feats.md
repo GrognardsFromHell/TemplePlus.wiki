@@ -57,3 +57,12 @@ For the special codes the value isn't always relevant; check out the _FeatPrereq
 Still have to add support for prerequisite definitions that correspond to new feats, which you'll probably want for creating new general feats (i.e. ones that are not part of a class list of feats).
 
 ## 2. Create a PythonModifier to handle the actual effect
+
+This is a topic of its own, covered here.
+
+To link a Modifier to the feat use the PythonModifier method `.MapToFeat("<FEAT NAME>")`<br>
+Where `<FEAT NAME>` must be the same as the feat name in the .txt file.<br>
+
+Example:<br>
+    death_attack_feat = PythonModifier("Death Attack Feat", 3)
+    death_attack_feat.MapToFeat("Death Attack")
