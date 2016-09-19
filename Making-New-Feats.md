@@ -38,10 +38,3 @@ feat_dodge, the number is 1000 + 24 ; see [constants.py](https://github.com/Grog
 
     featReqCodeMinCasterLevel = -2,
     featReqCodeTurnUndeadRelated = -3,
-    featReqCodeWeaponFeat = -4,
-    featReqCodeEvasionRelated = -5,
-    featReqCodeFastMovement = -6,
-    featReqCodeUncannyDodgeRelated = -7,
-    featReqCodeMinArcaneCasterLevel = -8,
-    featReqCodeAnimalCompanion = -9,
-    featReqCodeCrossbowFeat = -10
