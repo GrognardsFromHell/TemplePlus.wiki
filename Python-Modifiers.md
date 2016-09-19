@@ -61,6 +61,7 @@ Example usage:
     tripBite.AddHook(ET_OnDealingDamage2, EK_NONE, OnDamage2, ())
 
 As you can see, the PythonModifier callbacks have three inputs:
+
 1. attachee - this is the game object (PyObjHandle object) to which the Modifier is applied. It's the same as what you're used to from the ToEE san_ scripts and such. <br>Note that for item effects, this actually refers to the **_item Wielder_**.
 1. args - an object that allows you to access and modify the Condition Node arguments.<br>
 `args.get_arg(n)`   and  `args.set_arg(n, value)`
