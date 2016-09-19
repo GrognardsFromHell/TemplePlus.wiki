@@ -1,4 +1,6 @@
-Python Modifiers are python objects used to expose ToEE's [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) and to create new **Modifiers** (a.k.a Conditions). Please review this topic since the concepts are identical.
+Python Modifiers are python objects used to expose ToEE's [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) and to create new **Modifiers** (a.k.a Conditions). 
+
+**Please review the above topic since the concepts are identical.**
 
 The Python Modifiers are located in scr\tpModifiers inside tpgamefiles.dat.
 
