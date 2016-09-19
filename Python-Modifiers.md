@@ -12,7 +12,7 @@ You can also extending existing modifiers, such as the vanilla Classes. The rele
     classSpecExtender.ExtendExisting("Cleric")
     classSpecExtender.AddHook(...)
 
-This should be done with care however, since in some cases ToEE references its hardcoded modifiers by address. Consult the Temple+ crew if in doubt :)
+This should be done with care however, since sometimes ToEE references its hardcoded modifiers by address, which can cause a conflict with the above method. Consult the Temple+ crew if in doubt :)
 
 ***
 
