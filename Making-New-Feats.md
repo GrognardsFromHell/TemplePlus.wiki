@@ -34,4 +34,13 @@ Prerequisite definitions come in pairs of <code> <value>, where the codes are ei
 * A number between 1000-1999 which represents a feat enum via <br>`feat_enum = value-1000`  <br>e.g. if you want
 feat_dodge, the number is 1000 + 24 ; see [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py) for the list of feat enums.
 
-* One of the following special codes:
+* One of the following special codes:<br>
+    featReqCodeMinCasterLevel = -2,
+    featReqCodeTurnUndeadRelated = -3,
+    featReqCodeWeaponFeat = -4,
+    featReqCodeEvasionRelated = -5,
+    featReqCodeFastMovement = -6,
+    featReqCodeUncannyDodgeRelated = -7,
+    featReqCodeMinArcaneCasterLevel = -8,
+    featReqCodeAnimalCompanion = -9,
+    featReqCodeCrossbowFeat = -10
