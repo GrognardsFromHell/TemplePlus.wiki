@@ -2,6 +2,10 @@
 
 **Please thoroughly review the above topic since the concepts are identical.**
 
+## Files
+
+The Python Modifier files are located in scr\tpModifiers inside tpgamefiles.dat.
+
 
 ## Defining Python Modifiers
 
@@ -28,14 +32,6 @@ To add a callback hook to a Python Modifier, use the `.AddHook` class method. Ex
 
 For a full list of Event Types and Keys, check out [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py).
 
-
-## Files
-
-
-The Python Modifier files are located in scr\tpModifiers inside tpgamefiles.dat.
-
-
-For now you should just extract tpgamefiles.dat and learn by example :) Starts with pymod_example.py, and check out the Modifier definitions for the various Classes.
 
 ## New Python Queries & Signals
 
