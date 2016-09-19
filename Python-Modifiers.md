@@ -6,7 +6,7 @@ For now you should just extract it and learn by example :) Starts with pymod_exa
 
 
 ## Extending Existing Modifiers
-You can also extending existing modifiers, such as the vanilla Classes. The relevant method is .ExtendExisting("<name>"). For example:
+You can also extending existing modifiers, such as the vanilla Classes. The relevant class method is `.ExtendExisting("<name>")`. For example:
 
     classSpecExtender = PythonModifier()
     classSpecExtender.ExtendExisting("Cleric")
