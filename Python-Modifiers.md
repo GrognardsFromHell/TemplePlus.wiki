@@ -1,4 +1,4 @@
-Python Modifiers are python objects used to expose the Dispatcher / Condition system.
+Python Modifiers are python objects used to expose ToEE's [Dispatcher](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System).
 
 Background:<br>
  [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System)<br>
