@@ -86,7 +86,9 @@ This module exposes all the Event Objects are exposed to the Python layer, as we
 * RadialMenuEntry (and its subclasses, RadialMenuEntryAction, RadialMenuEntryToggle and RadialMenuEntryParent)
 * and many more...
 
-These data types appear as fields in the various Event Objects. You can instantiate new objects via `tpdp.<Class Name>()`.
+These data types appear as fields in the various Event Objects. See [tpdp](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module) (short for Temple+ Dispatcher) for more details.
+
+You can instantiate new objects via `tpdp.<Class Name>()`.
 
 E.g. for Radial Menu entries, you'll often see code of the sort:
 
