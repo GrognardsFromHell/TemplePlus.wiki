@@ -32,6 +32,6 @@ The **prereqs** field is more interesting - this is where the prerequisites for 
 Prerequisite definitions come in pairs of <code> <value>, where the codes are either:
 * A stat_X enum (e.g. stat_strength, stat_level_fighter, stat_attack_bonus for minimum BAB)
 * A number between 1000-1999 which represents a feat enum via feat_enum = value-1000  (e.g. if you want
-feat_dodge, the number is 1000 + 24 ; see constants.py inside tpdata\templeplus\lib\templeplus for the list of feat enums)
+feat_dodge, the number is 1000 + 24 ; see [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py) for the list of feat enums)
 
 * One of the following special codes:
