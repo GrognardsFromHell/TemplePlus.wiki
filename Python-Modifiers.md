@@ -58,7 +58,7 @@ This should be done with care however, since sometimes ToEE references its hardc
 
 ***
 
-## tpdp built-in python module
+# tpdp built-in python module
 
 The **tpdp** module is a new Temple+ builtin module used for exposing many ToEE data types. You can see the contents by typing in the game console
 
