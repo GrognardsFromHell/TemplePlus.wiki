@@ -21,7 +21,7 @@ The ones relevant for common usage are:<br>
 * FPF_RACE_AUTOMATIC - in the future, if/when new races are added ;)
 
 Example: <br>
-Let's say we want the flags 
+Let's say we want the flags <br>
 `FPF_CAN_GAIN_MULTIPLE_TIMES, FPF_RACE_AUTOMATIC and FPF_MULTI_SELECT_ITEM`
-The hex number is then 
+The hex number is then <br>
 `0x1 | 0x8 | 0x100 = 0x109 = 265`
