@@ -58,7 +58,12 @@ This should be done with care however, since sometimes ToEE references its hardc
 
 ***
 
+## tpdp built-in python module
 
+The **tpdp** module is a new Temple+ builtin module used for exposing many ToEE data types. You can see the contents by typing in the game console
 
-Relevant C file:<br>
+    import tpdp
+    dir(tpdp)
+
+Or, just check out the CPP file:<br>
 [python_dispatcher.cpp](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_dispatcher.cpp)
