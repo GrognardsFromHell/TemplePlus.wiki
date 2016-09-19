@@ -1,4 +1,5 @@
-Making a new feat has two parts:
+Making a new feat has two parts:<br>
+bd
 
 ## 1. Create a formatted .txt entry under rules\feats
 The format is
