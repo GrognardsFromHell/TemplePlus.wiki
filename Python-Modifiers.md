@@ -63,9 +63,9 @@ Example usage:
 As you can see, the PythonModifier callbacks have three inputs:
 
 1. attachee - this is the game object (PyObjHandle object) to which the Modifier is applied. It's the same as what you're used to from the ToEE san_ scripts and such. <br>Note that for item effects, this actually refers to the **_item Wielder_**.
-1. args - an object that allows you to access and modify the Condition Node arguments.<br>
+1. args - an object that allows you to access and modify the [Condition Node arguments](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System#condition-arguments).<br>
 `args.get_arg(n)`   and  `args.set_arg(n, value)`
-1. evt_obj - The Event Object.
+1. evt_obj - The [Event Object](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System#event-object)t.
 
 For a full list of Event Types and Keys, check out [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py).
 
