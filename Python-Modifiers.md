@@ -1,10 +1,20 @@
-**Python Modifiers** are python objects used to expose ToEE's [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) and to create new Modifiers (a.k.a Conditions). 
+**Python Modifiers** are python objects used in Temple+ to expose ToEE's [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) and to create new Modifiers (a.k.a Conditions). 
 
-**Please review the above topic since the concepts are identical.**
+**Please thoroughly review the above topic since the concepts are identical.**
 
 
 ***
 
+## Defining Python Modifiers
+
+You define a Python Modifier by instantiating a PythonModifier object.
+
+Example usage:
+
+    from templeplus.pymod import PythonModifier
+    import tpdp
+    
+    pmEx = PythonModifier("PyMod Example", 0) # creates and registers a condition with 0 args; prevents duplicates!
 
 The Python Modifiers are located in scr\tpModifiers inside tpgamefiles.dat.
 
