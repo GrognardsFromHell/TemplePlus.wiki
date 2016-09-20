@@ -51,7 +51,7 @@ It takes 4 arguments:
 
 1. EventType - The Event Type to which it'll respond.
 1. EventKey - the subtype of event. If EK_NONE is used, it will respond to any type of Key!
-1. Callback Function - A Python function that handles the event and the Event Object
+1. Callback Function - A Python function that handles the event and the Event Object.
 1. Parameter Tuple - To be used like the Data1/Data2 fields in the Conditions. Useful for recycling generic parametric Callbacks.
 
 Example usage:
@@ -68,6 +68,14 @@ Example usage:
     tripBite = PythonModifier("Tripping Bite", 0)
     tripBite.AddHook(ET_OnDealingDamage2, EK_NONE, OnDamage2, ())
 
+### Event Types and Keys
+Event Types (ET_xxx and EK_xxx) are integers defined in [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py). You can technically specify any integer if you want to create new ones, but it is not recommended for the sake of compatibility with other modifications.
+
+Event Keys can also be specified as strings, and the engine will convert them to a hashcode.
+
+It's also possible to request new Event Types and to hook them into the engine - this is done in the C++ layer of the code.
+
+### Callback
 As you can see, the PythonModifier callbacks have three inputs:
 
 1. attachee - this is the game object (PyObjHandle object) to which the Modifier is applied. It's the same as what you're used to from the ToEE san_ scripts and such. <br>Note that for item effects, this actually refers to the **_item Wielder_**.
@@ -75,7 +83,6 @@ As you can see, the PythonModifier callbacks have three inputs:
 The relevant methods are `args.get_arg(n)`   and  `args.set_arg(n, value)`
 1. evt_obj - The [Event Object](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System#event-object).
 
-For a full list of Event Types and Keys, check out [constants.py](https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdata/templeplus/lib/templeplus/constants.py).
 
 
 It's highly recommend to just extract tpgamefiles.dat and learn by example :) <br>Start with pymod_example.py, and check out the Modifier definitions for the various Classes.
