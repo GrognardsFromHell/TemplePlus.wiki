@@ -47,6 +47,13 @@ Whenever you instantiate a PythonModifier, it automatically registers it in ToEE
 ## Adding Callback Hooks
 To add a callback hook to a Python Modifier, use the `.AddHook` class method. 
 
+It takes 4 arguments:
+
+1. EventType - The Event Type to which it'll respond.
+1. EventKey - the subtype of event. If EK_NONE is used, it will respond to any type of Key!
+1. Callback Function - A Python function that handles the event and the Event Object
+1. Parameter Tuple - To be used like the Data1/Data2 fields in the Conditions. Useful for recycling generic parametric Callbacks.
+
 Example usage:
 
 
