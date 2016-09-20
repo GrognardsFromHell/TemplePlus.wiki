@@ -5,7 +5,7 @@ Those familiar with ToEE scripting know the use of Modifiers/Conditions from scr
 
     zuggtmoy.condition_add_with_args( "Invisible", 0, 0 )
 
-Likewise, the Property fields in protos.tab, such as `UseableItem`, also refer to Modifiers.
+Likewise, the Property fields in protos.tab, which include item properties such as `UseableItem`, also refer to Modifiers.
 
 Python Modifiers allow you to create brand new effects for either of the above. 
 
