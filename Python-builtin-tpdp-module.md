@@ -18,6 +18,14 @@ Or, just check out the CPP file:<br>
 
 ## DamagePacket
 
+### Members:
+1. bonus_list
+1. flags
+1. attack_power (See D20DAP_ flags)
+1. critical_multiplier (integer; 1 by default, gets increased by various things)
+### Methods:
+add_dice(dice, damType, damageMesLine)
+
 ## SpellEntry
 
 ## SpellPacket
