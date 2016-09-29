@@ -61,6 +61,14 @@ add_dice(dice, damType, damageMesLine)
 
 # Event Objects
 
+## EventArgs
+This is the "args" in the various callbacks. The class name is a bit of a misnomer - this is mostly used for exposing the Modifier args.
+
+Methods
+* get_arg(n) - gets the value of modifier arg n
+* set_arg(n, value) - sets the value of modifier arg n
+* condition_remove() - removes the modifier
+
 ## EventObjD20Query
 Used for d20_query calls.
 
