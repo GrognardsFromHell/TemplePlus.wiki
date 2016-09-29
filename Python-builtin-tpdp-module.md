@@ -16,13 +16,23 @@ Or, just check out the CPP file:<br>
 
 ## AttackPacket
 
+### Members:
+* target (PyObjHandle)
+* attacker (PyObjHandle)
+
+### Methods:
+* get_flags() (gets the D20CAF flags)
+* set_flags(flags) (sets the D20CAF flags)
+* get_weapon_used() (returns PyObjHandle of the weapon used in this attack)
+* is_offhand_attack()
+
 ## DamagePacket
 
 ### Members:
-1. bonus_list
-1. flags
-1. attack_power (See D20DAP_ flags)
-1. critical_multiplier (integer; 1 by default, gets increased by various things)
+* bonus_list
+* flags
+* attack_power (See D20DAP_ flags)
+* critical_multiplier (integer; 1 by default, gets increased by various things)
 
 ### Methods:
 add_dice(dice, damType, damageMesLine)
