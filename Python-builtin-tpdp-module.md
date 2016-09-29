@@ -90,7 +90,7 @@ Used for d20_query calls.
 
 ## EventObjAttack
 
-Used in ET_OnToHitBonusBase and ET_OnToHitBonus2
+Used in ET_OnToHitBonusBase, ET_OnToHitBonus2, ET_OnGetAC and ET_OnGetAcModifierFromAttacker
 
 Members
 * bonus_list
