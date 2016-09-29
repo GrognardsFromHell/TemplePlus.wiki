@@ -14,6 +14,16 @@ Or, just check out the CPP file:<br>
 
 ## BonusList
 
+### Methods
+* add(value, bonus_type, mesline_num) - adds a bonus entry. Will show a line from bonus.mes in the roll breakdown.
+* add(value, bonus_type, text) - adds a bonus entry. Will show the specified text in the rolls breakdown.
+* add_from_feat(value, bonus_type, mesline_num, feat_enum) - adds a bonus entry. Specifies the feat as the case.
+* add_from_feat(value, bonus_type, mesline_num, feat_text_id) - adds a bonus entry. Specifies the feat as the case. (uses the string as feat ID - meant for use with the new Temple+ feats)
+* set_overall_cap(flags, new_cap_value, new_cap_type, mesline_num) - sets an overall cap for a bonus type (use 0 to cap all types)
+* get_sum()
+* add_zeroed(mesline_num) - adds a null bonus (used for indicating nullified bonuses, e.g. Dex bonus nulled from Flatfooted)
+* add_cap(bonus_type, cap_value, mesline_num) - adds a cap for a particular bonus type
+
 ## AttackPacket
 
 ### Members:
