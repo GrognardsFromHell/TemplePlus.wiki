@@ -55,6 +55,20 @@ add_dice(dice, damType, damageMesLine)
 
 ## D20Action
 
+Members
+* performer (PyObjHandle)
+* target (PyObjHandle)
+* spell_id
+* data1 (generic piece of data used for various things depending on context, action type etc.)
+* flags (see D20CAF_ flags)
+* path
+* action_type (see D20A_ constants)
+* loc
+* anim_id
+
+Methods:
+* query_can_be_affected_action_perform(obj) - can obj be affected by the action (returns 1 by default, can return 0 due to things like Sanctuary, Ethereality, etc)
+
 ## D20SpellData
 
 ## MetaMagicData
