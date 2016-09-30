@@ -122,7 +122,7 @@ Members
 * bonus_list
 * return_val
 * obj (PyObjHandle)
-* flags
+* flags<br>See [D20SavingThrowFlags](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/d20_defs.h#L221)
 
 ## EventObjAttack
 
