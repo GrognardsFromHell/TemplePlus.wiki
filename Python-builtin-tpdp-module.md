@@ -108,14 +108,14 @@ Used in ET_OnToHitBonusBase, ET_OnToHitBonus2, ET_OnGetAC and ET_OnGetAcModifier
 
 Members
 * bonus_list
-* attack_packet
+* [attack_packet](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module#attackpacket)
 
 ## EventObjDamage
 
 Used for adding damage dice and bonuses. Belongs to events ET_OnDealingDamage and ET_OnDealingDamage2.
 
 Members
-* attack_packet
+* [attack_packet](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module#attackpacket)
 * damage_packet
 
 ## EventObjGetAttackDice
