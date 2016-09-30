@@ -112,6 +112,12 @@ Members
 
 ## EventObjDamage
 
+Used for adding damage dice and bonuses. Belongs to events ET_OnDealingDamage and ET_OnDealingDamage2.
+
+Members
+* attack_packet
+* damage_packet
+
 ## EventObjGetAttackDice
 Used for getting the critter's attack dice
 
