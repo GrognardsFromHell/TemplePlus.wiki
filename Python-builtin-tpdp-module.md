@@ -141,10 +141,15 @@ Tooltip event for mouse-overed objects.
 Used creating status effect indicators in the party portrait row and their associated tooltips.
 
 Methods
-* append(effect_type_id, spell_enum, text)<br>effect_type_id - up to 91 is for buffs, 92 thru 167 is for ailments, and the rest are for status effects (icons inside the portrait)<br>spell_enum - use -2 for non-spells<br>text - freeform text
+* `append(effect_type_id, spell_enum, text)`<br>effect_type_id - up to 91 is for buffs, 92 thru 167 is for ailments, and the rest are for status effects (icons inside the portrait)<br>spell_enum - use -2 for non-spells<br>text - freeform text
 
 ## EventObjObjectEvent
 Used for Object Events (triggered by entering/leaveing AoE)
+
+Members
+* target (PyObjHandle) - the critter affected by the AoE (or departing it)
+* aoe_obj (PyObjHandle) - The origin of the AoE effect (often a spell object - proto 6400)
+* evt_id - event id
 
 ## EventObjModifier
 
