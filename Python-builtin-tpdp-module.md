@@ -15,14 +15,14 @@ Or, just check out the CPP file:<br>
 ## BonusList
 
 ### Methods
-* add(value, bonus_type, mesline_num) - adds a bonus entry. Will show a line from bonus.mes in the roll breakdown.
-* add(value, bonus_type, text) - adds a bonus entry. Will show the specified text in the rolls breakdown.
-* add_from_feat(value, bonus_type, mesline_num, feat_enum) - adds a bonus entry. Specifies the feat as the case.
-* add_from_feat(value, bonus_type, mesline_num, feat_text_id) - adds a bonus entry. Specifies the feat as the case. (uses the string as feat ID - meant for use with the new Temple+ feats)
-* set_overall_cap(flags, new_cap_value, new_cap_type, mesline_num) - sets an overall cap for a bonus type (use 0 to cap all types)
-* get_sum()
-* add_zeroed(mesline_num) - adds a null bonus (used for indicating nullified bonuses, e.g. Dex bonus nulled from Flatfooted)
-* add_cap(bonus_type, cap_value, mesline_num) - adds a cap for a particular bonus type
+* `add(value, bonus_type, mesline_num)` <br> adds a bonus entry. Will show a line from bonus.mes in the roll breakdown.
+* `add(value, bonus_type, text)` - adds a bonus entry. Will show the specified text in the rolls breakdown.
+* `add_from_feat(value, bonus_type, mesline_num, feat_enum)` <br> adds a bonus entry. Specifies the feat as the case.
+* `add_from_feat(value, bonus_type, mesline_num, feat_text_id)` <br> adds a bonus entry. Specifies the feat as the case. (uses the string as feat ID - meant for use with the new Temple+ feats)
+* `set_overall_cap(flags, new_cap_value, new_cap_type, mesline_num)` <br> sets an overall cap for a bonus type (use 0 to cap all types)
+* `get_sum()`
+* `add_zeroed(mesline_num)` <br>- adds a null bonus (used for indicating nullified bonuses, e.g. Dex bonus nulled from Flatfooted)
+* `add_cap(bonus_type, cap_value, mesline_num)` <br> adds a cap for a particular bonus type
 
 ## AttackPacket
 
@@ -31,10 +31,10 @@ Or, just check out the CPP file:<br>
 * attacker (PyObjHandle)
 
 ### Methods:
-* get_flags() (gets the D20CAF flags)
-* set_flags(flags) (sets the D20CAF flags)
-* get_weapon_used() (returns PyObjHandle of the weapon used in this attack)
-* is_offhand_attack()
+* `get_flags()` <br>gets the D20CAF flags
+* `set_flags(flags)` <br>sets the D20CAF flags
+* `get_weapon_used()` <br>returns PyObjHandle of the weapon used in this attack
+* `is_offhand_attack()`<br> Is this an offhand attack?
 
 ## DamagePacket
 
@@ -68,7 +68,7 @@ Members
 * anim_id
 
 Methods:
-* query_can_be_affected_action_perform(obj) - can obj be affected by the action (returns 1 by default, can return 0 due to things like Sanctuary, Ethereality, etc)
+* `query_can_be_affected_action_perform(obj)` <br> can obj be affected by the action (returns 1 by default, can return 0 due to things like Sanctuary, Ethereality, etc)
 
 ## D20SpellData
 
@@ -80,9 +80,9 @@ Methods:
 This is the "args" in the various callbacks. The class name is a bit of a misnomer - this is mostly used for exposing the Modifier args.
 
 Methods
-* get_arg(n) - gets the value of modifier arg n
-* set_arg(n, value) - sets the value of modifier arg n
-* condition_remove() - removes the modifier
+* `get_arg(n)` <br> gets the value of modifier arg n
+* `set_arg(n, value)` <br> sets the value of modifier arg n
+* `condition_remove()` <br> removes the modifier
 
 ## EventObjD20Query
 Used for d20_query calls.
