@@ -45,8 +45,8 @@ Or, just check out the CPP file:<br>
 * critical_multiplier (integer; 1 by default, gets increased by various things)
 
 ### Methods:
-* `add_dice(dice, damType, damageMesLine)<br>`
-`dice`dice is a PyDice object, create it via dice_new('XdY')
+* `add_dice(dice, damType, damageMesLine)`<br>
+`dice` is a PyDice object, create it via `dice_new('XdY')`
 
 ## SpellEntry
 
