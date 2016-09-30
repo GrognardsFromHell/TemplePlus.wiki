@@ -77,12 +77,14 @@ Methods:
 # Event Objects
 
 ## EventArgs
-This is the "args" in the various callbacks. The class name is a bit of a misnomer - this is mostly used for exposing the Modifier args.
+This is the "args" in the various callbacks. 
 
 Methods
 * `get_arg(n)` <br> gets the value of modifier arg n
 * `set_arg(n, value)` <br> sets the value of modifier arg n
 * `condition_remove()` <br> removes the modifier
+
+Note: The class name is a bit of a misnomer - this is mostly used for exposing the Modifier args.
 
 ## EventObjD20Query
 Used for d20_query calls.
