@@ -116,7 +116,7 @@ Used for adding damage dice and bonuses. Belongs to events ET_OnDealingDamage an
 
 Members
 * [attack_packet](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module#attackpacket)
-* damage_packet
+* [damage_packet](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module#damagepacket)
 
 ## EventObjGetAttackDice
 Used for getting the critter's attack dice
