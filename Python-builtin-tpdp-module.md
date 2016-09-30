@@ -16,7 +16,7 @@ Or, just check out the CPP file:<br>
 
 ### Methods
 * `add(value, bonus_type, mesline_num)` <br> adds a bonus entry. Will show a line from bonus.mes in the roll breakdown.
-* `add(value, bonus_type, text)` - adds a bonus entry. Will show the specified text in the rolls breakdown.
+* `add(value, bonus_type, text)` <br> adds a bonus entry. Will show the specified text in the rolls breakdown.
 * `add_from_feat(value, bonus_type, mesline_num, feat_enum)` <br> adds a bonus entry. Specifies the feat as the case.
 * `add_from_feat(value, bonus_type, mesline_num, feat_text_id)` <br> adds a bonus entry. Specifies the feat as the case. (uses the string as feat ID - meant for use with the new Temple+ feats)
 * `set_overall_cap(flags, new_cap_value, new_cap_type, mesline_num)` <br> sets an overall cap for a bonus type (use 0 to cap all types)
