@@ -45,7 +45,7 @@ Or, just check out the CPP file:<br>
 * critical_multiplier (integer; 1 by default, gets increased by various things)
 
 ### Methods:
-add_dice(dice, damType, damageMesLine)
+* add_dice(dice, damType, damageMesLine)
 
 ## SpellEntry
 
