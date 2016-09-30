@@ -101,9 +101,28 @@ Used for d20_query calls.
 
 ## EventObjBonusList
 
+Used for fetching ability score levels and cur/max HP
+
+Members
+* bonus_list
+* flags
+
 ## EventObjObjectBonus
 
+Used for Item Bonuses, initiative modifiers and others.
+
+Members
+* bonus_list
+* return_val
+
+
 ## EventObjSavingThrow
+
+Members
+* bonus_list
+* return_val
+* obj (PyObjHandle)
+* flags
 
 ## EventObjAttack
 
