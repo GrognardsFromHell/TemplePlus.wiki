@@ -1,5 +1,7 @@
 Indicators are the little graphic widgets denoting buffs, ailments and conditions in the party portrait row.
 
+![](https://github.com/GrognardsFromHell/DllDocumentation/blob/master/images/image.png)
+
 New indicator icons may be defined in Temple+ via formatted text file entries.
 
 The files should be placed in the folder `rules\indicators\`, and will be automatically parsed by the engine.
