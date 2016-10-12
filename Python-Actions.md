@@ -4,7 +4,7 @@ Temple+ enables creating new action definitions.
 
 This allows extending the [Action Sequence](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Action-Sequences) system of ToEE. Please review this topic as the basic concepts and inner workings of Actions are explained there.
 
-In addition, many of the internals are exposed via the new built-in Python module `tpactions`.
+In addition, many of the internals are exposed via the new built-in Python module `[tpactions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpactions-module)`.
 
 # Files
 
