@@ -105,7 +105,10 @@ The function `AddToSequence` is called in the [Add to Sequence stage](https://gi
 
 Currently performed via a Dispatch event ET_OnD20PythonActionCheck with event key equal to the action ID.
 
-See [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers) section.
+See:  
+[Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers)  
+[D20Action Event Object](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module#eventobjd20action)
+
 
 ## Action Perform callbacks
 
