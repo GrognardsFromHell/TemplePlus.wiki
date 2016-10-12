@@ -20,6 +20,13 @@ For example: `action02100_assn_study_target.py`
 
 # Action IDs
 
-The convention is that class-specific actions are based on the class enum, allowing for up to 100 actions per class.
+Action IDs are actually sub-IDs of a new action type, D20A_PYTHON_ACTION. They'll be used to look up the relevant file/entry from the d20_actions folder above.
+
+Much like Class enums, these have to be coordinated in advance. If you wish to create a new action for your mod, please inquire as to which range is available for use.
+
+
+
+## New Class-specific actions
+The convention for class-specific actions is to base them on the class enum, allowing for up to 100 actions per class.
 
 For example: The Assassin class enum is 21, hence all of its action IDs shall be in the range of 2100-2199.
