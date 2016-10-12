@@ -30,3 +30,6 @@ Much like Class enums, these have to be coordinated in advance. If you wish to c
 The convention for class-specific actions is to base them on the class enum, allowing for up to 100 actions per class.
 
 For example: The Assassin class enum is 21, hence all of its action IDs shall be in the range of 2100-2199.
+
+## Psi Actions
+The range of 200-299 is reserved for generic Psi actions (such as Psionic Focus).
