@@ -16,6 +16,7 @@ Example file contents:
 `effect_type` denotes what kind of indicator it is. 0 is for buffs, 1 is for ailments, and 2 is for conditions. The different types are rendered above, below and inside the portraits, respectively.
 
 `texture_file` is the tga file. You can provide any path but it's recommended to maintain the vanilla file structure (as above). 
+<br>NB: the .tga file must be saved without RLE compression!
 
 `help_topic` is the topic ID, as in the help.tab entries.
 
