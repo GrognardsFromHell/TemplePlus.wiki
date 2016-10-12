@@ -1,5 +1,3 @@
 #Introduction
 
-Temple+ allows one to create new action definitions.
-
-The basic concepts and inner workings of Actions and Action Sequences are explained [here](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Action-Sequences).
+Temple+ enables creating new action definitions. This extends the [Action Sequence](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Action-Sequences) system of ToEE. Please review this topic as the basic concepts and inner workings of Actions are explained there.
