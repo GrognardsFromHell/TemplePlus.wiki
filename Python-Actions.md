@@ -96,3 +96,7 @@ This defines the action cost type. Available options are:
     D20ACT_Standard_Action
     D20ACT_Partial_Charge
     D20ACT_Full_Round_Action
+
+## Adding actions to Sequence
+
+The function `AddToSequence` is called in the [Add to Sequence stage](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Action-Sequences#staging-and-processing). For most actions it's a simple matter of appending the action to the sequence, as in the above example, but it's possible to do more complex things, such as prepending a Move action, manipulating other actions in the sequence, and so on.
