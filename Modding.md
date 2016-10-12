@@ -1,3 +1,5 @@
+# Files
+
 ## User file overrides
 To override Temple+ files with your own modified files, use the overrides\ folder in your main ToEE folder.
 
@@ -12,9 +14,17 @@ Similarly, if you want to replace a file from inside tpgamefiles.dat, such as th
     <ToEE Folder>\overrides\scr\tpModifiers\<filename>
     <ToEE Folder>\overrides\rules\char_class\<filename>
 
+## File precedence
+The order of precedence is generally as follows (from lowest precedence to highest):
+
+1. *.dat files found in the main ToEE folder (ToEE1.dat, ToEE2.dat etc.)
+1. data\ folder
+1. tpgamefiles.dat
+1. co8fixes.dat (or other module-specific files if applicable, e.g. kotbfixes.dat)
+1. overrides\ folder
 
 
-## Python-level modding
+# Python-level modding
 Temple+ exposes many previously hardcoded systems to the Python script layer.
 
 The relevant sections for the Python-level modder are:<br>
