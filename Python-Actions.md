@@ -101,7 +101,7 @@ This defines the action cost type. Available options are:
 
 The function `AddToSequence` is called in the [Add to Sequence stage](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Action-Sequences#staging-and-processing). For most actions it's a simple matter of appending the action to the sequence, as in the above example, but it's possible to do more complex things, such as prepending a Move action, manipulating other actions in the sequence, and so on.
 
-## Action Check callbacks
+## Action Checks
 
 Todo
 
