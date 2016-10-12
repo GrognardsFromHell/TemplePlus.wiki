@@ -74,7 +74,7 @@ Returned via the `GetActionName()` function. Will be used for radial menu entrie
 Returned via the `GetActionDefinitionFlags()` function. Fairly straightforward.
 
 ## Targeting Classification
-Returned via the `GetTargetingClassification()`.
+Returned via the `GetTargetingClassification()` function.
 
 Available targeting classifications are:
 
@@ -86,3 +86,13 @@ Available targeting classifications are:
     D20TC_CallLightning
     D20TC_ItemInteraction - includes: portals, container, dead critters
 
+## Action Cost
+Returned via the `GetActionCostType()` function.
+
+This defines the action cost type. Available options are:
+
+    D20ACT_NULL
+    D20ACT_Move_Action
+    D20ACT_Standard_Action
+    D20ACT_Partial_Charge
+    D20ACT_Full_Round_Action
