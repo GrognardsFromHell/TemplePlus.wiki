@@ -24,8 +24,8 @@ Action IDs are actually sub-IDs of a new action type, D20A_PYTHON_ACTION. They'l
 
 When creating Python Modifier callbacks that handle Actions (such as ET_OnD20PythonActionPerform), you need to use the action ID as the Event Key. For example:
 
-`deathAttackStudyEnum = 2100
-death_attack_feat.AddHook(ET_OnD20PythonActionPerform, deathAttackStudyEnum, OnStudyTargetPerform, ())`
+    deathAttackStudyEnum = 2100
+    death_attack_feat.AddHook(ET_OnD20PythonActionPerform, deathAttackStudyEnum, OnStudyTargetPerform, ())
 
 Much like Class enums, action IDs have to be coordinated in advance. If you wish to create a new action for your mod, please inquire as to which range is available for use and we'll reserve it for you.
 
