@@ -4,6 +4,8 @@ Temple+ enables creating new action definitions.
 
 This allows extending the [Action Sequence](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Action-Sequences) system of ToEE. Please review this topic as the basic concepts and inner workings of Actions are explained there.
 
+In addition, many of the internals are exposed via the new built-in Python module `tpactions`.
+
 # Files
 
 To create a new action definition, create a file entry in 
@@ -39,3 +41,32 @@ For example: The Assassin class enum is 21, hence all of its action IDs shall be
 
 ## Psi Actions
 The range of 200-299 is reserved for generic Psi actions (such as Psionic Focus).
+
+# Python Action Specification API
+
+The engine creates an internal entry for each action file, using several API functions to get properties and others for execution.
+
+Example file:
+
+    from toee import *
+    import tpactions
+    
+    def GetActionName():
+    	return "Study Target"
+    
+    def GetActionDefinitionFlags():
+    	return D20ADF_TargetSingleExcSelf | D20ADF_UseCursorForPicking | D20ADF_MagicEffectTargeting | D20ADF_Breaks_Concentration
+    	
+    def GetTargetingClassification():
+    	return D20TC_CastSpell
+    
+    def GetActionCostType():
+    	return D20ACT_NULL
+    
+    def AddToSequence(d20action, action_seq, tb_status):
+    	action_seq.add_action(d20action)
+    	return AEC_OK
+
+## Action Definition Flags
+Returned via the GetActionDefinitionFlags() function. Fairly straightforward.
+
