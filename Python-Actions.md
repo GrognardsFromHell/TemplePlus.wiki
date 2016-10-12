@@ -23,8 +23,7 @@ For example: `action02100_assn_study_target.py`
 Action IDs are actually sub-IDs of a new action type, D20A_PYTHON_ACTION. They'll be used to look up the relevant file/entry from the d20_actions folder above.
 
 When creating [Python Modifier](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers) callbacks that handle Actions, you need to use the action ID as the Event Key. 
-
-For example:
+<br>For example:
 
     deathAttackStudyEnum = 2100
     death_attack_feat.AddHook(ET_OnD20PythonActionPerform, deathAttackStudyEnum, OnStudyTargetPerform, ())
