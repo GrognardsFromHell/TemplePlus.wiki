@@ -103,7 +103,8 @@ The function `AddToSequence` is called in the [Add to Sequence stage](https://gi
 
 ## Action Checks
 
-Currently performed via a Dispatch event ET_OnD20PythonActionCheck with event key equal to the action ID.
+Currently performed via a Dispatch event of type `ET_OnD20PythonActionCheck`, with event key equal to the action ID.  
+This means that the action performer needs a suitable Python Modifier with a callback to handle this event.
 
 See:  
 [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers)  
@@ -112,9 +113,9 @@ See:
 
 ## Action Perform callbacks
 
-Currently performed via a Dispatch event ET_OnD20PythonActionPerform with event key equal to the action ID. See [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers) section.
+Currently performed via a Dispatch event of type `ET_OnD20PythonActionPerform`, with event key equal to the action ID.  
 
-Todo: Action Frame and Projectile Hit callbacks.
+See above.
 
 ## Render callback
 
