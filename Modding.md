@@ -1,8 +1,9 @@
 ## User file overrides
 To override Temple+ files with your own modified files, use the overrides\ folder in your main ToEE folder.
 
-The folder is equivalent to the data\ folder in terms of path.
-<br>For instance, a file originally found in `data\scr\` should be replaced via a file in
+The folder is equivalent to the `data\` folder in terms of path.
+
+For instance, a file originally found in `data\scr\` should be replaced via a file in
 
     <ToEE Folder>\overrides\scr\<filename>
 
