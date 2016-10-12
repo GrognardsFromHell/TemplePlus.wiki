@@ -1,4 +1,6 @@
-New indicators may be defined via formatted text file entries.
+New indicator icons may be defined via formatted text file entries.
+
+The files should be placed in the folder `rules\indicators\`, and will be automatically parsed by the engine.
 
 Example usage:
 
