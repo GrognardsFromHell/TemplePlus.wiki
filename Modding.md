@@ -31,4 +31,4 @@ The relevant sections for the Python-level modder are:<br>
 * [Python Class Definitions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Class-Definitions) (TBD)
 * [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers)
 * [Python Feats](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Feats)
-* [Python Actions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Actions) (TBD)
+* [Python Actions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Actions)
