@@ -103,11 +103,13 @@ The function `AddToSequence` is called in the [Add to Sequence stage](https://gi
 
 ## Action Checks
 
-Todo
+Currently performed via a Dispatch event ET_OnD20PythonActionCheck with event key equal to the action ID. See Python Modifiers section.
 
 ## Action Perform callbacks
 
-Todo
+Currently performed via a Dispatch event ET_OnD20PythonActionPerform with event key equal to the action ID. See Python Modifiers section.
+
+Todo: Action Frame and Projectile Hit callbacks.
 
 ## Render callback
 
