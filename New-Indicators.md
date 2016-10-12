@@ -1,4 +1,6 @@
-New indicator icons may be defined via formatted text file entries.
+Indicators are the little graphic widgets denoting buffs, ailments and conditions in the party portrait row.
+
+New indicator icons may be defined in Temple+ via formatted text file entries.
 
 The files should be placed in the folder `rules\indicators\`, and will be automatically parsed by the engine.
 
