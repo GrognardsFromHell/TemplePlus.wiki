@@ -67,6 +67,22 @@ Example file:
     	action_seq.add_action(d20action)
     	return AEC_OK
 
+## Action Name
+Returned via the `GetActionName()` function. Will be used for radial menu entries unless a string is directly specified.
+
 ## Action Definition Flags
-Returned via the GetActionDefinitionFlags() function. Fairly straightforward.
+Returned via the `GetActionDefinitionFlags()` function. Fairly straightforward.
+
+## Targeting Classification
+Returned via the `GetTargetingClassification()`.
+
+Available targeting classifications are:
+
+    D20TC_Target0 - no targeting
+    D20TC_Movement - movement related targeting
+    D20TC_SingleExcSelf 
+    D20TC_CastSpell - use rules\spell\ entry for targeting rules. Should be used in conjunction with a spell definition. This is currently the only way for using the AoE / Multiple targets as spells do.
+    D20TC_SingleIncSelf
+    D20TC_CallLightning
+    D20TC_ItemInteraction - includes: portals, container, dead critters
 
