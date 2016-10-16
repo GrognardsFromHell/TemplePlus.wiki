@@ -1,3 +1,9 @@
+# Introduction
+
+This section describes new modding avenues enabled by Temple+.
+
+You should also be familiar with the "standard" modding if you aren't already. There is a wealth of knowledge at the Circle of Eight forum on this. You may also refer to the [Scripting API](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API) page for reference on common python commands and such.
+
 # Files
 
 ## User file overrides
