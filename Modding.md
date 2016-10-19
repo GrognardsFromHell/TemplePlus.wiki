@@ -8,9 +8,11 @@ You may also refer to the [Scripting API](https://github.com/GrognardsFromHell/D
 
 # Files
 
-Many of the data files used by Temple+ are packed into the files tpgamefiles.dat and co8fixes.dat. You can find them inside the Temple+ installation folder:
+The data files used by Temple+ are located in the Temple+ installation folder: 
 
     C:\Users\<YOUR WINDOWS USERNAME>\AppData\Local\TemplePlus\<app-1.x.xx>\tpdata
+
+Many files are also packed into .dat files, mainly tpgamefiles.dat and co8fixes.dat.
 
 ## User file overrides
 To override Temple+ files with your own modified files, use the overrides\ folder in your main ToEE folder.
