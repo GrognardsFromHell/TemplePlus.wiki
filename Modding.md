@@ -10,7 +10,7 @@ You may also refer to the [Scripting API](https://github.com/GrognardsFromHell/D
 
 The data files used by Temple+ are located in the Temple+ installation folder: 
 
-    C:\Users\<YOUR WINDOWS USERNAME>\AppData\Local\TemplePlus\<app-1.x.xx>\tpdata
+    C:\Users\<YOUR WINDOWS USERNAME>\AppData\Local\TemplePlus\<app-1.x.xx>\tpdata\
 
 Many files are also packed into .dat files, mainly tpgamefiles.dat and co8fixes.dat.
 
