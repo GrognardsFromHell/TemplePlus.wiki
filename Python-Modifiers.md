@@ -134,7 +134,7 @@ Signals are defined similarly. E.g. if you want to send a signal
 The corresponding handler callback would be
 
     def IncreaseMaxPsi(attachee, args, evt_obj):
-    	max_psi = attachee.d20_query("Base Max Psi")
+    	max_psi = args.get_arg(1)
     	new_max = max_psi + evt_obj.data1
     	if new_max < 0: # in case new max is less than 0
     		new_max = 0
