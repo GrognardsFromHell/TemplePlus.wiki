@@ -117,7 +117,7 @@ Temple+ allows you to define new Query and Signal Events via a string key.
 
 For example, suppose you want to define a callback for a query of the form:
 
-   obj.d20_query("Sneak Attack Dice") 
+    obj.d20_query("Sneak Attack Dice") 
 
 This is handled by adding the following hook to the modifier:
 
