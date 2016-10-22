@@ -127,6 +127,22 @@ The above example also happens to show how classes can now stack Sneak Attack di
 
 Queries are the most commonplace method of obtaining status information on an object. This lets you expand the type of queries you can ask of the engine regarding the new Modifiers you create. 
 
+Signals are defined similarly. E.g. if you want to send a signal
+
+    obj.d20_send_signal("Increase Max Psi", 1)
+
+The corresponding handler callback would be
+
+    def IncreaseMaxPsi(attachee, args, evt_obj):
+    	max_psi = attachee.d20_query("Base Max Psi")
+    	new_max = max_psi + evt_obj.data1
+    	if new_max < 0: # in case new max is less than 0
+    		new_max = 0
+    	args.set_arg(1, new_max) # adjust max points by the amount specified in the event object
+    	return 0    
+
+    psiPoints.AddHook(ET_OnD20PythonSignal, "Increase Max Psi", IncreaseMaxPsi, ()) # hook IncreaseMaxPsi to event of python signal
+
 However, it's possible that you'll need to add query handlers to existing Modifiers. Say, if you want to add a query for "Is Psi Resistant" to "Monster Undead" Modifier (this is a hardcoded ToEE modifier that gets automatically applied to undead creatures). For that you'll need to **extend** an existing modifier, explained in the next section.
 
 ## Extending Existing Modifiers
