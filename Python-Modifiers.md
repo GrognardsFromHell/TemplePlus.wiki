@@ -125,6 +125,10 @@ This is handled by adding the following hook to the modifier:
 
 The above example also happens to show how classes can now stack Sneak Attack dice on top of what they already get from the Rogue class.
 
+Queries are the most commonplace method of obtaining status information on an object. This lets you expand the type of queries you can ask of the engine regarding the new Modifiers you create. 
+
+However, it's possible that you'll need to add query handlers to existing Modifiers. Say, if you want to add a query for "Is Psi Resistant" to "Monster Undead" Modifier (this is a hardcoded ToEE modifier that gets automatically applied to undead creatures). For that you'll need to **extend** an existing modifier, explained in the next section.
+
 ## Extending Existing Modifiers
 You can also extending existing modifiers, such as the vanilla Classes. The relevant class method is `.ExtendExisting("<name>")`. For example:
 
