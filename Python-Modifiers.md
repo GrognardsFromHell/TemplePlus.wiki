@@ -115,10 +115,15 @@ E.g. for Radial Menu entries, you'll often see code of the sort:
 
 Temple+ allows you to define new Query and Signal Events via a string key.
 
-For example, you can add a hook that corresponds to d20_query("Sneak Attack Dice") by adding the following:
+For example, suppose you want to define a callback for a query of the form:
+
+   obj.d20_query("Sneak Attack Dice") 
+
+This is handled by adding the following hook to the modifier:
 
     classSpecObj.AddHook(ET_OnD20PythonQuery, "Sneak Attack Dice", AssassinSneakAttackDice, ())
 
+The above example also happens to show how classes can now stack Sneak Attack dice on top of what they already get from the Rogue class.
 
 ## Extending Existing Modifiers
 You can also extending existing modifiers, such as the vanilla Classes. The relevant class method is `.ExtendExisting("<name>")`. For example:
