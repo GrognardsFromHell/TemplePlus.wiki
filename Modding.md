@@ -44,19 +44,22 @@ The order of precedence is generally as follows (from lowest precedence to highe
 
 Normal ToEE concentrates many definitions in a single file, which makes adding together contributions from multiple authors difficult.
 
-Temple+ improves the situation somewhat by allowing users to extend several pre-existing files with additive files.
+Temple+ improves the situation somewhat by allowing users to extend several pre-existing files with additive Extender Files.
 
-File | Extender Folder | File format
+Original File | Extender Folder | File format
 --- | --- | ---
 rules\protos.tab | rules\protos\ | *.tab
 mes\description.mes | mes\description\ | *.mes
 mes\long_description.mes | mes\long_descr | *.mes
 rules\partsys*.tab | rules\partsys\ | *.tab
 
+The files should mirror the structure of the original file, but may contain just the entries you want to add. 
+
+You can also use it for overriding specific entries, since it will take precedence over the original files in case of conflicts. For that same reason however, you should publicly stake claim to IDs you want to use, e.g. protos.tab IDs.
 
 Example: Suppose you want to add a few entries to `protos.tab`. 
 
-You can now add a custom-made .tab file inside rules\protos\, e.g. `usermade_protos.tab`, and it will load up that file alongside protos.tab. In fact it will also take precedence over protos.tab entries in case of conflicts, so you can use it to override existing entries (e.g. if you need to fix something, change AI type etc.).  
+You can now add a custom-made .tab file inside rules\protos\, e.g. `usermade_protos.tab`, and it will load up that file alongside protos.tab.  
 You should not replicate the entire protos.tab of course, since that defeats the whole purpose of the extenders.
 
 
