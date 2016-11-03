@@ -65,7 +65,7 @@ mes\description.mes | mes\description\ | *.mes
 mes\long_description.mes | mes\long_descr\ | *.mes
 rules\partsys*.tab | rules\partsys\ | *.tab
 
-The files should mirror the structure of the original file, but may contain just the entries you want to add. 
+The extender files should mirror the structure of the original file, but should contain just the entries you want to add (rather than the whole file with additions).
 
 You can also use it for overriding specific entries, since it will take precedence over the original files in case of conflicts. For that same reason however, you should publicly stake claim to IDs you want to use, e.g. protos.tab IDs.
 
