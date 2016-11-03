@@ -14,6 +14,7 @@ The data files used by Temple+ are located in the Temple+ installation folder:
 
 Many files are also packed into .dat files, mainly tpgamefiles.dat and co8fixes.dat.
 
+## Dat Files
 You can use [this utility](https://ci.appveyor.com/api/buildjobs/hnx77ftua50pw82l/artifacts/TioTools.zip) to pack/unpack the files. Note that you need to have **tio.dll** (from your ToEE installation) in the same folder.
 
 ## File Search Path
