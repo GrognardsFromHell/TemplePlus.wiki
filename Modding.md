@@ -16,10 +16,29 @@ Many files are also packed into .dat files, mainly tpgamefiles.dat and co8fixes.
 
 You can use [this utility](https://ci.appveyor.com/api/buildjobs/hnx77ftua50pw82l/artifacts/TioTools.zip) to pack/unpack the files. Note that you need to have **tio.dll** (from your ToEE installation) in the same folder.
 
-## User file overrides
-To override Temple+ files with your own modified files, use the overrides\ folder in your main ToEE folder.
+## File Search Path
 
-The folder is equivalent to the `data\` folder in terms of path.
+All file names and folders are defined relative to the main ToEE folder, denoted `<ToEE Folder>` from here on.
+
+The search path is as follows (from lowest precedence to highest):
+
+1. *.dat files found in the main ToEE folder (ToEE1.dat, ToEE2.dat etc.)
+1. data\ folder contents
+1. tpgamefiles.dat
+1. co8fixes.dat (or other module-specific files if applicable, e.g. kotbfixes.dat)
+1. overrides\ folder
+
+**Remark about the `data\` folder:**  
+It's very important to emphasize that **the contents** of the `data\` folder are added to the search path, and NOT the folder itself.  
+This may be confusing if you are used to changing files inside that folder so let's make that clear - ToEE just loads everything inside that folder, and refers to it internally sans the `data\`. As an example, it is meaningless to refer to `data\rules\protos.tab` - the actual file reference is `rules\protos.tab`.
+
+
+## User file overrides
+To override Temple+ files with your own modified files, use the overrides\ folder in your main ToEE folder. 
+
+As noted above, it has the highest precedence over all other search paths. 
+
+In terms of file structure you can use it as though it were the data\ folder.
 
 For instance, a file originally found in `data\scr\` should be replaced via a file in
 
@@ -30,19 +49,10 @@ Similarly, if you want to replace a file from inside tpgamefiles.dat, such as th
     <ToEE Folder>\overrides\scr\tpModifiers\<filename>
     <ToEE Folder>\overrides\rules\char_class\<filename>
 
-## File precedence
-The order of precedence is generally as follows (from lowest precedence to highest):
-
-1. *.dat files found in the main ToEE folder (ToEE1.dat, ToEE2.dat etc.)
-1. data\ folder
-1. tpgamefiles.dat
-1. co8fixes.dat (or other module-specific files if applicable, e.g. kotbfixes.dat)
-1. overrides\ folder
-
 
 ## Extender Files
 
-Normal ToEE concentrates many definitions in a single file, which makes adding together contributions from multiple authors difficult.
+ToEE concentrates many definitions in central files (such as protos.tab), which makes adding together contributions from multiple authors difficult.
 
 Temple+ improves the situation somewhat by allowing users to extend several pre-existing files with additive Extender Files.
 
