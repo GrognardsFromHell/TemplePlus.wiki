@@ -50,7 +50,7 @@ Original File | Extender Folder | File format
 --- | --- | ---
 rules\protos.tab | rules\protos\ | *.tab
 mes\description.mes | mes\description\ | *.mes
-mes\long_description.mes | mes\long_descr | *.mes
+mes\long_description.mes | mes\long_descr\ | *.mes
 rules\partsys*.tab | rules\partsys\ | *.tab
 
 The files should mirror the structure of the original file, but may contain just the entries you want to add. 
