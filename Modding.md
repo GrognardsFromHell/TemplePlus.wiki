@@ -56,7 +56,6 @@ There are other files that can be added to this way. The list includes:
 
 
 File | Folder
---------------
 1 | 2
 3| 4
 
