@@ -30,7 +30,7 @@ The search path is as follows (from lowest precedence to highest):
 1. overrides\ folder contents
 
 **Remark about the `data\` folder:**  
-It's very important to emphasize that it is **the contents** of the `data\` folder that are added to the search path, NOT the folder itself.  
+It's very important to emphasize that it is **the contents** of the `data\` folder that are added to the search path, **not the folder itself**.  
 This may be confusing if you are used to changing files inside that folder so let's make that clear - ToEE just loads everything inside that folder, and refers to it internally sans the `data\`. As an example, it is meaningless to refer to `data\rules\protos.tab` - the actual file reference is `rules\protos.tab`.  
 Similarly, when packing files to a DAT file, you should also observe this rule!
 
