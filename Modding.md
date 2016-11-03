@@ -46,6 +46,13 @@ Normal ToEE concentrates many definitions in a single file, which makes adding t
 
 Temple+ improves the situation somewhat by allowing users to extend several pre-existing files with additive files.
 
+File | Extender Folder | File format
+--- | --- | ---
+rules\protos.tab | rules\protos\ | *.tab
+mes\description.mes | mes\description\ | *.mes
+mes\long_description.mes | mes|long_descr | *.mes
+rules\partsys*.tab | rules\partsys\ | *.tab
+
 Example: Suppose you want to add an entry to `protos.tab`. You can now add a custom-made .tab file inside rules\protos, and it will load up that file alongside protos.tab. In fact it will also take precedence over protos.tab entries in case of conflicts, so you can use it to override existing entries (e.g. if you need to fix something, change AI type etc.).
 
 In this example you could put a file containing a single line:
@@ -55,14 +62,8 @@ In this example you could put a file containing a single line:
 There are other files that can be added to this way. The list includes:
 
 
-File | Folder
---- | ---
-1 | 2
-3 | 4
 
-1. protos.tab<br>Append entries via `rules\protos\*.tab`
-1. description.mes<br>Append description entries via *.mes files inside `mes\description\`
-1. partsys*.tab<br>
+
 
 # Python-level modding
 Temple+ exposes many previously hardcoded systems to the Python script layer.
