@@ -65,7 +65,7 @@ mes\description.mes | mes\description\ | *.mes
 mes\long_description.mes | mes\long_descr\ | *.mes
 mes\help.tab | mes\help\ | *.tab
 rules\partsys*.tab | rules\partsys\ | *.tab
-mes\spell.mes | mes\**spells**\ | *.mes
+mes\spell.mes | mes\\**spells**\ | *.mes
 rules\spell_enums.mes | rules\spell_enums\ | *.mes
 
 The extender files should mirror the structure of the original file, but should contain just the entries you want to add (rather than the whole file with additions).
