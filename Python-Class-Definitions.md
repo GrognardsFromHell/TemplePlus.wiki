@@ -97,7 +97,7 @@ Where XXX is the Class enumeration (enum).
 
 A class's accompanying Modifier should be found inside
 
-   scr\tpModifiers\
+    scr\tpModifiers\
 
 You should also consult constants.py for checking out the available alternatives to some of these specifications. It is located in `tpdata\templeplus\lib\templeplus` inside the Temple+ installation folder.
 
