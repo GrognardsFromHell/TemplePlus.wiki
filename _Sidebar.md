@@ -1,7 +1,8 @@
-* ToEE Engine
+* ToEE Engine modding
   * [General Architecture](https://github.com/GrognardsFromHell/TemplePlus/wiki/General-Architecture)
   * [Accessing DLL data](https://github.com/GrognardsFromHell/TemplePlus/wiki/Accessing-temple.dll-Data-and-Functions)
   * [Adding new configs](https://github.com/GrognardsFromHell/TemplePlus/wiki/Adding-New-Config-Options)
+  * [Python extensions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Extension)
 * [Modding](https://github.com/GrognardsFromHell/TemplePlus/wiki/Modding)
   * [New Feats](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Feats)
   * [New Indicators](https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators)
