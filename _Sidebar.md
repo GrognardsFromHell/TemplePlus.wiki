@@ -1,4 +1,5 @@
 * [Modding](https://github.com/GrognardsFromHell/TemplePlus/wiki/Modding)
+  * [New Feats](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Feats)
   * [New Indicators](https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators)
   * [Python Actions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Actions)
     * [tpactions module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpactions-module)
