@@ -1,1 +1,1 @@
-uj
+* [Modding](https://github.com/GrognardsFromHell/TemplePlus/wiki/Modding)
