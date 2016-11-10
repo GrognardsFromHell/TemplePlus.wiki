@@ -8,6 +8,7 @@ Defining a character class will also generally make use of the other systems men
 
 ## Files
 The basic class specifications are contained in  
+
     rules\char_class\classXXX*.py
 
 Where XXX is the Class enumeration (enum).  
