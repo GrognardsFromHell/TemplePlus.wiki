@@ -104,9 +104,13 @@ For example, the Blackguard class has the file `blackguard.py`, where the Blackg
 You should also consult constants.py for checking out the available alternatives to some of these specifications. It is located in `tpdata\templeplus\lib\templeplus` inside the Temple+ installation folder.
 
 # Class Enums
-Class enums must be between the range of 007 and 127. 
+Class enums are unique identifiers associated with each class. 
 
-**Reserved Enums**
+They must be between the range of 007 and 127. 
+
+Each Class enum is associated with a **Spell Class** enum. Spell Class is derived from Class enum by doing a binary OR operation with 0x80. Spell Classes without the 0x80 bit are currently considered by the engine to be Domain spells. (That's the reason Class enums are restricted to the 127 range. That, and the fact it has to fit in a single byte)
+
+### Reserved Enums
 
 Most class enums are reserved for the sake of compatibility between future mods. 
 
