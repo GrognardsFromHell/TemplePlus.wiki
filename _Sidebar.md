@@ -1,4 +1,4 @@
-* ToEE Engine modding
+* ToEE Engine Modding
   * [General Architecture](https://github.com/GrognardsFromHell/TemplePlus/wiki/General-Architecture)
   * [Accessing DLL Data](https://github.com/GrognardsFromHell/TemplePlus/wiki/Accessing-temple.dll-Data-and-Functions)
   * [Adding Configs](https://github.com/GrognardsFromHell/TemplePlus/wiki/Adding-New-Config-Options)
