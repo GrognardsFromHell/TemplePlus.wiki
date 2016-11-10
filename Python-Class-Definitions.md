@@ -1,4 +1,4 @@
-## Intro
+# Intro
 Temple+ allows definition of new character classes via python scripts. In addition, this allows you to alter many properties of the existing base classes.
 
 The core component of this system is the character specification script. It contains various function that define basic class properties, such as Hit Die type, class skills, class feats and much more.
@@ -14,7 +14,7 @@ Most classes will usually have associated feats that make use of the Modifier sy
 
 Finally, class abilities that require advanced targeting (such as multi-targeting or AoE) may implemented as spells. One such example is the Bard's new multi-targeting songs.
 
-### Getting started
+## Getting started
 
 The first step you should take before diving into this guide is to extract the Temple+ files and take a peek at how character classes are defined. 
 
@@ -88,20 +88,22 @@ And similarly, the following types of function that are used by the API require 
     	return spell_readying_vancian
     
 
-## Files
+# Files
 The class specification scripts should be placed in  
 
     rules\char_class\classXXX_*.py
 
-Where XXX is the Class enumeration (enum).  
+Where XXX is the Class enumeration (enum). For example, the Blackguard class has the file `class022_blackguard.py`.
 
 A class's accompanying Modifier should be found inside
 
     scr\tpModifiers\
 
+For example, the Blackguard class has the file `blackguard.py`, where the Blackguard Modifier is defined, as well as all of its unique feats.
+
 You should also consult constants.py for checking out the available alternatives to some of these specifications. It is located in `tpdata\templeplus\lib\templeplus` inside the Temple+ installation folder.
 
-### Class Enums
+# Class Enums
 Class enums must be between the range of 007 and 127. 
 
 **Reserved Enums**
@@ -120,3 +122,11 @@ The range of 112 thru 127 is intended for custom user classes.
 
 For reservation requests, please inquire [here](http://www.rpgcodex.net/forums/index.php?threads/prestige-classes-for-toee.110502/).
 It is possible to expand the usable range in the future, if it ever gets too crowded.
+
+# Levelup API
+
+## Feats
+Under construction
+
+## Spells 
+Under construction
