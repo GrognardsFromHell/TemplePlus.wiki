@@ -1,6 +1,6 @@
 * [Modding](https://github.com/GrognardsFromHell/TemplePlus/wiki/Modding)
   * [New Indicators](https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators)
   * [Python Actions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Actions)
-    * [tpactions builtin module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpactions-module)
+    * [tpactions module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpactions-module)
   * [Python Character Classes](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Class-Definitions)
-    * [char_editor builtin module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-char_editor-module)
+    * [char_editor module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-char_editor-module)
