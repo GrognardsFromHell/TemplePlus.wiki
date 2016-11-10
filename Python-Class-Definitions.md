@@ -87,28 +87,19 @@ And similarly, the following types of function that are used by the API require 
     def GetSpellReadyingType():
     	return spell_readying_vancian
     
-    def GetSpellList():
-    	return spell_list
-    
-    def GetSpellsPerDay():
-    	return spells_per_day
-    
-    def GetSpellDeterminingStat():
-    	return stat_wisdom
 
 ## Files
-The basic class specifications should be placed in  
+The class specification scripts should be placed in  
 
     rules\char_class\classXXX_*.py
 
 Where XXX is the Class enumeration (enum).  
-These are the files that defined various basic properties, such as the class's Hit Die, and several API functions.
 
-A class will The accompanying Modifiers are found inside
+A class's accompanying Modifier should be found inside
 
    scr\tpModifiers\
 
-
+You should also consult constants.py for checking out the available alternatives to some of these specifications. It is located in `tpdata\templeplus\lib\templeplus` inside the Temple+ installation folder.
 
 ### Class Enums
 Class enums must be between the range of 007 and 127. 
