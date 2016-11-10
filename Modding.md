@@ -3,7 +3,7 @@
 This section describes new modding avenues enabled by Temple+.
 
 You should also be familiar with the "standard" modding if you aren't already. There is a wealth of knowledge at the Circle of Eight forum on this:
-[Co8 ToEE toolset documentation](http://www.co8.org/community/index.php?forums/toee-toolset-project-documentation.46/), [Ted's Modding Tutorials](http://www.co8.org/community/index.php?threads/modding-tutorials-by-shiningted.3452/), [Co8 General Modding](http://www.co8.org/community/index.php?forums/general-modification.14/)
+[Co8 ToEE toolset documentation](http://www.co8.org/community/index.php?forums/toee-toolset-project-documentation.46/), [Ted's Modding Tutorials](http://www.co8.org/community/index.php?threads/modding-tutorials-by-shiningted.3452/), [Co8 General Modding](http://www.co8.org/community/index.php?forums/general-modification.14/).
 
 You may also refer to the [Scripting API](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API) page for reference on common python commands and such.
 
