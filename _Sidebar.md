@@ -4,6 +4,7 @@
   * [Adding Configs](https://github.com/GrognardsFromHell/TemplePlus/wiki/Adding-New-Config-Options)
   * [Python Extensions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Extension)
   * [Replacing Functions & Data](https://github.com/GrognardsFromHell/TemplePlus/wiki/Replacing-temple.dll-Functions-and-Replacing-Arbitrary-Bytes)
+  * [Testing Releases](https://github.com/GrognardsFromHell/TemplePlus/wiki/Testing-Releases)
 * [Modding](https://github.com/GrognardsFromHell/TemplePlus/wiki/Modding)
   * [New Feats](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Feats)
   * [New Indicators](https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators)
