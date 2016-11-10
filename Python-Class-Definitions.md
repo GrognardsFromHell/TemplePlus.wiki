@@ -54,6 +54,48 @@ Many of the definitions there are fairly self-explanatory. As an example, you ma
     10: (-1,2, 2, 2, 1)
     }
     
+And similarly, the following types of function that are used by the API require no explanation:
+
+    def IsEnabled():
+    	return 1
+    
+    def GetHitDieType():
+    	return 10
+    
+    def GetSkillPtsPerLevel():
+    	return 2
+    	
+    def GetBabProgression():
+    	return base_attack_bonus_type_martial
+    
+    def IsFortSaveFavored():
+    	return 1
+    
+    def IsRefSaveFavored():
+    	return 0
+    
+    def IsWillSaveFavored():
+    	return 0
+    
+    # Spell Casting
+    def GetSpellListType():
+    	return spell_list_type_special
+    
+    def GetSpellSourceType():
+    	return spell_source_type_divine
+    
+    def GetSpellReadyingType():
+    	return spell_readying_vancian
+    
+    def GetSpellList():
+    	return spell_list
+    
+    def GetSpellsPerDay():
+    	return spells_per_day
+    
+    def GetSpellDeterminingStat():
+    	return stat_wisdom
+
 ## Files
 The basic class specifications should be placed in  
 
