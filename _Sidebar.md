@@ -5,3 +5,4 @@
   * [Python Character Classes](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Class-Definitions)
     * [char_editor module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-char_editor-module)
   * [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers)
+    * [tpdp module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module)
