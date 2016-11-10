@@ -4,3 +4,4 @@
     * [tpactions module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpactions-module)
   * [Python Character Classes](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Class-Definitions)
     * [char_editor module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-char_editor-module)
+  * [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers)
