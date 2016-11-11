@@ -17,7 +17,7 @@ Many files are also packed into .dat files. Notably, **tpgamefiles.dat** and **c
 
 ## DAT Files
 You can use [this utility](https://ci.appveyor.com/api/buildjobs/hnx77ftua50pw82l/artifacts/TioTools.zip) to pack/unpack DAT files.  
-Note that you need to have **tio.dll and zlib-1.2.1** (from your ToEE installation) in the same folder.
+**Note:** you need to have **tio.dll and zlib-1.2.1** in the same folder. You can find them in your ToEE installation.
 
 ## File Search Path
 
