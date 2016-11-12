@@ -9,6 +9,11 @@ You should also be familiar with the "standard" modding if you aren't already. T
 
 The [Scripting API](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API) page will also provide for reference on common python commands and such, and will be updated with new Temple+ python methods.
 
+## Files
+Temple+ allows to override files using an override folder. In addition some files have become "modularized" such that you can use extension files instead of overwriting the entire thing.
+
+See
+
 # Python-level modding
 Temple+ exposes many previously hardcoded systems to the Python script layer.
 
