@@ -10,9 +10,11 @@ You should also be familiar with the "standard" modding if you aren't already. T
 The [Scripting API](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API) page will also provide for reference on common python commands and such, and will be updated with new Temple+ python methods.
 
 ## Files
+Many Temple+ data files reside inside the tpgamefiles.dat and co8fixes.dat files. You may find these files inside the Temple+ installation folder.
+
 Temple+ allows to override files using an override folder. In addition some files have become "modularized" such that you can use extension files instead of overwriting the entire thing.
 
-See
+See [the files section](https://github.com/GrognardsFromHell/TemplePlus/wiki/Files) for more info.
 
 # Python-level modding
 Temple+ exposes many previously hardcoded systems to the Python script layer.
