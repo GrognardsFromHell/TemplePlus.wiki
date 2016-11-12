@@ -6,6 +6,7 @@
   * [Replacing Functions & Data](https://github.com/GrognardsFromHell/TemplePlus/wiki/Replacing-temple.dll-Functions-and-Replacing-Arbitrary-Bytes)
   * [Testing Releases](https://github.com/GrognardsFromHell/TemplePlus/wiki/Testing-Releases)
 * [Modding](https://github.com/GrognardsFromHell/TemplePlus/wiki/Modding)
+  * [Files](https://github.com/GrognardsFromHell/TemplePlus/wiki/Files)
   * [New Feats](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Feats)
   * [New Indicators](https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators)
   * [Python Actions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Actions)
