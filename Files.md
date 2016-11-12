@@ -57,6 +57,7 @@ mes\help.tab | mes\help\ | *.tab
 rules\partsys*.tab | rules\partsys\ | *.tab
 mes\spell.mes | mes\\**spells**\ | *.mes
 rules\spell_enums.mes | rules\spell_enums\ | *.mes
+sound\snd_*.mes | sound\user_sounds\ | *.mes
 
 The extender files should mirror the structure of the original file, but should contain just the entries you want to add (rather than the whole file with additions).
 
