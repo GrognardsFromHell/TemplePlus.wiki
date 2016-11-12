@@ -7,6 +7,7 @@
   * [Testing Releases](https://github.com/GrognardsFromHell/TemplePlus/wiki/Testing-Releases)
 * [Modding](https://github.com/GrognardsFromHell/TemplePlus/wiki/Modding)
   * [Files](https://github.com/GrognardsFromHell/TemplePlus/wiki/Files)
+  * [Scripting API](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API)
   * [New Feats](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Feats)
   * [New Indicators](https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators)
   * [Python Actions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Actions)
