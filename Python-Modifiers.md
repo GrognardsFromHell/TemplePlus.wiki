@@ -13,6 +13,8 @@ In addition, Feats and Classes also make use of Modifiers for many of their actu
 
 Before getting started with Python Modifiers, **please thoroughly review the ToEE [Dispatcher System](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Dispatcher-System) since the concepts are identical.**
 
+You can find a list of the vanilla ToEE Modifiers [here](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List)).
+
 ## Files
 
 The Python Modifier files distributed with Temple+ are located inside the file `tpdata\tpgamefiles.dat.` <br>
