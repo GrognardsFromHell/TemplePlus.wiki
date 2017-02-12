@@ -1,0 +1,5 @@
+
+- Recompile all dependencies with the shared CRT (as is used by qt)
+- Correctly translate Mouse Events to Qt
+- Handle Qt mouse grab correctly
+- Correctly translate Keyboard Events to Qt
