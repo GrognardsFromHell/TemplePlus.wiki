@@ -6,3 +6,4 @@
 - Implement custom (image based) Quick Item to render old-style text in QML
 - DONE - Implement tio network protocol to access tio files
 - Provide access to system Arial font via DirectWrite
+- Implement provider that makes IMG files accessible from QML Image tags
