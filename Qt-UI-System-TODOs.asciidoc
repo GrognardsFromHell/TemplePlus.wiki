@@ -3,3 +3,4 @@
 - Correctly translate Mouse Events to Qt
 - Handle Qt mouse grab correctly
 - Correctly translate Keyboard Events to Qt
+- Implement custom (image based) Quick Item to render old-style text in QML
