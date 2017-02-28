@@ -16,3 +16,4 @@
     * [char_editor module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-char_editor-module)
   * [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers)
     * [tpdp module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module)
+    * [Object Events (AoE)](https://github.com/GrognardsFromHell/TemplePlus/wiki/Object-Events-(Area-of-Effect-process))
