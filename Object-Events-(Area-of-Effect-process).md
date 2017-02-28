@@ -37,3 +37,15 @@ Example callbacks:
         if not tgt.allegiance_shared(attachee) and not tgt.is_friendly(attachee):
                 tgt.condition_add_with_args("Despaired_Aura", 0, 0, obj_evt_id)
         return 0
+
+
+    def AuraOfDespairAoEExited(attachee, args, evt_obj):
+        obj_evt_id = args.get_arg(2)
+        if obj_evt_id != evt_obj.evt_id:
+            #print "Aura of Despair Exited: ID mismatch " + str(evt_obj.evt_id) + ", stored was: " + str(obj_evt_id)
+            return 0
+        #print "Aura of Despair (ID " + str(obj_evt_id) +") Exited, critter: " + attachee.description + " "
+        args.condition_remove()
+        return 0
+
+Note that the latter (AoEExited) is a callback for the **Despaired_Aura** Modifier, so it gets removed whenever a Despaired creature leaves the AoE.
