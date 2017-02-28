@@ -1,4 +1,4 @@
-ToEE uses the Object Event system for handling AoE effects, such as grease, web etc.
+ToEE uses the Object Event system for handling AoE effects, such as grease, web etc. It's in charge of detecting creatures entering or leaving an AoE and usually applies or removes secondary status effects (such as Prone or Webbed).
 
 In vanilla ToEE, registering an AoE process is done behind the scenes in a hard-coded fashion whenever you apply spell conditions (such as 'sp-grease').
 
