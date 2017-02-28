@@ -168,7 +168,7 @@ Used for Object Events (triggered by entering/leaveing AoE).
 Members
 * target (PyObjHandle) - the critter affected by the AoE (or departing it)
 * aoe_obj (PyObjHandle) - The origin of the AoE effect (often a spell object - proto 6400)
-* evt_id - event id. Whenever an object event process is registered, it will create a unique ID, which should generally also be stored in a condition argument.
+* evt_id - event id. Whenever an object event process is registered, it will create a unique ID, which should generally also be stored in a condition argument. See more info on [Object Events here](https://github.com/GrognardsFromHell/TemplePlus/wiki/Object-Events-(Area-of-Effect-process)).
 
 ## EventObjModifier
 
