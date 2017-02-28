@@ -15,7 +15,9 @@ Example usage:
 
 In this example, the object `attachee` will act as the center of the AoE. 
 
-The engine will detect creatures going in/out of the AoE using the specified radius (given in feet). When this happens, it will trigger an event of type ET_OnObjectEvent. Example handlers:
+The engine will detect creatures going in/out of the AoE using the specified radius (given in feet). When this happens, it will trigger an event of type ET_OnObjectEvent. You should define callbacks to respond to such event.
+
+Example callbacks:
 
     def AuraOfDespairAoEEntered(attachee, args, evt_obj):
 	#print "Aura of Despair entered event"
