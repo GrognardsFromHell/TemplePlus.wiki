@@ -38,6 +38,7 @@ Example callbacks:
                 tgt.condition_add_with_args("Despaired_Aura", 0, 0, obj_evt_id)
         return 0
 
+auraDesp.AddHook(ET_OnObjectEvent, EK_OnEnterAoE, AuraOfDespairAoEEntered, ())
 
     def AuraOfDespairAoEExited(attachee, args, evt_obj):
         obj_evt_id = args.get_arg(2)
@@ -47,5 +48,6 @@ Example callbacks:
         #print "Aura of Despair (ID " + str(obj_evt_id) +") Exited, critter: " + attachee.description + " "
         args.condition_remove()
         return 0
+auraDespEffect.AddHook(ET_OnObjectEvent, EK_OnLeaveAoE, AuraOfDespairAoEExited, ())
 
 Note that the latter (AoEExited) is a callback for the **Despaired_Aura** Modifier, so it gets removed whenever a Despaired creature leaves the AoE.
