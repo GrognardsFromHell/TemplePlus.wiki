@@ -9,6 +9,29 @@ Example usage:
 
     def AuraOfDespairBegin(attachee, args, evt_obj):
         radius_feet = 10.0 + (attachee.radius / 12.0)
-        **obj_evt_id = attachee.object_event_append(OLC_CRITTERS, radius_feet)**
+        obj_evt_id = attachee.object_event_append(OLC_CRITTERS, radius_feet)
         args.set_arg(2, obj_evt_id)
+	return 0
+
+In this example, the object `attachee` will act as the center of the AoE. 
+
+The engine will detect creatures going in/out of the AoE using the specified radius (given in feet). When this happens, it will trigger an event of type ET_OnObjectEvent. Example handlers:
+
+    def AuraOfDespairAoEEntered(attachee, args, evt_obj):
+	#print "Aura of Despair entered event"
+	obj_evt_id = args.get_arg(2)
+
+	if obj_evt_id != evt_obj.evt_id:
+		#print "Aura of Despair Entered: ID mismatch " + str(evt_obj.evt_id) + ", stored was: " + str(obj_evt_id)
+		return 0
+
+	#print "Aura of Despair Entered, event ID: " + str(obj_evt_id)
+	tgt = evt_obj.target
+	if tgt == OBJ_HANDLE_NULL:
+		return 0
+	if attachee == OBJ_HANDLE_NULL:
+		return 0
+
+	if not tgt.allegiance_shared(attachee) and not tgt.is_friendly(attachee):
+		tgt.condition_add_with_args("Despaired_Aura", 0, 0, obj_evt_id)
 	return 0
