@@ -25,3 +25,7 @@ Example file contents:
 `help_topic` is the topic ID, as in the help.tab entries.
 
 `tooltip_base_text` is the default tooltip text to be displayed when hovering the indicator. You can leave this blank.
+
+## Usage in python callbacks
+
+https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module#eventobjeffecttooltip
