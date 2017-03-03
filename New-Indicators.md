@@ -40,4 +40,4 @@ Example:
         evt_obj.append(52, -2, "Karmic Prayer (" + str(args.get_arg(2)) + " rounds)")
         return 0
 
-Except that the first number should be replaced by tpdp.hash() as noted above.
+Except that the first number (effect ID) should be replaced by tpdp.hash() as noted above.
