@@ -30,6 +30,12 @@ Example file contents:
 
 The relevant event type is the ET_OnGetEffectTooltip.
 
-Inside, you'll want to use the object event method that appends text, as shown here:
+Within the callback, you'll want to use the object event method that appends text, as shown here:
 
 https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module#eventobjeffecttooltip
+
+Example:
+
+    def PrayerEffectTooltip(attachee, args, evt_obj):
+        evt_obj.append(52, -2, "Karmic Prayer (" + str(args.get_arg(2)) + " rounds)")
+        return 0
