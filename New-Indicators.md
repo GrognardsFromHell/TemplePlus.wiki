@@ -28,4 +28,8 @@ Example file contents:
 
 ## Usage in python callbacks
 
+The relevant event type is the ET_OnGetEffectTooltip.
+
+Inside, you'll want to use the object event method that appends text, as shown here:
+
 https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module#eventobjeffecttooltip
