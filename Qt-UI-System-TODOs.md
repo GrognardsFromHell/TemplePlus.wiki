@@ -9,3 +9,4 @@
 - ~~Provide access to system Arial font via DirectWrite~~
 - ~~Implement provider that makes IMG files accessible from QML Image tags~~
 - Correctly handle cinematics, Qt views are intercepting key events. But the entire system seems flawed.
+- Package QT DLLs and Plugin DLLs into setup executable
