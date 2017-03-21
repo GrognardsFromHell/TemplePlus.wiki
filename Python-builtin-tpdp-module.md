@@ -52,6 +52,24 @@ Or, just check out the CPP file:<br>
 
 ## SpellPacket
 
+### Members:
+* spell_enum
+* inventory_idx - for spells originating from items, this indicates the item slot (as per the .inventory_item(idx) method from PyObjHandle). For non-item spells, this is set to 255.
+* picker_result - not yet exposed to python :) but this contains the result of the UI picker after selecting targets.
+* spell_class - For domain spells, this is the domain enum. For non-domain spells, this is currently just the casting class OR'd with 0x80 (e.g. for Sorcerers, class enum is 0x10, so spell_class will be 0x10 | 0x80 → 0x90). In the future this may be expanded a bit (to exploit the fact that domains only go up to 23 currently), so it's best to use a central method such as GetSpellClassFromClassEnum() to handle this.
+* spell_id - the spell ID. A unique identifier for a specific spell casting. This is used as a key in the Active Spell Registry, where the spell information is kept.
+* caster_level - caster level.
+* loc - spell location.
+* caster - the spell caster (PyObjHandle). For item-based spells (like wands and such), this is the holder of the item.
+
+### Methods:
+* get_target(idx) - get target object (PyObjHandle).
+* is_divine_spell() - Is the spell divinely sourced?
+* debit_spell() - debit from the daily casting / memorized spells.
+* update_registry() - Updates changes made to this local copy in the Active Spell Registry.
+* set_spell_object(spellObjHandle, partSysId) - sets the spell's Spell Object and its concomitant particle system id. Used for AoE spells that spawn a Spell Object with an applied Modifier (such as "sp-Grease").
+* set_projectile(idx, projectileHandle) - sets projectile object.
+
 ## TurnBasedStatus
 
 ## D20Action
