@@ -25,3 +25,15 @@ The relevant sections for the Python-level modder are:<br>
 * [Python Feats](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Feats)
 * [Python Actions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Actions)
 * [New Indicators](https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators)
+
+# Quickstart
+
+To get your feet wet, you might want to start out by unpacking the .dat files mentioned above. See the files section for more info.
+
+Afterwards, you should experiment with editing or creating character classes or feats. You'll want to take a look at the files inside:  
+    scr\tpModifiers\
+    rules\char_class\
+    scr\feats\
+    rules\feats\
+
+It may take some getting used to, so don't worry if you're a bit overwhelmed, and feel free to ask some questions on the forum!
