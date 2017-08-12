@@ -10,6 +10,7 @@
   * [Scripting API](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API)
   * [New Feats](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Feats)
   * [New Indicators](https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators)
+  * [Portrait Packs](https://github.com/GrognardsFromHell/TemplePlus/wiki/PC-Portraits)
   * [Python Actions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Actions)
     * [tpactions module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpactions-module)
   * [Python Character Classes](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Class-Definitions)
