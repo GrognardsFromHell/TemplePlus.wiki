@@ -12,7 +12,7 @@ A class will always have an accompanying Modifier (a.k.a Condition). This Modifi
 
 Most classes will usually have associated feats that make use of the Modifier system as well.
 
-Finally, class abilities that require advanced targeting (such as multi-targeting or AoE) may implemented as spells. One such example is the Bard's new multi-targeting songs. For that matter, spell enums for class abilities should use the 3000-3999 range.
+Finally, class abilities that require advanced targeting (such as multi-targeting or AoE) may be implemented as spells. One such example is the Bard's new multi-targeting songs. For that matter, spell enums for class abilities should use the 3000-3999 range.
 
 ## Getting started
 
