@@ -1,7 +1,7 @@
 # Intro
 Temple+ allows definition of new character classes via python scripts. In addition, this allows you to alter many properties of the existing base classes.
 
-The core component of this system is the character specification script. It contains various function that define basic class properties, such as Hit Die type, class skills, class feats and much more.
+The core component of this system is the character specification script. It contains various functions that define basic class properties, such as Hit Die type, class skills, class feats and much more.
 
 Making a new character class will also generally make extensive use of the other systems mentioned here:
 * [Python Actions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Actions)
