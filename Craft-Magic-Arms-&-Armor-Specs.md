@@ -2,8 +2,8 @@ File: tprules/craft_maa_specs.tab
 
 Format: tab separated strings (.tab file)
 The fields are:  
-		id - number  
-		modifier name - name of the associated modifier  
+    id - number  
+    modifier name - name of the associated modifier  
 		flags - IEST_* flags  
 		effBonus - effective armor bonus (used to scale the cost of the enhancement)  
 		enhBonus - enhancement bonus. Must be specified even if 0.  
