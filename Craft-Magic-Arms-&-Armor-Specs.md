@@ -2,6 +2,7 @@ File: tprules/craft_maa_specs.tab
 
 Format: tab separated strings (.tab file)
 The fields are:  
+
     id - number  
     modifier name - name of the associated modifier  
 		flags - IEST_* flags  
