@@ -8,6 +8,7 @@
 * [Modding](https://github.com/GrognardsFromHell/TemplePlus/wiki/Modding)
   * [Files](https://github.com/GrognardsFromHell/TemplePlus/wiki/Files)
   * [Scripting API](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Scripting-API)
+  * [Crafting Specs](https://github.com/GrognardsFromHell/TemplePlus/wiki/Craft-Magic-Arms-&-Armor-Specs)
   * [New Feats](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Feats)
   * [New Indicators](https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators)
   * [Portrait Packs](https://github.com/GrognardsFromHell/TemplePlus/wiki/PC-Portraits)
