@@ -55,6 +55,8 @@ mes\description.mes | mes\description\ | *.mes
 mes\long_description.mes | mes\long_descr\ | *.mes
 mes\help.tab | mes\help\ | *.tab
 rules\partsys*.tab | rules\partsys\ | *.tab
+art\meshes\meshes.mes | art\meshes\ext\ | *.mes
+rules\addmesh.mes | rules\addmeshes\ | *.mes
 mes\spell.mes | mes\\**spells**\ | *.mes
 rules\spell_enums.mes | rules\spell_enums\ | *.mes
 sound\snd_*.mes | sound\user_sounds\ | *.mes
