@@ -1,8 +1,4 @@
-See here:
-
-https://rpgcodex.net/forums/index.php?threads/making-new-spells-for-toee.111837/
-
-* Relevant files
+# Relevant files
 1. The python script file
   located in data\scr\
   Of the form spellxxx - abcd.py
@@ -16,3 +12,8 @@ https://rpgcodex.net/forums/index.php?threads/making-new-spells-for-toee.111837/
   data\rules\partsys1.tab
 1. Spell event sound effects
   data\sound\snd_spells.mes
+
+See here:
+
+https://rpgcodex.net/forums/index.php?threads/making-new-spells-for-toee.111837/
+ 
