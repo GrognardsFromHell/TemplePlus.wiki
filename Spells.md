@@ -24,6 +24,23 @@ To start you off, take a look at existing files for spells that are similar to t
 
 If there's nothing even remotely similar, odds are it's complicated to do and/or requires a high level of know-how and effort. As in months of learning and work, depending on how faithful you want to be to the spell. I believe all the low-hanging fruit have been picked by previous generations of modders, but who knows.
 
+# Spell Enums
+
+Spell enums (or spell numbers) are unique identifiers for spell entries. They must match across the python script and rules\spells entry. They are also used to obtain the sound IDs from snd_spells.mes, and various other things.
+
+Vanilla ToEE allows spell enums up to 801. In Temple+ this has been expanded up to 3999.
+
+## Reserved ranges
+600-699 are reserved for creature spell-like abilities.
+802-813 are reserved for internal Engine usage (these represent the empty spell slots for each level)
+850-900 reserved for Etharil
+901-950 reserved for Kosiciel
+951-999 reserved for Endarire
+1605-1614 are reserved for internal Engine usage (these represent the spell level labels).
+3000-3999 are reserved for spell-like class abilities (for example: the new Bard songs).
+Besides that, most of the enums in the range of 1-800 are already taken by either pre-existing D20 spells or other people's mods (notably Rudy's mod). Hence you should take advantage of the expanded range in Temple+ if you wish to add new spells - please reserve enums for your personal use.
+
+
 
 ***
 
