@@ -38,6 +38,7 @@ Vanilla ToEE allows spell enums up to 801. In Temple+ this has been expanded up 
 * 951-999 reserved for Endarire
 * 1605-1614 are reserved for internal Engine usage (these represent the spell level labels).
 * 3000-3999 are reserved for spell-like class abilities (for example: the new Bard songs).  
+
 Besides that, most of the enums in the range of 1-800 are already taken by either pre-existing D20 spells or other people's mods (notably Rudy's mod). Hence you should take advantage of the expanded range in Temple+ if you wish to add new spells - please reserve enums for your personal use.
 
 
