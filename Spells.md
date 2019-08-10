@@ -82,6 +82,13 @@ The 'sp-XXX' effects are all hardcoded. You can find a list of them here:
 
 [Conditions List](https://github.com/GrognardsFromHell/DllDocumentation/wiki/Conditions-(List))
 
+You can sometimes mix and match different effects to create new spells, and some things can be emulated with clever workarounds. But sometimes you won't find anything suitable, and workarounds can be be bug-prone or clunky.
+
+It is fortunately possible to create completely new spell effects using Temple+'s [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers).
+
+This is quite a bit more complex than normal ToEE scripting, but it's the only way you can have new AoE effects for example, or otherwise create spell effects that don't have 'baggage' from other spells.
+
+
 See here:
 
 https://rpgcodex.net/forums/index.php?threads/making-new-spells-for-toee.111837/
