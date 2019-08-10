@@ -18,11 +18,18 @@ You may notice there's also a file data\rules\SpellList.mes. It does nothing and
 
 There's also data\rules\spell_enum.mes. This one is irrelevant for Temple+
 
+***
+
+
 # Starting Out
 
 To start you off, take a look at existing files for spells that are similar to those you want to create. They are for the most part self explanatory, though there are some gotchas.
 
 If there's nothing even remotely similar, odds are it's complicated to do and/or requires a high level of know-how and effort. As in months of learning and work, depending on how faithful you want to be to the spell. I believe all the low-hanging fruit have been picked by previous generations of modders, but who knows.
+
+
+***
+
 
 # Spell Enums
 
@@ -42,8 +49,28 @@ Vanilla ToEE allows spell enums up to 801. In Temple+ this has been expanded up 
 Besides that, most of the enums in the range of 1-800 are already taken by either pre-existing D20 spells or other people's mods (notably Rudy's mod). Hence you should take advantage of the expanded range in Temple+ if you wish to add new spells - please reserve enums for your personal use.
 
 
+***
+
+## Cleric Domain Spells
+
+There are 22 domains in ToEE (23 including "Domain Special" which is used by monsters).
+There's a decent summary of available domain spells in Co8 8.1.0 here. You can also use the ingame wiki.
+
+## Additional Spells
+Co8 has released a tragically obscure addon for 8.1.0 with expanded domain spells and several other new spells here. Noting this here to prevent duplicate work and also to maintain compatibility with that addon.
+
 
 ***
+
+# Python Scripts
+
+Besides looking at other spell scripts, you can refer to the Scripting API page for information on available python methods (commands). It's also possible to request new ones for Temple+ :)
+
+Other than that you can refer to general ToEE modding tutorials:
+Ted's ToEE Modding Tutorials (available as PDF)
+Co8 technical reference
+
+It's also recommended to use a good IDE for editing scripts - you'll catch silly errors early this way and save yourself a bit of hair pulling. I personally recommend PyCharm (get the free Community edition).
 
 See here:
 
