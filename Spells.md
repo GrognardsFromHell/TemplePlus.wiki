@@ -97,7 +97,7 @@ http://www.co8.org/community/index.php?threads/particle-system-tutorial.7317/
 
 There's also a particle system editor that Pugmeister made. It's a bit clunky and not quite full featured, but it has one huge advantage over the V2brute - you can see the result of modifications instantly.
 
-[Download particle editor.]https://ci.appveyor.com/api/buildjobs/ir38w9u4c2cyppau/artifacts/TemplePlusTools-0.1.0-pre%2B1186.zip
+[Download particle editor.](https://ci.appveyor.com/api/buildjobs/ir38w9u4c2cyppau/artifacts/TemplePlusTools-0.1.0-pre%2B1186.zip)
 
 See here:
 
