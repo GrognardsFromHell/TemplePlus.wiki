@@ -40,9 +40,6 @@ Vanilla ToEE allows spell enums up to 801. In Temple+ this has been expanded up 
 ## Reserved ranges
 * 600-699 are reserved for creature spell-like abilities.
 * 802-813 are reserved for internal Engine usage (these represent the empty spell slots for each level)
-* 850-900 reserved for Etharil
-* 901-950 reserved for Kosiciel
-* 951-999 reserved for Endarire
 * 1605-1614 are reserved for internal Engine usage (these represent the spell level labels).
 * 3000-3999 are reserved for spell-like class abilities (for example: the new Bard songs).  
 
