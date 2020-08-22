@@ -5,7 +5,7 @@
 1. **HD resolution support**
 1. **Pathfinding Improvements**  
    Better long range navigation, reduced "zig-zag" phenomenon
-1. **UI Improvements**
+1. **UI Improvements**  
    Alt-click to sell items when bartering, ctrl-click to quickly increase skill points when leveling up  
    Right-click to assign stats in character creation  
    Enter key to confirm various dialogs  
