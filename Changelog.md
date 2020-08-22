@@ -1,5 +1,3 @@
-# **Temple+ Changelog**
-
 **Current Release: 1.0.81**
 
 [B]Improvements[/B]
