@@ -14,93 +14,79 @@
     * Added ImGui library for debug UIs
     * Capped scrolling speed to 66 FPS equivalent to accommodate fast modern systems
 1. Dynamic party composition:
-[LIST]
-* PC/NPC ratio is now flexible
-* Added ability to temporarily leave PCs at the Hommlet Inn and re-add them later with all stats and equipment intact. (with Co8 only)
-[/LIST]
-* New Classes:
-[LIST]
-* Prestige Classes: Arcane Archer, Arcane Trickster, Assassin, Blackguard, Dwarven Defender, Duelist, Eldritch Knight, Mystic Theurge
-* Non-core classes: (enabled with Non-Core Materials option)
-* Beguiler
-* Favored Soul
-* Fochlucan Lyrist
-
-* Scout
-* Swashbuckler
-
-* Warmage
-[/LIST]
-* New playable Races: (to enable, enter the House Rules configuration menu)
-[LIST]
-* Subraces: Aasimar, Aquatic Elf, Drow, Duergar, Ghostwise Halfling, Gold Dwarf, Gray Elf, Strongheart Halfling, Svirfneblin, Tallfellow Halfling, Tiefling, Wild Elf, Wood Elf
-* Monstrous Races:
-[LIST]
-* Hill Giant
-* Troll
-[/LIST]
-[/LIST]
-* New Feats Added:
-[LIST]
-* Deadly Precision
-* Divine Might
-* Greater Two-Weapon Fighting
-* Greater Weapon Specialization
-* Improved Disarm
-* Improved Precise Shot
-* Reckless Offense
-* Sharp-Shooting
-* Superior Expertise
-* Barbarian Rage high level feats: Greater Rage, Indomitable Will, Tireless Rage, Mighty Rage
-* Monk high level feats: Diamond Soul, Quivering Palm, Empty Body, Perfect Self
-* Non-Core feats: (Need to enable Non-Core Materials)
-[LIST]
-* Augment Healing
-* Battle Caster
-* Craven
-* Daring Outlaw
-* Deadly Defense
-* Deft Opportunist
-* Divine Armor
-* Divine Shield
-* Divine Spell Power
-* Divine Vigor
-* Extend Rage
-* Extra Music
-* Extra Rage
-* Extra Smiting
-* Extra Stunning
-* Extra Wild Shape
-* Favored Power Attack
-* Improved Buckler Defense
-* Improved Favored Enemy
-* Improved Rapid Shot
-* Improved Skirmish
-* Lingering Song
-* Melee Weapon Mastery
-* Melodic Casting
-* Natural Bond
-* Oaken Resilience
-* Oversized two-weapon fighting
-* Pain Touch
-* Power Critical
-* Powerful Charge, Greater Powerful Charge
-* Practiced Spellcaster
-* Quicken Turn Undead
-* Ranged Weapon Mastery
-* Rapid Metamagic
-* Reckless Rage
-* Staggering Strike
-* Sudden Empower/Enlarge/Extend/Maximize/Quicken/Silent/Still/Widen
-* Swift Ambusher
-* Telling Blow
-* Two Weapon Rend
-* Versatile Unarmed Strike
-* Vexing Flanker
-* Wolverine's Rage
-[/LIST]
-[/LIST]
-* New spells: (Co8 only)
+    * PC/NPC ratio is now flexible
+    * Added ability to temporarily leave PCs at the Hommlet Inn and re-add them later with all stats and equipment intact. (with Co8 only)
+1. New Classes:
+    * Prestige Classes: Arcane Archer, Arcane Trickster, Assassin, Blackguard, Dwarven Defender, Duelist, Eldritch Knight, Mystic Theurge
+    * Non-core classes: (enabled with Non-Core Materials option)
+    * Beguiler
+    * Favored Soul
+    * Fochlucan Lyrist
+    * Scout
+    * Swashbuckler
+    * Warmage
+1. New playable Races: (to enable, enter the House Rules configuration menu)
+    * Subraces: Aasimar, Aquatic Elf, Drow, Duergar, Ghostwise Halfling, Gold Dwarf, Gray Elf, Strongheart Halfling, Svirfneblin, Tallfellow Halfling, Tiefling, Wild Elf, Wood Elf
+    * Monstrous Races:
+        * Hill Giant
+        * Troll
+1. New Feats Added:
+    * Deadly Precision
+    * Divine Might
+    * Greater Two-Weapon Fighting
+    * Greater Weapon Specialization
+    * Improved Disarm
+    * Improved Precise Shot
+    * Reckless Offense
+    * Sharp-Shooting
+    * Superior Expertise
+    * Barbarian Rage high level feats: Greater Rage, Indomitable Will, Tireless Rage, Mighty Rage
+    * Monk high level feats: Diamond Soul, Quivering Palm, Empty Body, Perfect Self
+    * Non-Core feats: (Need to enable Non-Core Materials)
+        * Augment Healing
+        * Battle Caster
+        * Craven
+        * Daring Outlaw
+        * Deadly Defense
+        * Deft Opportunist
+        * Divine Armor
+        * Divine Shield
+        * Divine Spell Power
+        * Divine Vigor
+        * Extend Rage
+        * Extra Music
+        * Extra Rage
+        * Extra Smiting
+        * Extra Stunning
+        * Extra Wild Shape
+        * Favored Power Attack
+        * Improved Buckler Defense
+        * Improved Favored Enemy
+        * Improved Rapid Shot
+        * Improved Skirmish
+        * Lingering Song
+        * Melee Weapon Mastery
+        * Melodic Casting
+        * Natural Bond
+        *  Oaken Resilience
+        *  Oversized two-weapon fighting
+        *  Pain Touch
+        *  Power Critical
+        *  Powerful Charge, Greater Powerful Charge
+        *  Practiced Spellcaster
+        *  Quicken Turn Undead
+        *  Ranged Weapon Mastery
+        *  Rapid Metamagic
+        *  Reckless Rage
+        *  Staggering Strike
+        *  Sudden Empower/Enlarge/Extend/Maximize/Quicken/Silent/Still/Widen
+        *  Swift Ambusher
+        *  Telling Blow
+        *  Two Weapon Rend
+        *  Versatile Unarmed Strike
+        *  Vexing Flanker
+        *  Wolverine's Rage
+1. New spells: (Co8 only)
 [LIST]
 * Foresight
 * Mind Blank
