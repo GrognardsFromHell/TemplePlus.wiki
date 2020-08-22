@@ -1,9 +1,9 @@
 **Current Release: 1.0.81**
 
-[B]Improvements[/B]
-[LIST=1]
-[*]Faster loading time
-[*]Display:
+**Improvements**
+
+1. Faster loading time
+2. Display:
 [LIST]
 [*]Upgraded to DX11
 [*]Fake-fullscreen mode, eliminates mode switching and makes alt+tabbing more convenient
