@@ -184,7 +184,7 @@ AI uses this too when disarmed so you can't completely cheese it!
 * Python:
 [LIST]
 * Python upgraded to 2.7
-* Python API vastly expanded
+* Python API vastly expanded (e.g.[ObjHandle methods](https://github.com/GrognardsFromHell/TemplePlus/blob/43643d458a4f000b6a7e6d8077b8b60d746cf66b/TemplePlus/python/python_object.cpp#L3488))
 * Added Pybind11 plugin to allow exposing C++ classes & functions to Python.
 * New python module "tpdp" for extending ToEE Modifiers (Conditions) via Python.
 See pymod_example.py inside tpgamefiles.dat.
