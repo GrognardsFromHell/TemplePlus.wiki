@@ -13,11 +13,11 @@
    Enter key to confirm various dialogs  
    "Next" button for looting
 1. **New Races & Classes**  
-   8 Prestige Classes such as the Arcane Trickster, Dwarven Defender, Mystic Theurge  
-   6 new classes such as Favored Soul, Swashbuckler, Warmage
+   8 Prestige Classes such as Arcane Trickster, Dwarven Defender, Mystic Theurge  
+   6 new Base Classes such as Favored Soul, Swashbuckler, Warmage
 1. **New Feats and combat actions**  
    Over 60 new feats including Battlecaster, Divine Might, Practised Spellcaster, Sudden Metamagic
-   Disarm Attack and Trip Attack of Opportunity
+   Disarm Attack, make Trip Attack of Opportunity & use Trips attack as part of Full Attacks
 1. **House Rules options**  
    Including fog of war settings, townsfolk tolerating monstrous companions, fast sneak animation
 1. **AI enhancements & fixes**  
