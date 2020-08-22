@@ -16,7 +16,7 @@
    8 Prestige Classes such as Arcane Trickster, Dwarven Defender, Mystic Theurge  
    6 new Base Classes such as Favored Soul, Swashbuckler, Warmage
 1. **New Feats and combat actions**  
-   Over 60 new feats including Battlecaster, Divine Might, Practised Spellcaster, Sudden Metamagic
+   Over 60 new feats including Battlecaster, Divine Might, Practised Spellcaster, Sudden Metamagic,
    Disarm Attack, make Trip Attack of Opportunity & use Trips attack as part of Full Attacks
 1. **House Rules options**  
    Including fog of war settings, townsfolk tolerating monstrous companions, fast sneak animation
