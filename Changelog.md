@@ -3,19 +3,17 @@
 **Improvements**
 
 1. Faster loading time
-2. Display:
-[LIST]
-[*]Upgraded to DX11
-[*]Fake-fullscreen mode, eliminates mode switching and makes alt+tabbing more convenient
-[*]Windowed mode resolution is now configurable
-[*]Lifted resolution limit, 1920x1080 and 1920x1200 now supported
-[*]New Movie playback method (fixes the flicker on Win10)
-[*]Thorough rendering reform to improve performance on lower end systems
-[*]Font Rendering with DirectWrite, with configurable font replacement mapping (tpdata\fonts\mapping.json)
-[*]Added ImGui library for debug UIs
-[*]Capped scrolling speed to 66 FPS equivalent to accommodate fast modern systems
-[/LIST]
-[*]Dynamic party composition:
+1. Display:
+* Upgraded to DX11
+*Fake-fullscreen mode, eliminates mode switching and makes alt+tabbing more convenient
+* Windowed mode resolution is now configurable
+* Lifted resolution limit, 1920x1080 and 1920x1200 now supported
+* New Movie playback method (fixes the flicker on Win10)
+* Thorough rendering reform to improve performance on lower end systems
+* Font Rendering with DirectWrite, with configurable font replacement mapping (tpdata\fonts\mapping.json)
+* Added ImGui library for debug UIs
+* Capped scrolling speed to 66 FPS equivalent to accommodate fast modern systems
+1. Dynamic party composition:
 [LIST]
 [*]PC/NPC ratio is now flexible
 [*]Added ability to temporarily leave PCs at the Hommlet Inn and re-add them later with all stats and equipment intact. (with Co8 only)
