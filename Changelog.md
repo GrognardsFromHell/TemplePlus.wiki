@@ -6,13 +6,13 @@
 1. **Pathfinding Improvements**  
    Better long range navigation, reduced "zig-zag" phenomenon
 1. **UI Improvements**
-   * Alt-click to sell items when bartering, ctrl-click to quickly increase skill points when leveling up
-   * Right-click to assign stats in character creation
-   * Enter key to confirm various dialogs
-   * "Next" button for looting
+   Alt-click to sell items when bartering, ctrl-click to quickly increase skill points when leveling up  
+   Right-click to assign stats in character creation  
+   Enter key to confirm various dialogs  
+   "Next" button for looting
 1. **Bug fixes**
-   * Many crash issues and hangs fixed, such as the infamous Elemental Node lag and Scather hang
-   * Many spell & ability fixes
+   Many crash issues and hangs fixed, such as the infamous Elemental Node lag and Scather hang  
+   Many spell & ability fixes  
 1. **New Races & Classes, Prestige Classes**
 1. **New Feats (60+) and combat actions** such as Disarm and Trip Attack of Opportunity
 1. **House Rules options**
