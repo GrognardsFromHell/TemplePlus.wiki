@@ -100,217 +100,160 @@
    * Hotkey configuration now gets saved to file, and applies it to new games
    * Spellbook now sorted alphabetically
    * Character Creation:
-[LIST]
-* Expanded character creation portraits to 8
-* When picking rolled stats, can now right click to assign stats
-[/LIST]
-* Added MMB scrolling (hold and move to scroll)
-* Item tooltip when buying items will warn of item non-proficiency
-* Expanded the scrolling margin in windowed mode
-* Item Crafting:
-[LIST]
-* Alt-clicking the Create button will keep the window open
-* Improved automatic item naming:
-Will automatically remove the "Masterwork" from the name, update the bonus, and prepend the other effects (so e.g. instead of "Masterwork Ranseur +1 +2 Holy" you'll automatically get "Holy Ranseur +2" in the item name box)
-* Added tooltips for enchantment requirements
-* Enhancement bonus has its own +/- buttons for ease of use
-* Widened UI to accommodate longer names / size 12 font
-[/LIST]
-* Item description box extra information:
-[LIST]
-* Caster Level and Spell School for Potions & Scrolls
-* Whether scrolls are Divine or Arcane
-* Remaining charges for Wands
-[/LIST]
-* Crafted wands will have their Caster Level appended to their name
-* Console: Replaced with entirely new UI, including menus
-* Levelup lists for Feats & Spells now use the Priory-12 font (as in Co8), made text boxes slightly bigger / more spaced out
-* Added Enter key shortcut support for:
-[LIST]
-* UI popup . Affects the "Overwrite save game?", "Are you sure you want to remove this character?" dialogs and a few others.
-* Item Transfer Slider UI
-* Multi-select target picker UI.
-[/LIST]
-* Bardic Music remaining uses displayed in the radial menu.
-* Radial menu inventory item will display quantity (charges / number of items in the stack) for potions, scrolls and wands.
-
-* Added charges remaining display for Staffs in inventory UI box
-* Improved Pickpocket feedback on usage result
-* Added Arcane Spell Failure roll to roll history console
-* Ability to right click to assign stats in character creation
-* Ctrl+click in character creation/levelup Skill Increase button will increment by 4. (Alt+click works too)
-* Added "Next" button to looting UI. Allows for quickly cycling nearby lootable critters.
-[/LIST]
-* High level class features: (levels 11+)
-[LIST]
-* XP table now scales to level 20 properly
-
-* Druids:
-[LIST]
-* Extended Animal Companions to level 13 (added Dire Bear)
-* Extended Wild Shape to include Dire Bear (at level 12) and Elementals (Large Elementals at level 16, Huge Elementals at 20)
-Also extended times per day to higher levels (5/day at 14 and 6/day at 18)
-[/LIST]
-* Rangers get Combat Style Mastery benefits (Improved Precise Shot or Greater Two Weapon Fighting) at level 11.
-* Barbarians:
-[LIST]
-* Damage Reduction now extends to higher levels (up to DR 5 at level 19+)
-* Barbarian Rage upgrade feats (Greater Rage, Indomitable Will, Tireless Rage, Mighty Rage)
-[/LIST]
-* Monk feats: Diamond Soul, Quivering Palm, Empty Body, Perfect Self
-* Bards:
-[LIST]
-* Added bard songs Suggestion, Inspire Heroics, Song of Freedom, Mass Suggestion
-* Fascinate is now multitargeting (however, targets will get to roll a saving throw every round in combat!)
-* Inspire Greatness & Heroics multitageting
-[/LIST]
-[/LIST]
-* New Tactical Combat Options:
-[LIST]
-* Disarm attack
-[LIST]
-* Including +2 bonuses to weapons: Ranseur, Spiked Chain, Nunchaku, Flails
-* For those disarmed - "Retrieve Disarmed Weapon" action becomes available to retrieve the disarmed weapon, if possible. Will provoke an AoO if done within combat.
-AI uses this too when disarmed so you can't completely cheese it!
-[/LIST]
-* Disable Attacks of Opportunity radial menu option (in case you want to preserve your invisibility / sneak status and such)
-* Aid Another - Wake Up (to wake up characters put to sleep)
-* Trip Attack of Opportunity radial menu option - will make your character do Trip attacks on AoOs instead of normal attacks. Requires Improved Trip.
-* Ability to do Trip Attacks as part of Full Attacks.
-* Added "Prefer One-Handed Wield" option to let characters with Bucklers go one-handed rather than two-handed with their weapons.
-* Added option for default action being 5 foot step + full attack when possible.
-[/LIST]
-* Dungeon Master UI that allows you to spawn creatures and modify them.
-* Python:
-[LIST]
-* Python upgraded to 2.7
-* Python API vastly expanded (e.g.[ObjHandle methods](https://github.com/GrognardsFromHell/TemplePlus/blob/43643d458a4f000b6a7e6d8077b8b60d746cf66b/TemplePlus/python/python_object.cpp#L3488))
-* Added Pybind11 plugin to allow exposing C++ classes & functions to Python.
-* New python module "tpdp" for extending ToEE Modifiers (Conditions) via Python.
-See pymod_example.py inside tpgamefiles.dat.
-* New python builtin module "char_editor" for levelup related things.
-See rules\char_class inside tpgamefiles.dat.
-* New python builtin module "tpactions" for action related things.
-See rules\d20_actions inside tpgamefiles.dat.
-[/LIST]
-* AI & Monster Abilities
-[LIST]
-* Will attempt to retrieve Disarmed weapons
-* Added "Break Free" action across the board (replaces the old "Elixir of Break Free" workaround)
-* Added Rend for Trolls
-* Improved AI targeting intelligence to exclude Spiritual Weapons, warded creatures (from spells like Otiluke's Resilient Sphere), and low-threat summons
-* Intelligent AI characters (int > 3) will wake each other up when put to sleep.
-* Added "Tripping Bite" condition for wolves
-* AI will check for nearby opponents before using potions (to prevent provoking AoOs)
-* AI will now sensibly take 5' steps (e.g. to take advantage of Full Attacks if the target is just out of range)
-
-* AI will now regard threat level before taking 5' step (i.e. it will disregard things such as low level summons when deciding whether to back off with a 5' step)
-
-* Improved AI combat activation (KOS AIs will trigger others who are within sight or a short pathable distance, so no more triggering mobs one by one)
-* Archers with no LOS will attempt to approach targets until they have LOS.
-* AI can now throw daggers
-[/LIST]
-* House Rules Options
-[LIST]
-* Freely configurable amount of Point Buy points
-* Max Level raised up to 50 (experimental; change "Max Level" in the configuration utility to enable)
-* HP on levelup configurable to: Normal (random as usual), Average or Max
-* NPC Hitdice configurable: Normal, Average or Max
-* Allow XP overflow option, so it can accumulate beyond the next level's XP
-* Slower Levelling option - substantially slows down XP gain after level 3 so you lag 1-2 levels behind a normal game
-* Fog of War options (normal, unfogged, always fogged)
-* Tolerant Townsfolk option (NPCs will converse with you even if you have monstrous party members)
-* Transparent NPC Stats (shows NPC exact HP and NPC followers' stats in the character UI)
-* Option to disable doors re-locking
-* AIs alerting each other across rooms toggle option
-* Lax Rules options to ease some restrictions:
-[LIST]
-* No alignment requirements for Prestige Classes
-* No spell requirements for crafting Magic Arms & Armor and Craft Wondrous Items
-* Point buy stats uncapped (so you can go over 18 and below 8)
-* No alignment restrictions on party members with respect to party alignment
-* Cancels multiclass XP reduction penalties
-[/LIST]
-[/LIST]
-* Pathfinding improvements
-[LIST]
-* Path nodes can now store the actual distance it takes to travel to their neighbours
-* Maps store precomputed clearance information for faster short-range pathfinding, affording more PF polls for the AI
-* PF zigzagging reduced
-* AI will check if target is surrounded before attempting impossible (and thus costly!) PF queries; speeds up combat for solo characters against many enemies
-* Added some wiggle room for AI Flanking attempts (AIs will now check a range of angles instead of just the diametrically opposed location)
-* General improvements to AI PF to reduce chance of failing to navigate to a target.
-[/LIST]
+     * Expanded character creation portraits to 8
+     * When picking rolled stats, can now right click to assign stats
+   * Added MMB scrolling (hold and move to scroll)
+   * Item tooltip when buying items will warn of item non-proficiency
+   * Expanded the scrolling margin in windowed mode
+   * Item Crafting:
+     * Alt-clicking the Create button will keep the window open
+     * Improved automatic item naming:
+     Will automatically remove the "Masterwork" from the name, update the bonus, and prepend the other effects (so e.g. instead of "Masterwork Ranseur +1 +2 Holy" you'll automatically get "Holy Ranseur +2" in the item name box)
+     * Added tooltips for enchantment requirements
+     * Enhancement bonus has its own +/- buttons for ease of use
+     * Widened UI to accommodate longer names / size 12 font
+   * Item description box extra information:
+        * Caster Level and Spell School for Potions & Scrolls
+        * Whether scrolls are Divine or Arcane
+        * Remaining charges for Wands
+   * Crafted wands will have their Caster Level appended to their name
+   * Console: Replaced with entirely new UI, including menus
+   * Levelup lists for Feats & Spells now use the Priory-12 font (as in Co8), made text boxes slightly bigger / more spaced out
+   * Added Enter key shortcut support for:
+        * UI popup . Affects the "Overwrite save game?", "Are you sure you want to remove this character?" dialogs and a few others.
+        * Item Transfer Slider UI
+        * Multi-select target picker UI.
+   * Bardic Music remaining uses displayed in the radial menu.
+   * Radial menu inventory item will display quantity (charges / number of items in the stack) for potions, scrolls and wands.
+   * Added charges remaining display for Staffs in inventory UI box
+   * Improved Pickpocket feedback on usage result
+   * Added Arcane Spell Failure roll to roll history console
+   * Ability to right click to assign stats in character creation
+   * Ctrl+click in character creation/levelup Skill Increase button will increment by 4. (Alt+click works too)
+   * Added "Next" button to looting UI. Allows for quickly cycling nearby lootable critters.
+1. High level class features: (levels 11+)
+   * XP table now scales to level 20 properly
+   * Druids:
+        * Extended Animal Companions to level 13 (added Dire Bear)
+        * Extended Wild Shape to include Dire Bear (at level 12) and Elementals (Large Elementals at level 16, Huge Elementals at 20)
+        Also extended times per day to higher levels (5/day at 14 and 6/day at 18)
+   * Rangers get Combat Style Mastery benefits (Improved Precise Shot or Greater Two Weapon Fighting) at level 11.
+   * Barbarians:
+     * Damage Reduction now extends to higher levels (up to DR 5 at level 19+)
+     * Barbarian Rage upgrade feats (Greater Rage, Indomitable Will, Tireless Rage, Mighty Rage)
+   * Monk feats: Diamond Soul, Quivering Palm, Empty Body, Perfect Self
+   * Bards:
+        * Added bard songs Suggestion, Inspire Heroics, Song of Freedom, Mass Suggestion
+        * Fascinate is now multitargeting (however, targets will get to roll a saving throw every round in combat!)
+        * Inspire Greatness & Heroics multitageting
+1. New Tactical Combat Options:
+   * Disarm attack
+     * Including +2 bonuses to weapons: Ranseur, Spiked Chain, Nunchaku, Flails
+     * For those disarmed - "Retrieve Disarmed Weapon" action becomes available to retrieve the disarmed weapon, if possible. Will provoke an AoO if done within combat.
+      AI uses this too when disarmed so you can't completely cheese it!
+   * Disable Attacks of Opportunity radial menu option (in case you want to preserve your invisibility / sneak status and such)
+   * Aid Another - Wake Up (to wake up characters put to sleep)
+   * Trip Attack of Opportunity radial menu option - will make your character do Trip attacks on AoOs instead of normal attacks. Requires Improved Trip.
+   * Ability to do Trip Attacks as part of Full Attacks.
+   * Added "Prefer One-Handed Wield" option to let characters with Bucklers go one-handed rather than two-handed with their weapons.
+   * Added option for default action being 5 foot step + full attack when possible.
+1. Dungeon Master UI that allows you to spawn creatures and modify them.
+1. Python:
+    * Python upgraded to 2.7
+    * Python API vastly expanded (see e.g. [ObjHandle methods](https://github.com/GrognardsFromHell/TemplePlus/blob/43643d458a4f000b6a7e6d8077b8b60d746cf66b/TemplePlus/python/python_object.cpp#L3488))
+    * Added Pybind11 plugin to allow exposing C++ classes & functions to Python.
+    * New python module "tpdp" for extending ToEE Modifiers (Conditions) via Python.
+    See pymod_example.py inside tpgamefiles.dat.
+    * New python builtin module "char_editor" for levelup related things.
+    See rules\char_class inside tpgamefiles.dat.
+    * New python builtin module "tpactions" for action related things.
+    See rules\d20_actions inside tpgamefiles.dat.
+1. AI & Monster Abilities
+    * Will attempt to retrieve Disarmed weapons
+    * Added "Break Free" action across the board (replaces the old "Elixir of Break Free" workaround)
+    * Added Rend for Trolls
+    * Improved AI targeting intelligence to exclude Spiritual Weapons, warded creatures (from spells like Otiluke's Resilient Sphere), and low-threat summons
+    * Intelligent AI characters (int > 3) will wake each other up when put to sleep.
+    * Added "Tripping Bite" condition for wolves
+    * AI will check for nearby opponents before using potions (to prevent provoking AoOs)
+    * AI will now sensibly take 5' steps (e.g. to take advantage of Full Attacks if the target is just out of range)
+    * AI will now regard threat level before taking 5' step (i.e. it will disregard things such as low level summons when deciding whether to back off with a 5' step)
+    * Improved AI combat activation (KOS AIs will trigger others who are within sight or a short pathable distance, so no more triggering mobs one by one)
+    * Archers with no LOS will attempt to approach targets until they have LOS.
+    * AI can now throw daggers
+1. House Rules Options
+    * Freely configurable amount of Point Buy points
+    * Max Level raised up to 50 (experimental; change "Max Level" in the configuration utility to enable)
+    * HP on levelup configurable to: Normal (random as usual), Average or Max
+    * NPC Hitdice configurable: Normal, Average or Max
+    * Allow XP overflow option, so it can accumulate beyond the next level's XP
+    * Slower Levelling option - substantially slows down XP gain after level 3 so you lag 1-2 levels behind a normal game
+    * Fog of War options (normal, unfogged, always fogged)
+    * Tolerant Townsfolk option (NPCs will converse with you even if you have monstrous party members)
+    * Transparent NPC Stats (shows NPC exact HP and NPC followers' stats in the character UI)
+    * Option to disable doors re-locking
+    * AIs alerting each other across rooms toggle option
+    * Lax Rules options to ease some restrictions:
+      * No alignment requirements for Prestige Classes
+      * No spell requirements for crafting Magic Arms & Armor and Craft Wondrous Items
+      * Point buy stats uncapped (so you can go over 18 and below 8)
+      * No alignment restrictions on party members with respect to party alignment
+      * Cancels multiclass XP reduction penalties
+3. Pathfinding improvements
+    [LIST]
+    * Path nodes can now store the actual distance it takes to travel to their neighbours
+    * Maps store precomputed clearance information for faster short-range pathfinding, affording more PF polls for the AI
+    * PF zigzagging reduced
+    * AI will check if target is surrounded before attempting impossible (and thus costly!) PF queries; speeds up combat for solo characters against many enemies
+    * Added some wiggle room for AI Flanking attempts (AIs will now check a range of angles instead of just the diametrically opposed location)
+    * General improvements to AI PF to reduce chance of failing to navigate to a target.
+    [/LIST]
 * Spell Improvements
-[LIST]
-* Added Wall of Fire spell (available for Co8 users only since it's new-content oriented)
-* Read Magic will now identify all of your party's scrolls and potions with a single casting, if cast in a safe area.
-* Casting Defensively will now forego the concentration check outside of combat.
-* Cause Fear effect tooltip will denote whether it's a Shaken or Frightened status
-* Summon spells by AI casters will transfer over the caster's factions (so that AIs don't attack their summons, and modders no longer have to create a special proto for every case)
-* Touch spell charges will now not discharge unless the touch attempt is successful ("Holding the charge").
-* Added support for Weapon-like Spells, which will benefit from Sneak Attack damage
-Affected spells include:
-Scorching Ray, Chill Touch, Vampiric Touch, Produce Flame, Ray of Frost, Acid Splash, Melf's Acid Arrow, Inflict X Wounds, Disintegrate, Polar Ray, Meteor Swarm, Magic Stone, Searing Light, Flame Tongue
-* Dismiss spell now shows a submenu where you can select individual spells to dismiss
+    [LIST]
+    * Added Wall of Fire spell (available for Co8 users only since it's new-content oriented)
+    * Read Magic will now identify all of your party's scrolls and potions with a single casting, if cast in a safe area.
+    * Casting Defensively will now forego the concentration check outside of combat.
+    * Cause Fear effect tooltip will denote whether it's a Shaken or Frightened status
+    * Summon spells by AI casters will transfer over the caster's factions (so that AIs don't attack their summons, and modders no longer have to create a special proto for every case)
+    * Touch spell charges will now not discharge unless the touch attempt is successful ("Holding the charge").
+    * Added support for Weapon-like Spells, which will benefit from Sneak Attack damage
+    Affected spells include:
+    Scorching Ray, Chill Touch, Vampiric Touch, Produce Flame, Ray of Frost, Acid Splash, Melf's Acid Arrow, Inflict X Wounds, Disintegrate, Polar Ray, Meteor Swarm, Magic Stone, Searing Light, Flame Tongue
+    * Dismiss spell now shows a submenu where you can select individual spells to dismiss
 
-* Added the missing particle effects to Summon Nature's Ally and Summon Monster spells (Co8 only)
-[/LIST]
-* Crafting Improvements
-[LIST]
-* Expanded Craft Magic Arms & Armor:
-[/LIST]
-[INDENT][LIST]
-* +4 and +5 enhancement bonuses now possible
-* New weapon [URL='http://www.d20srd.org/srd/magicItems/magicWeapons.htm#speed']enchantments[/URL] available: Merciful, Seeking, Speed, Thundering, Wounding
-* New Armor/Shield enchantments available: Spell Resistance 15/17/19, Twilight Armor (-10% spell failure chance; available only with Non-Core Materials enabled), Freedom
-[/LIST][/INDENT]
-[LIST]
-* Altered Scribe Scroll and Craft Wand to support setting the caster level, with item cost adjusted.
+    * Added the missing particle effects to Summon Nature's Ally and Summon Monster spells (Co8 only)
+    [/LIST]
+1. Crafting Improvements
+   * Expanded Craft Magic Arms & Armor:
+        * +4 and +5 enhancement bonuses now possible
+        * New weapon [URL='http://www.d20srd.org/srd/magicItems/magicWeapons.htm#speed']enchantments[/URL] available: Merciful, Seeking, Speed, Thundering, Wounding
+        * New Armor/Shield enchantments available: Spell Resistance 15/17/19, Twilight Armor (-10% spell failure chance; available only with Non-Core Materials enabled), Freedom
+   * Altered Scribe Scroll and Craft Wand to support setting the caster level, with item cost adjusted.
+   * Crafted Wands now all have 50 charges too! (since you can no longer exploit the system by crafting at your current level without paying extra for it)
+1. Moddability
+   * New classes can be defined via scripts, and existing ones can similarly be altered:
+     * Spells per day, spells known per level, spell lists (you can now create custom spell lists for new classes), spell Readying Type (Vancian / Spontaneous)
+     * Class skills and Skill points per level
+     * Class bonus feats
+     * Hit Dice, BAB type, favored Saving Throw types
+   * New races definition infrastructure - similar to the above approach for Class definitions via script
+   * Many new python commands useful for modding
+   * Feat properties externalized to .tab file
+   * New feats definable via .txt files in rules\feats, with scriptable custom prereqs
+   * Python based definition of new Modifiers (aka Conditions)
+   * Externalized radial menu choices to the rules\spells definition files (this is through added support for "choices: " and "proto choices: " lines)
 
-* Crafted Wands now all have 50 charges too! (since you can no longer exploit the system by crafting at your current level without paying extra for it)
-[/LIST]
-* Moddability
-[LIST]
-* New classes can be defined via scripts, and existing ones can similarly be altered:
-[LIST]
-* Spells per day
-
-* Spells known per level
-
-* Spell List (you can now create custom spell lists for new classes)
-
-* Spell Readying Type (Vancian vs. Innate / Spontaneous)
-
-* Class skills and Skill points per level
-
-* Class bonus feats
-
-* Hit Dice
-
-* Base Attack Bonus type
-
-* Favored Saving throw types
-[/LIST]
-* New races definition infrastructure - similar to the above approach for Class definitions via script
-* Many new python commands useful for modding
-* Feat properties externalized to .tab file
-* New feats definable via .txt files in rules\feats, with scriptable custom prereqs
-* Python based definition of new Modifiers (aka Conditions)
-* Externalized radial menu choices to the rules\spells definition files (this is through added support for "choices: " and "proto choices: " lines)
-
-* New Action definitions via python files (rules\d20_actions)
-* Support for third-party extender files for many specification files, such as protos.tab. See info in [URL='https://github.com/GrognardsFromHell/TemplePlus/wiki/Files#extender-files']wiki entry[/URL].
-* rules\spells entries: extended Moebius' max_targets mod to the following format
-max_Target: -daabc
-So the max number of targets is then
-min(aa, ( caster_level - d + b) / (c+1)
-* Added infrastructure for defining new Status Indicators via formatted text file entries. See [URL='https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators']wiki entry[/URL].
-* Generalized Arcane Armor Spell Failure for use with Python Modifiers (use with new query key 
-EK_Q_Get_Arcane_Spell_Failure to modify item failure chance)
-* Added support for Wall-type spells
-[/LIST]
-* Added logging for to-hit rolls so you can see for yourself if the RNG is fair :)
+   * New Action definitions via python files (rules\d20_actions)
+   * Support for third-party extender files for many specification files, such as protos.tab. See info in [URL='https://github.com/GrognardsFromHell/TemplePlus/wiki/Files#extender-files']wiki entry[/URL].
+   * rules\spells entries: extended Moebius' max_targets mod to the following format
+   max_Target: -daabc
+   So the max number of targets is then
+   min(aa, ( caster_level - d + b) / (c+1)
+   * Added infrastructure for defining new Status Indicators via formatted text file entries. See [URL='https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators']wiki entry[/URL].
+   * Generalized Arcane Armor Spell Failure for use with Python Modifiers (use with new query key 
+   EK_Q_Get_Arcane_Spell_Failure to modify item failure chance)
+   * Added support for Wall-type spells
+1. Added logging for to-hit rolls so you can see for yourself if the RNG is fair :)
 * Implemented Trip Weapons (weapons that do not trigger AoO on trip attempts): Flails, Gnome Hooked Hammer, Guisarme, Halberd, Scythe, Sickle, Spiked Chain.
 * Added KotB support
 * (Co8) Ring of Resonance now works for Sorcerers and Bards too
@@ -325,8 +268,9 @@ EK_Q_Get_Arcane_Spell_Failure to modify item failure chance)
 * Camping will now consider HD for healing rate (so animal companions don't require a huge amount of days to rest).
 * Resting for 24 hours or more will trigger accelerated healing if you have a Druid or a Cleric in your party (to approximately account for casting healing spells in between rests - benefit is calculated as Cleric spell level * 5 or Druid spell level *4).
 * Added Walk Distance option to make characters walk short distances (instead of running). Walk distance is user configurable, override with holding ctrl and toggleable with numlock.
-[/LIST]
-[B]Bug Fixes[/B]
+
+
+## Bug Fixes
 [LIST=1]
 * Crash issues fixed:
 [LIST]
