@@ -4,8 +4,8 @@
 
 1. Faster loading time
 1. Display:
-* Upgraded to DX11
-*Fake-fullscreen mode, eliminates mode switching and makes alt+tabbing more convenient
+    * Upgraded to DX11
+    * Fake-fullscreen mode, eliminates mode switching and makes alt+tabbing more convenient
 * Windowed mode resolution is now configurable
 * Lifted resolution limit, 1920x1080 and 1920x1200 now supported
 * New Movie playback method (fixes the flicker on Win10)
