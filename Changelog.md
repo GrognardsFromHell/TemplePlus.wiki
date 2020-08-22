@@ -1,6 +1,6 @@
 **Current Release: 1.0.81**
 
-**Improvements**
+## **Improvements**
 
 1. Faster loading time
 1. Display:
@@ -68,41 +68,38 @@
         * Melee Weapon Mastery
         * Melodic Casting
         * Natural Bond
-        *  Oaken Resilience
-        *  Oversized two-weapon fighting
-        *  Pain Touch
-        *  Power Critical
-        *  Powerful Charge, Greater Powerful Charge
-        *  Practiced Spellcaster
-        *  Quicken Turn Undead
-        *  Ranged Weapon Mastery
-        *  Rapid Metamagic
-        *  Reckless Rage
-        *  Staggering Strike
-        *  Sudden Empower/Enlarge/Extend/Maximize/Quicken/Silent/Still/Widen
-        *  Swift Ambusher
-        *  Telling Blow
-        *  Two Weapon Rend
-        *  Versatile Unarmed Strike
-        *  Vexing Flanker
-        *  Wolverine's Rage
+        * Oaken Resilience
+        * Oversized two-weapon fighting
+        * Pain Touch
+        * Power Critical
+        * Powerful Charge, Greater Powerful Charge
+        * Practiced Spellcaster
+        * Quicken Turn Undead
+        * Ranged Weapon Mastery
+        * Rapid Metamagic
+        * Reckless Rage
+        * Staggering Strike
+        * Sudden Empower/Enlarge/Extend/Maximize/Quicken/Silent/Still/Widen
+        * Swift Ambusher
+        * Telling Blow
+        * Two Weapon Rend
+        * Versatile Unarmed Strike
+        * Vexing Flanker
+        * Wolverine's Rage
 1. New spells: (Co8 only)
-[LIST]
-* Foresight
-* Mind Blank
-* Moment of Prescience
-* Ray of Exhaustion
-* Touch of Fatigue
-* Waves of Exhaustion
-* Waves of Fatigue
-[/LIST]
-* UI
-[LIST]
-* Added Alt-click to quickly sell items to vendors or transfer to chests
-* Added Shift+click for long description to vendor inventories
-* Hotkey configuration now gets saved to file, and applies it to new games
-* Spellbook now sorted alphabetically
-* Character Creation:
+   * Foresight
+   * Mind Blank
+   * Moment of Prescience
+   * Ray of Exhaustion
+   * Touch of Fatigue
+   * Waves of Exhaustion
+   * Waves of Fatigue
+1. UI
+   * Added Alt-click to quickly sell items to vendors or transfer to chests
+   * Added Shift+click for long description to vendor inventories
+   * Hotkey configuration now gets saved to file, and applies it to new games
+   * Spellbook now sorted alphabetically
+   * Character Creation:
 [LIST]
 * Expanded character creation portraits to 8
 * When picking rolled stats, can now right click to assign stats
