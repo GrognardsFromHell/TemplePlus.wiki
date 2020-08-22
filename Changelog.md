@@ -1,5 +1,32 @@
 **Current Release: 1.0.81**
 
+## **Highlights**
+* HD resolution support
+* Pathfinding Improvements
+  * Better long range navigation
+  * Reduced "zig-zag" phenomenon
+* UI Improvements
+  * Alt-click to quick-sell items
+  * Enter key to confirm various dialogs
+  * Better item information detail, non-proficiency warning when bartering
+  * Right-click to assign stats in character creation
+  * "Next" button for looting
+* Bug fixes
+  * Many crash issues, hangs fixed
+  * 
+* New Races & Classes, Prestige Classes
+* New Feats (60+)
+* New combat actions
+  * Disarm 
+  * Trip Attack of Opportunity, Trip Attack as part of Full Attack
+* House Rules options
+* AI enhancements & fixes
+  * Usage of 5' step + Full attack
+  * Wake up sleeping friends
+* Vastly improved modability & Python API
+  * Create new classes, races, actions and status effects all via python
+
+Note: New feats, classes and races are optional. Use configuration menu to enable.
 
 ## **Improvements**
 <details open>
