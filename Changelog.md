@@ -1,7 +1,10 @@
 **Current Release: 1.0.81**
 
-## **Improvements**
 
+## **Improvements**
+<details open>
+<summary></summary>
+  
 1. Faster loading time
 1. Display:
     * Upgraded to DX11
@@ -260,9 +263,14 @@
 1. Camping will now consider HD for healing rate (so animal companions don't require a huge amount of days to rest).
 1. Resting for 24 hours or more will trigger accelerated healing if you have a Druid or a Cleric in your party (to approximately account for casting healing spells in between rests - benefit is calculated as Cleric spell level x5 or Druid spell level x4).
 1. Added Walk Distance option to make characters walk short distances (instead of running). Walk distance is user configurable, override with holding ctrl and toggleable with numlock.
-  
+
+</details>
+<br>
 
 ## Bug Fixes
+<details open>
+<summary></summary>
+
 1. Crash issues fixed:
     * Tightened ObjectEvent system, fixes many crashes (e.g. [this](http://www.co8.org/forum/showthread.php?p=138401&highlight=terjon+crash#post138401'), [this](http://www.co8.org/forum/showpost.php?p=128190&postcount=5) and [this](http://www.co8.org/forum/showpost.php?p=128460&postcount=8))
     * Fixed crash from when Balors cast Suggestion on your party (e.g. [this bugreport](http://www.co8.org/forum/showthread.php?p=129952&highlight=post+save#post129952))
@@ -458,7 +466,7 @@
 * Rend for Trolls (altered protos.tab)
 * Ability to leave PCs at Inn (modified script / dialogue)
 * New spells
-  
+</details>
 
 ## Change History
 
