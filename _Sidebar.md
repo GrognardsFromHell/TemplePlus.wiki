@@ -1,3 +1,4 @@
+* [Changelog](https://github.com/GrognardsFromHell/TemplePlus/wiki/Changelog)
 * ToEE Engine Modding
   * [General Architecture](https://github.com/GrognardsFromHell/TemplePlus/wiki/General-Architecture)
   * [Accessing DLL Data](https://github.com/GrognardsFromHell/TemplePlus/wiki/Accessing-temple.dll-Data-and-Functions)
