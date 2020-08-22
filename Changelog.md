@@ -1,31 +1,29 @@
 **Current Release: 1.0.81**
 
-## **Highlights**
-1. HD resolution support
-1. Pathfinding Improvements
-  * Better long range navigation
-  * Reduced "zig-zag" phenomenon
-1. UI Improvements
-  * Alt-click to quick-sell items
-  * Enter key to confirm various dialogs
-  * Better item information detail, non-proficiency warning when bartering
-  * Right-click to assign stats in character creation
-  * "Next" button for looting
-1. Bug fixes
-  * Many crash issues, hangs fixed
-  * 
-1. New Races & Classes, Prestige Classes
-1. New Feats (60+) and combat actions
-  * Disarm 
-  * Trip Attack of Opportunity, Trip Attack as part of Full Attack
-1. House Rules options
-1. AI enhancements & fixes
-  * Usage of 5' step + Full attack
-  * Wake up sleeping friends
-1. Vastly improved modability & Python API
-  * Create new classes, races, actions and status effects all via python
+# **Highlights**
+
+1. **HD resolution support**
+1. **Pathfinding Improvements**  
+   Better long range navigation, reduced "zig-zag" phenomenon
+1. **UI Improvements**
+   * Alt-click to sell items when bartering, ctrl-click to quickly increase skill points when leveling up
+   * Right-click to assign stats in character creation
+   * Enter key to confirm various dialogs
+   * "Next" button for looting
+1. **Bug fixes**
+   * Many crash issues and hangs fixed, such as the infamous Elemental Node lag and Scather hang
+   * Many spell & ability fixes
+1. **New Races & Classes, Prestige Classes**
+1. **New Feats (60+) and combat actions** such as Disarm and Trip Attack of Opportunity
+1. **House Rules options**
+1. **AI enhancements & fixes** such as usage of 5' step + Full attack, waking up sleeping friends
+1. **Vastly improved modability & Python API**  
+   Create new classes, races, actions and status effects all via python
 
 Note: New feats, classes and races are optional. Use configuration menu to enable.
+
+-----
+# Full Changelog
 
 ## **Improvements**
 <details open>
