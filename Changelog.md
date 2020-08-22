@@ -467,6 +467,666 @@
 * Ability to leave PCs at Inn (modified script / dialogue)
 * New spells
 </details>
+<br>
+
+----
 
 ## Change History
 
+### **v1.0.81 (released 2020-08-22)**
+
+* New feat: improved skirmish (doug1234)
+* Extended spell descriptions option (marc1967)
+* Added option for default action being 5 foot step and full attack when possible. (doug1234)
+* Added option for NPC HD - average (doug1234)
+* Arcane Archer Bug Fixes: Enhance arrows now bypasses magic DR and hail of arrows has the correct number of targets (doug1234)
+* Fixed charge attack minimum move distance to 10 feet, and is disallowed if fatigued or exhausted (doug1234)
+* Inflict spells now use melee touch attach instead of ranged (anatoliy-savchak)
+* Added a melee touch attack to the harm spell (doug1234)
+
+### **v1.0.80 (released 2020-07-12)**
+
+* Hotfix for Bard crash issue
+
+### **v1.0.79 (released 2020-07-04)**
+
+* Fix low charisma paladin penalty for Divine Grace and Smite Evil Attack (doug1234)
+* Fix Augment Healing (doug1234)
+* Now Oversized Two-Weapon Fighting only applies to full attacks (doug1234)
+* Fixed beguiler and scout trap finding ability
+* Fixed erroneously giving extra skill points for human subraces (Aasimar and Tiefling) (doug1234)
+* Spell Effects for Mind Blank, Foresight and Moment Of Prescience can now be dispelled (doug1234)
+* New Feat: Melodic Casting (doug1234)
+* New Spells: Waves of Fatigue, Waves of Exhaustion, Touch of Fatigue and Ray of Exhaustion (doug1234) (Co8 only)
+* Enemy AI can now throw daggers (anatoliy-savchak)
+
+
+### **v1.0.78 (released 2020-06-11)**
+
+* Fixed broken Half Elf script
+* Fixed Atari Bug 81: Druids can cast with metal shields (doug1234)
+* Fixed Atari Bug 90: Bracers of archery proficiency. (doug1234)
+* Fixed Dispel related issues: (doug1234)
+* Dispel magic now works for > 3rd level spells
+* Break enchantment now can't effect the same target twice in one casting
+* Break enchantment is limited to transmutation and enchantment
+* Dispel alignment/element touch attack now works to dispel spells (no check now) and kill creatures as appropriate
+* The level check cap is now enforced for dispel magic, break enchantment and greater dispel magic
+* Summoned creatures are now stripped of their faction when summoned by a party member (fixes issues with summons not attacking)
+* Fixed crash when spontaneous druid summon proto is undefined
+* New Feats: Swift Ambusher and Daring Outlaw (doug1234)
+* Changes to support Inspect functionality in new modules (anatoliy)
+* Normal right-click usage is now enabled when the DM menu is minimized
+
+
+### **v1.0.77 (hotfix released 2020-05-20)**
+
+* Fixed worldmap fubar for non-co8
+* Fixed missing ACID python enum (affected Resist energy, endure elements etc)
+* Fixed Blackguard being unable to use Divine Might
+* Poison ability damage now logged in history
+
+
+
+### **v1.0.76 (released 2020-05-06)**
+
+* Added Fochlucan Lyrist class (by doug1234)
+* Added Swashbuckler class (by doug1234)
+* Added feat Battle Caster (by doug1234)
+* Added feat Oversized two-weapon fighting (doug1234)
+* Added spell Mind Blank (doug1234)
+* Added spell Moment of Prescience (doug1234)
+* Added spell Foresight (doug1234)
+* Removed check that prevented manyshot from triggering. Also fixed the manyshot penalty. Support for more arrows at higher BAB to be added later. (doug1234)
+* PC/NPC party composition options added to configurator; restored default to vanilla
+* Added Poison Specs moddability (by anatoliy)
+* Implemented Monstrous Centipede poison
+* Added "Rest Party" to console cheats menu
+* Fixed Duergar Paralysis immunity
+* Added Duergar Phantasm immunity
+* Fixed human and half-elf favorite class when using new classes (edoipi)
+* Fixed Beguiler spell list
+* Fixed Advanced Learning granted by prestige class spell extenders like Mystic Theurge
+* Fixed Telling Blow selectable multiple times
+* Fixed Dungeon Master Fudge Roll affecting PC creation stats while it is unavailable
+* Fixed CE vignette peasants breaking combat (Co8 related issue)
+* Fixed Weapon Finesse when STR modifier is negative (anatoliy)
+* Fixed various poison related bugs (anatoliy):
+* In Initial Damage and Delayed Damage order is now corrected - first saving throw check, then damage if failed
+* Paralysis duration corrected to be in minutes, not rounds
+* Implemented Unconsciousness, which was not present before
+* Fixed Worldmap crash on high resolution (caused by buffer overflow in the terrain type bitmap)
+* Fixed Worldmap crash when exiting a random encounter map and changing destination to one of the Co8 maps instead of the original destination.
+* Fixed crash in ProcessBackingOff (anatoliy)
+* Fixed crash in UiDialogBegin (reopen dialog tab after map change) (anatoliy)
+* Fixed crash in PyObjHandle_CanFindPathToObj (anatoliy)
+* Fixed GetModFromStatLevel for odd values below 10 (thanks anatoliy!)
+* Fixed Temp Ability Loss draining stats below 0 (by anatoliy)
+* Fixed bug in handling 4th natural attack protos.tab specification (anatoliy)
+* Fixed missing Wall of Fire defs in KotB
+* Fixed incorrect ranger reflex save
+* Fixed Favored Soul spell selection when levelling to 20 (doug1234)
+* Fixed wrong bardic music sounds (doug1234)
+* Fixed Fear of Ghosts conversation issue
+
+
+### **v1.0.75 (released 2019-06-14)**
+
+* Added base class: Beguiler (credit: doug1234)
+* Added alchemy and Knowledge: Nature as class skills where appropriate (mainly for KotB mod)
+* Added file extender method to meshes.mes and addmesh.mes
+* Fixed being able to use wands when silenced (Atari bug #49)
+* Fixed Wild Elf getting -2 CHA
+* Fixed Wild Shape not letting you make AoOs
+* Fixed Pishella not being able to join after attacking Traders (Co8)
+* Fixed bug when entering dialog while picking spell target
+* Fixed Poison immunity for new races
+
+### **v1.0.74 (released 2019-05-30)**
+
+* Fixed crash when trying to edit doors with the Dungeon Master
+* Fixed Warmage not being able to select bonus feat
+* Fixed Gray Elf not getting +2dex/-2con
+
+
+### **v1.0.73 (released 2019-05-18)**
+
+* Fixed crash issue when resetting combat system (e.g. quitting to main menu from combat mode)
+* Fixed crash issue from HasCondition query (e.g. when casting Remove Fear twice on the same char)
+* Enabled Wall of Fire in spell selection
+
+### **v1.0.72 (released 2019-05-11)**
+
+* Fixed crash issue from DispatchSpellDamage
+* Fixed Extraplanar chest spawning Empty Throne when Zuggtmoy's Gem Hoard is inside (Co8)
+* Added default equipment for Warmage and Scout classes
+* Shortened description for Scout's Skirmish feat
+
+
+### **v1.0.71 (released 2019-05-05)**
+
+* Hotfix release for crash issue with Blind Sight / Invisibility and Paladin/Ranger broken script bugs.
+
+### **v1.0.70 (released 2019-05-04)**
+
+* Added base class Scout (from Complete Adventurer)
+* Added base class Warmage (from Complete Arcane)
+* Fixed character tooltip not appearing for rapid mouse movements
+* Fixed Grappled condition not granting Helplessness bonus to attacker (e.g. Frog Tongue grappling)
+* Fixed spell Remove Fear - will now last 10 min/lvl and actually suppress fear effects
+* Fixed spells Neutralize Poison - will now last 10min/lvl and protect from poisoning
+* Added armor enhancement: Freedom of Movement
+* Added Scribe Scroll set caster level
+* Fixed Scribe Scroll/Craft Wand for Bards and other classes (will take spell level from the respective spell list rather than directly from protos.tab specification (e.g. Bards should be able to scribe Tasha's Hideous Laughter as a 1st level spell rather than 2nd level)
+* Fixed inifnite enter/exit combat loop after breaking combat with only concealed enemies remaining
+
+
+### **v1.0.69 (released 2019-02-19)**
+
+* Hotfix for animation issue
+
+### **v1.0.68 (released)**
+
+* Fixed Spike Stones / Growth crash when concurrent turns is on. (Atari bug #487)
+* Added Twilight armor enhancement (10% spell failure reduction; requires non-core rules config enabled)
+* Fixed Craft Wondrous Items prerequisite printout with 'O' condition (e.g. Monk's Belt)
+* Fix Animation System memory corruption issue from v1.0.65 (caused characters to be frozen after using chargen and starting new game)
+
+
+### **v1.0.67 (released 2019-02-12)**
+
+* Hotfix for Healing Bonus related crash (caused crash in Falrinth fight when he tries to heal up during his escape script)
+
+### **v1.0.66 (released 2019-02-11)**
+
+* Hotfix for Favored Soul weapon proficiency issue
+
+### **v1.0.65 (released 2019-02-09)**
+
+* Added feats: (courtesy of doug1234)
+  * Augment Healing
+  * Deadly Defense
+  * Divine Spell Power
+  * Extra Stunning
+  * Extra Wild Shape
+  * Fast Wild Shape
+  * Favored Power Attack
+  * Improved Buckler Defense
+  * Lingering Song
+  * Oaken Resilience
+  * Pain Touch
+  * Power Critical
+  * Powerful Charge, Greater Powerful Charge
+  * Natural Bond
+  * Quicken Turn Undead
+  * Ranged Weapon Mastery
+  * Reckless Rage
+  * Staggering Strike
+  * Sudden Empower, Sudden Enlarge, Sudden Extend, Sudden Maximize, Sudden Quicken, Sudden Silent, Sudden Still, Sudden Widen
+  * Telling Blow
+  * Two Weapon Rend
+  * Versatile Unarmed Strike
+  * Wolverine's Rage
+* Added subraces (credit: doug1234):
+  * Tiefling
+  * Aquatic elf
+  * Gray elf
+  * Wild elf
+  * Wood elf
+  * Svirfneblin
+  * Gold Dwarf
+  * Ghostwise Halfling
+  * Strongheart Halfling
+  * Tallfellow Halfling
+* Fixed atari bug 71 (sun domain greater turning use limit) (credit: doug1234)
+* Fixed atari bug 184 (AoO possible despite stinking cloud effect) (credit: doug1234)
+* Some polish & fixes for monstrous PC races
+* Fixed bug where the Neutral Evil vignette acolyte wouldn't attack (Co8)
+* Fixed Domain spells issue when multiclassing chars with racial spells
+* Fixed Magic Circle vs. Alignment crash issue (Temple werewolves sometimes had this).
+* Fixed Magic Circle vs. Alignment spells not preventing damage from summoned creatures when armed (it was checking target instead of attacker for non-natural weapons!)
+* Fixed atari bug 536: Casting spell with multiple select targets - when cursor went into fog of war, it would reset the target list.
+* AI "default cast" strategy and spell target picker now support spell targeting like bless (target mode Personal but with AoE)
+* Added PyObjHandle method "ai_strategy_set_custom" - sets custom AI strategy via string. Supports Save/Load with custom_strats.bin file.
+
+### **v1.0.64 (released 2018-04-06)**
+
+* Hotfix release
+* Added Improve Position AI to archers to let them approach targets out pf LOS until they have LOS
+
+### **v1.0.63 (released 2018-04-06)**
+
+* Fixed Iuz script bug that could cause multiple St. Cuthberts to spawn when your party runs far away
+* Added "Prefer One-Handed Wield" option to let characters with Bucklers go one-handed rather than two-handed with their weapons.
+* Added infrastructure for moddable races.
+* Added playable Races: (to enable, enter the House Rules configuration menu)
+  * Aasimar
+  * Drow (texturing courtesy of [USER=24943]Risewild[/USER] )
+  * Duergar
+  * Troll
+  * Hill Giant
+* Added feats: (courtesy of [USER=24801]IPDT_FE[/USER] and doug1234)
+  * Craven
+  * Deft Opportunist
+  * Divine Armor
+  * Divine Shield
+  * Divine Vigor
+  * Extra Rage
+  * Extra Smiting
+  * Extra Music
+  * Improved Favored Enemy
+  * Improved Rapid Shot
+  * Vexing Flanker
+* Added Wall of Fire spell (for Co8 users only)
+* Added "Next" button to looting UI for quickly switching to the next lootable critter. When clicking to loot a critter, it will compile a list of lootable, reachable critters within 10 tiles for purpose.
+* Fixed crash issue in the NPC looting function when more than 3 NPCs are present (only appears in non-Co8 games since Co8 has the Humble NPCs mod so it never executes anyway)
+* Fixed missing __len__ method for spell target list (caused Analyze Dweomer to fail)
+* Fixed wrong XP requirements for NPC monsters (it disregarded the monster HD for calculating ECL).
+* Note that this means it'll be quite a bit harder to level up Scorpp and Oohlgrist now...
+* Fixed casting spells not breaking concentration on earlier spells
+
+### **v1.0.62 (released 2018-02-10)**
+
+* Hotfix for bug with picking up items from ground.
+* Fixed issue with Fear'ed characters not getting their radial menu.
+
+### **v1.0.61 (released 2018-02-09)**
+
+* Fix for crash issue with Python Actions, and missing bonus.mes lines (for zero'd bonuses).
+* Fixed Favored Soul not using Charisma for determining if can cast from scrolls.
+* Fixed issue when transferring items to chests via the item_get command (should support 200 items now). This solves the spillover issue for the Extraplanar chest.
+* Added feat Extra Rage (credit: doug1234) oops, won't actually appear ingame yet.
+
+
+### **v1.0.59, 1.0.60 (released 2018-01-29)**
+
+* Hotfix for crash issue
+
+### **v1.0.58 (released 2018-01-28)**
+
+* Hotfix for chargen issue
+
+### **v1.0.57 (released 2018-01-27)**
+
+* Fixed bug in Holy Word, Dictum, Blasphemy and Word of Chaos that could mess up the target list (and potentially cause your party members to die)
+* Fixed issue with Reincarnation spell not trigger san_resurrect script (could mess up some scripts) (Co8 only)
+* Addeed HP editing to DM
+* Improved reporting information in crash messages
+* Added Walk Distance option to make characters walk short distances (instead of running). Walk distance is user configurable, override with holding ctrl and toggleable with numlock.
+* Various Crash fixes
+* Fixed issue with default attack on faction mates in combat
+* Added Non-Core feat: Extend Rage (credit: doug1234)
+
+### **v1.0.56 (released 2017-09-12)**
+
+* Fixed edge scrolling when resolution is scaled (cursor position roundoff issue)
+* Fixed Good Hope / Crushing Despair requiring Active Concentration (they shouldn't per 3.5ed rules, was 3.0ed leftover)
+* Fixed Divine Power stacking issue (granting entire Fighter BAB when cast twice)
+* Fixed Bardic Suggestion cancelling Fascinate
+* Added DM "Fudge Rolls" tab
+
+
+### **v1.0.55 (released 2017-09-03)**
+
+* Fixed animation system issues (reverted replacements...)
+
+### **v1.0.54 (released 2017-09-01)**
+
+* Fixed AI triggering bug when playing Solo vs. other PCs
+
+### **v1.0.53 (released 2017-09-01)**
+
+* Fixed DM crash when importing rival parties
+
+### **v1.0.52 (released 2017-09-01)**
+
+* Hotfix release for animation glitch
+
+### **v1.0.51 (released 2017-08-28)**
+
+* Fixed hang when updating inventory of characters with cheatingly-high STR score
+* Added "Max HP for NPC HD" House Rules option
+
+### **v1.0.50 (released 2017-08-12)**
+
+* Hotfix release
+
+### **v1.0.44-1.0.49 - just dummy releases (due to build script issues :argh:)**
+
+### **v1.0.43 (released 2017-08-11)**
+
+* Added support for modular portrait packs
+* Replaced PC Creation feat selection UI
+* Fixed Home key / clicking on portrait not centering the screen if Scroll Acceleration is off
+* Capped scrolling speed to 66 FPS equivalent to accomodate fast modern systems
+* AI will now sensibly take 5' steps (e.g. to take advantage of Full Attacks if the target is just out of range)
+* AI will now regard threat level before taking 5' step (i.e. it will disregard things such as low level summons when deciding whether to back off with a 5' step)
+* Improved AI combat activation (KOS AIs will trigger others who are within sight or a short pathable distance, so no more triggering mobs one by one e.g. in emridy meadows)
+* House Rules option to allow AIs to alert each other across rooms (i.e. through closed doors)
+* Fixed Unconscious enemies triggering AoOs / Tumble checks
+* Cast defensively will be disregarded if there are no threatening critters (it's annoying when you fail the concentration check when out of harm's reach just because you forgot to turn it off!!!)
+* Fixed Ghoul Touch not allowing the direct target a saving throw
+* Camping will now consider HD for healing rate (so animal companions don't require a huge amount of days to rest).
+* Resting for 24 hours or more will trigger accelerated healing if you have a Druid or a Cleric in your party (to approximately account for casting healing spells in between rests - benefit is calculated as Cleric spell level * 5 or Druid spell level *4. Yeah I know it could be more accurate, but meh).
+
+### **v1.0.42 - dummy release because of build issues**
+
+### **v1.0.41 (released 2017-05-02)**
+
+* Fixed spells with concentration being ended by movement/5' step (will now only end when using the Run action).
+* Improved Unarmed Strike will now prevent taking AoOs when doing a Trip attack (arguably a fix)
+* Fixed Calm Emotions - will now prevent carrying out offensive actions against unfriendly creatures (rather than friendly ones), will dispel correctly when hostilities are taken, and particles will end correctly.
+* Fixed inventory tooltip display of Keen weapons' critical threat ranges
+* Dungeon Master: Added feat editing
+
+### **v1.0.40 (released 2017-04-16)**
+
+* Dungeon Master object editor: Added Stats, Spells, Modifiers & Conditions, AI Type
+* AI will check for nearby combatants before using potions
+
+### **v1.0.39 (released 2017-04-09)**
+
+* Added House Rules option to disable door re-locking when returning to map.
+* Added Dungeon Master UI prototype. (accessible from console, currently includes Monster Spawning and editing Character Levels)
+* Fixed bug with music sound stream allocation that could cause crashes and perhaps causing the music not to start sometimes.
+* Added alt-click to Skill increase button in character levelup too.
+
+### **v1.0.38 (released 2017-03-22)**
+
+* Included Craft Wondrous Items in Lax Rules :: Disable Crafting Spell Reqs
+* Added ability to ctrl-click or alt-click on Skill increase button in PC Creation to max it
+
+### **v1.0.37 (released 2017-03-15)**
+
+* Added House Rule: Fast Sneak Animation
+* Fixed bug with lingering Grease spell effect
+* Fixed bug with lingering Dismiss Spell entries
+
+### **v1.0.36 (released 2017-03-12)**
+
+* Hotfix release
+
+### **v1.0.35 (released 2017-03-11)**
+
+* Movement speed now equalized (irrespective of model scale)
+* Added Speedup to cheats menu (to increase party member movement speed)
+* Added python method game.get_feat_for_weapon_type
+* Added feat Practiced Spellcaster
+* Spell rules files will now determine if a spell is considered harmful for the new spells (enums > 802) through the ai_type field (i.e. if it's ai_action_offensive)
+
+### **v1.0.32, 1.033, 1.034 (released 2017-03-07)**
+
+* Hotfix releases
+
+### **v1.0.31 (released 2017-03-06)**
+
+* Hotfix release
+* Added option to lock cursor to window
+
+### **v1.0.30 (released 2017-03-05)**
+
+* Fixed Death Ward blocking all spells when cast as a Death Domain spell
+* Fixed Protection from Alignment protecting against non-Enchantment spells such as Phantasmal Killer
+* Fixed Invisibility not getting properly removed from Dispel Magic
+* Fixed Invisibility permanency glitch
+* Fixed Invisibility Sphere missing Dismiss Spell handler
+* Fixed Undead getting Plant immunities (e.g. for spell Entangle; this bug affected Co8 installations due to a holdover from the early pre-patch days)
+* Concealed enemies (hidden or in the Fog of War) will no longer display the targeting circles for AoE spells. (visual fix only - they will still be affected by spells cast if they are within the AoE). Lax Rules overrides this :)
+* Fixed bug with Pickpocket (where NPCs could steal your armor right off you)
+* Improved Pickpocket feedback
+* Lax Rules now lifts alignment restrictions with respect to party alignment
+* Lax Rules cancels multiclass XP reduction penalties
+* New class infrastructure expanded to support base classes (i.e. in the Character Creation UI)
+* Added python game.is_lax_rules()
+* Added python obj.item_worn_unwield( equipslot )
+* Added python obj.item_wield( item, equipslot )
+* Changed obj.feat_add() command so it doesn't do a d20_status_init unless used with the optional switch  
+  feat_add( feat, 1).  
+  This is so it can be safely used inside the char editor callbacks.
+* Modding: Generalized Arcane Spell Failure with class Python Modifiers
+* Assassin Arcane Spell Failure implemented as with Bards
+* Added Arcane Spell Failure roll to roll history console
+* New Character Creation UI: Added right click on rolled stats to assign
+* Fixed Shout spell damage type to Sonic (credit: Kosiciel)
+* Added support for user-created additions to:
+  * particle system definitions (will read all the *.tab files in rules\partsys\ folder)
+  * protos.tab (*.tab files in rules\protos\ folder)
+  * description.mes (*.mes files in mes\description\ folder)
+  * long_description.mes (*.mes files in mes\long_descr\ folder)
+  * help.tab (*.tab files in mes\help\ folder)
+  * mes\spell.mes (*.mes files in mes\spells\ folder)
+  * rules\spell_enums.mes (*.mes files in rules\spell_enums\ folder)
+  * sound\snd_*.mes files (*.mes files in sound\user_sounds\ folder; this holds for the various snd_*.mes spells such as snd_spells.mes, snd_critter.mes etc.)
+* Fixed Mind Fog doing a Fort save instead of Will save, and wrong spell school in its short description
+* Fixed mc_subtype_water in protos.tab parser
+* Added game.get_deity_favored_weapon(deityId) command
+* Added Non-Core class: Favored Soul (don't forget to enable non-core materials!)
+* Added feat custom prereqs via python script
+* Added weapon type: mindblade
+* Fixed Monster Subtype Fire dealing 2x damage instead of 1.5x from cold
+* Fixed bugs with Boots of Speed (wouldn't reset uses per day when resting, and would replenish uses per day when unequipped)
+* Fixed issue with charmed KOS monsters when their charmer is no longer present in the party
+* Added feat Melee Weapon Mastery
+* Fixed issue with Greater Invisibility / Sleet Storm / Invisibility Sphere infinite AoO
+* Sleet Storm restored to vanilla state in Co8 (has a lasting effect, and no 2d8 damage for metal armor wearers)
+* Python:
+  * Added PySpellStore type (for use with internal fields like obj_f_critter_spells_known_idx)  
+  Methods: is_area_spell(), is_naturally_cast(), is_used_up()  
+  Properties: spell_enum, spell_class, spell_level, spell_name
+  * Added PyObjHandle methods:  
+   .obj_get_spell(field_name, idx)  
+   .can_cast_spell(PySpellStore spData)  
+   .anim_goal_push_attack(tgt, animIdx, isCritical, isSecondary)  
+   .anim_goal_get_new_id()  
+  * Added PyObjHandle properties:  
+   .spells_known, .spells_memorized
+  * Added PyObjHandle method:  
+    spontaneous_spell_level_can_cast()
+* Engine / UI:
+  * Added ImGui library for debug UIs
+  * Replaced Console with a spiffy new one
+* Prestige Class: Arcane Archer
+* Fixed issue with Tolub brawl (initial state was sometimes buggy, made sure to reset it on brawl start). This also allows recycling the brawl procedure.
+* Fixed spell Aid not giving +1 Temp HP per caster level
+* Fixed spell Resist Elements wrong duration
+* Added feat Rapid Metamagic
+* Added event type ET_OnActionCostMod (see Rapid Metamagic feat for example)
+
+### **v1.0.29** dummy release because v1.0.28 failed to build
+
+### **v1.0.28 (released 2016-10-21)**
+
+* Dismiss spell now shows a submenu where you can select individual spells to dismiss
+* Left clicking on NPCs to talk will now only pick from amongst PCs to perform the action
+* Radial menu inventory item will display quantity (charges / number of items in the stack) for potions, scrolls and wands
+* Added charges remaining display for Staffs in inventory UI box
+* Added sound on levelup (LEVEL_UP.WAV from the original game files)
+* Added Bard songs: Suggestion, Mass Suggestion and Song of Freedom
+* Added the missing particle effects to Summon Nature's Ally and Summon Monster spells (Co8 only)
+* Added Shift+click for long description to vendor inventories
+* Fixed crafted items not getting their Long Description (shift+click). The description popup will describe the base item however.
+* Fixed issue when trying to cast spells / use magic items while NPCs are prebuffing
+* Fixed Goodberries not being identified (this prevented them from stacking)
+* Fixed Roll History printout not regarding natural 20s / 1s
+* Fixed Grapple issue when someone else kills the grappling frog
+
+### **v1.0.27 (released 2016-10-17)**
+
+* Fixed bug with Banshee Charisma Drain that could cause huge temp HP / charisma drains on a successful save.
+* Fixed bug when copying scrolls with quantity > 1 that destroyed the whole stack
+* Fixed Ochre Jellies / Slimes: HP will now split properly, Piercing + Slashing Weapons (like daggers) will cause splitting too, and when below 10 HP will stop splitting and die from the attacks.
+* Added Enter key support to multi-select target picker UI
+* Added wiki help entries for Duelist and Mystic Theurge
+* Added House Rules options:
+  * Non-Core Materials - enables stuff from splatbooks and fan suggestions
+  * Lax Rules - eases various restrictions:  
+     Spell reqs for Craft MA&A no longer needed  
+     Alignment restrictions for PRC's do not apply  
+     Uncapped Point Buy stats so you can go above 18 and below 8 (who needs charisma anyway, right?)
+
+### **v1.0.26 (released 2016-10-16)**
+
+* Hotfix release (forgot some files + AI spell targeting issue)
+
+### **v1.0.25 (released 2016-10-16)**
+
+* Fixed AI spellcast targeting so it can now use multiple projectiles (e.g. with Magic Missile).
+* Inflict x Wounds now require a touch attack roll
+* Item Transfer Slider UI now supports Enter key for confirming
+* Full Attack initiated as a default click action will now allow carryover of remaining attacks if the target becomes unconscious.
+* Bardic Music overhaul:
+  * Remaining uses displayed in the radial menu
+  * Fascinate is now multitarget (however, targets will get to roll a saving throw every round in combat!)
+  * Inspire Greatness multitargeting
+  * Inspire Heroics multitargeting
+  * Some of the songs now use the spell system for targeting etc.
+* Paladins can transform into Blackguards without falling first (will get the Fallen status and an alignment shift once they pick Blackguard)
+* Added wiki help entries for Arcane Trickster, Assassin, Blackguard, Dwarven Defender and Eldritch Knight
+* Added support for Weapon-like Spells, which will benefit from Sneak Attack damage.  
+  Affected spells include:  
+  Scorching Ray, Chill Touch, Vampiric Touch, Produce Flame, Ray of Frost, Acid Splash, Melf's Acid Arrow, Inflict X Wounds, Disintegrate, Polar Ray, Meteor Swarm, Magic Stone, Searing Light, Flame Tongue
+* Halfling +1 to hit bonus with slings added
+* Modding / technical:
+  * Python Spells: added spell.begin_round_obj member to identify whose round is beginning in the OnBeginRound event
+  * rules\spells entries: extended Moebius' max_targets mod to the following format
+  * max_Target: -daabc
+  * So the max number of targets is then
+  * min(aa, ( caster_level - d + b) / (c+1)
+  * Added infrastructure for defining new Status Indicators via formatted text file entries. See wiki entry.
+  * Added Python object commands:
+  * obj.is_flanked_by(tgt)
+  * obj.can_sneak_attack(tgt)
+
+### **v1.0.24 (released 2016-09-30)**
+
+* Added Blackguard class
+* UI popup now support Enter/Esc key shortcuts. Affects the "Overwrite save game?" and "Are you sure you want to remove this character?" dialogs and a few others.
+* Added obj.allegiance_shared(obj2) to python object methods
+* Added obj.object_event_append(olc_filter, radius_feet) to python object methods (supports definition of new AoE's)
+* Fixed savegame screenshots not getting updated when overwriting a save
+
+### **v1.0.23 (released 2016-09-24)**
+
+* Hotfix release for cone spell issue
+* Also fixed Wiz/X combos scribing scrolls issue
+
+### **v1.0.22 (released 2016-09-24)**
+
+* Added Assassin class
+* Wands/Scrolls with multiple options (such as Summon Monster) will now allow you to select an option
+* Externalized radial menu choices to the rules\spells file (this is thourgh added support for "choices: " and "proto choices: " lines)
+* Added Spell List to class spec definitions - you can now create custom spell lists.
+* Added Spell Readying Type to class spec definitions - you can now change the spell readying type (vancian or innate a la sorcerers)
+* Added infrastructure for new feat definitions via .txt files in rules\feats
+* Added toggle radial menus to tpdp builtin module
+* Added spell registration to python layer via tpactions builtin module (useful for integrating new actions with the spell system and its targeting facilities)
+* Added python commands: obj.is_active_combatant() and game.create_history_freeform(\<text>)
+* Fixed Whirlwind Attack to allow usage from outside of combat
+* Fixed application of caster level bonuses (e.g. from Domains) for spells with multiple targets. (Affected spells include Holy Word/Dictum which had their caster level insanely inflated and thus killed everyone).
+* Fixed Holy Word/Dictum not working on Neutral targets
+
+### **v1.0.21 (released 2016-09-10)**
+
+* Fixed issue when crafting when inventory is full - item will drop on the ground now (+added text bubble reminder)
+* Fixed Scribe Scroll allowing you to scribe scrolls that you can't actually cast
+
+### **v1.0.20 (released 2016-09-10)**
+
+* Fixed protos.tab parser bug for Property columns with a 2nd argument causing the next property to go FUBAR
+* Fixed protos.tab parser bug with mc_subtype_extraplaner/extraplanar typo (so all elementals will register as extraplanar now and will be dismissible)
+* Fixed Spells Dismissal and Banishment vs. extraplanar creatures
+* Transparent NPC Stats house rules option now shows the NPC stat block in the inventory UI
+* Fixed missing prerequisites description for Stunning Fist.
+* Fixed Magic Domain so Clerics can now use Arcane Scrolls & Wands at under half their Cleric level.
+* Added support for non-english versions.
+
+### **v1.0.19 (released 2019-09-05)**
+
+* Hotfix release
+
+### **v1.0.18 (released 2016-09-03)**
+
+* Fixed Prayer Beads (Karma) effect
+* Fixed Opportunist
+
+### **v1.0.17 (released 2016-09-02)**
+
+* Prestige Class: Arcane Trickster
+* Changed spells on levelup definition for wizard so Prestige Classes get to pick spells for them
+* Added House Rules option "Transparent NPC Stats" (shows exact HP for hovered NPCs, and NPC class levels in the inventory UI)
+* Added python command obj.float_text_line(text, color)  for floating freeform text
+* Added Deadly Precision feat (will make sneak attack dice as 1d5+1 instead of 1d6)
+
+### **v1.0.16 (released 2016-08-27)**
+
+* Prestige Classes: Dwarven Defender & Duelist
+* Moddability:  
+  Elementary Python D20 Actions API
+
+### **v1.0.15 (released 2016-08-19)**
+
+* Prestige Classes: Eldritch Knight & Mystic Theurge
+* Monk gets to choose a feat at level 6 now (Improved Trip or Improved Disarm)
+* Bugs:
+* Fixed Bard/Sorc spells counting towards the same spell total of castings per day
+* Wizards who have more than 20 level 1 spells in their spellbook will be able to skip spell selection at level 2 (so they don't get stuck at level 2).
+* UI:
+* Levelup lists for Feats & Spells now use the Priory-12 font, made text boxes slightly bigger / more spaced
+* Moddability:
+* Class bonus feats now editable via Python
+* Moddable Spells per day and Known Spells per level using the new char_editor built-in python module
+
+### **v1.0.14 (released 2016-08-12)**
+
+* (Co8) Ring of Resonance now works for Sorcerers and Bards too (resets daily spells)
+* House Rules:
+  * Fog of War options (Normal, Unfogged, Always Fogged)
+  * Tolerant Townsfolk option - allow you to converse with NPCs despite having monstrous party members
+* Bugs:
+* Fixed narrow maplimits for higher resolutions to prevent "shaking" when scrolling (will now automatically pad out the map limits if narrower than resolution)
+* Fixed Divine Power preventing Weapon Enh Bonus from stacking
+* (Co8) Fixed ring of resonance not working for Wiz/Clr combos
+* Fixed scrolls/potions of different levels stacking, and likewise for divine/arcane scrolls
+* "levelup" cheat command now gives correct XP to levelup on a per-character basis
+* Python:
+  * obj.char_classes - gets a tuple of character classes by the order they were taken
+  * obj.spells_pending_to_memorized - added optional class switch for resetting particular classes
+  * obj.spells_cast_reset - resets spell cast count (for innate casters like sorcerers/bards). Includes an optional class switch as well
+  * Added char_editor built in module for new pythonized levelup matters
+* Tech:
+* Upgraded to DX11
+* Font rendering with DirectWrite (allows configuring fonts from JSON file)
+* UI:
+* Character UI - Compacted class levels if extent is too long (e.g. Ftr 1 / Drd 3 / Rog 3 / Sor 1)
+
+### **v1.0.13 - hotfix**
+
+### **v1.0.12**
+
+* Added Bard's Inspire Heroics ability (available at level 15)
+* Added KotB support
+* AI changes:
+* Toned down AI Coup De Grace so it only does so for targets in range, and then only if it doesn't incur an AOO. Previously, critters with the CDG AI command would seek out and approach unconscious targets.
+* Bugfixes:
+* Fixed enchanted ammo items giving plus to damage for non-ranged weapons
+* Fixed lingering poison effect when there is no secondary damage, such as Dragon Bile
+* Scrolls now provoke AoOs, and are also subject to Cast Defensively to prevent it
+* Cast Defensively DC corrected to account for spell level
+* Fixed skill_tumble / skill_use_magic_device python enum mixup
+* Fixed Bard's Inspire Greatness
+
+### **v1.0.11**
+
+* Added Druid high level Wild Shape options: Dire Bear at level 12 and Elementals at level 16/20.
+Added "Tripping Bite" ability for wolves
+* Applied "Rend" ability for pre-existing trolls
+* Added House Rules configuration menu to encompass optional customizations (past, present and future).  
+* New House Rules options:
+  * Allow XP overflow option, so it can accumulate beyond the next level's XP
+  * Slower Levelling option - substantially slows down XP gain after level 3 so you lag 1-2 levels behind a normal game. Makes the game harder at the mid-late game stage.
+* Implemented Trip Weapons (weapons that do not trigger AoO on trip attempts): Flails, Gnome Hooked Hammer, Guisarme, Halberd, Scythe, Sickle, Spiked Chain.
+* Touch spell charges will now not discharge unless the touch attempt is successful ("Holding the charge").
+* Modding/Tech:
+  * Added PyBind plugin to conveniently expose C++ classes & functions to the Python layer
+  * Added "tpdp" Python module to allow creating Python-based Modifiers (aka Conditions). See pymod_example inside tpgamefiles.dat for example usage.
+  * Added python command obj.trip_check(target) - does a trip check vs. target
