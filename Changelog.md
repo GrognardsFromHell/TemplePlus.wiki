@@ -472,6 +472,8 @@
 ----
 
 ## Change History
+<details open>
+<summary></summary>
 
 ### **v1.0.81 (released 2020-08-22)**
 
@@ -1130,3 +1132,5 @@ Added "Tripping Bite" ability for wolves
   * Added PyBind plugin to conveniently expose C++ classes & functions to the Python layer
   * Added "tpdp" Python module to allow creating Python-based Modifiers (aka Conditions). See pymod_example inside tpgamefiles.dat for example usage.
   * Added python command obj.trip_check(target) - does a trip check vs. target
+
+</details>
