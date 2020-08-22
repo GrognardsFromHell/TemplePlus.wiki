@@ -5,18 +5,25 @@
 1. **HD resolution support**
 1. **Pathfinding Improvements**  
    Better long range navigation, reduced "zig-zag" phenomenon
+1. **Bug fixes**  
+   Many crash issues and hangs fixed, such as the infamous Elemental Node lag and Scather hang  
+   Dozens of spell & ability fixes, UI glitches, and many other bugs  
 1. **UI Improvements**  
-   Alt-click to sell items when bartering, ctrl-click to quickly increase skill points when leveling up  
-   Right-click to assign stats in character creation  
+   Alt-click to sell items when bartering, ctrl-click to quickly increase skill points when leveling up, right-click to assign stats in character creation  
    Enter key to confirm various dialogs  
    "Next" button for looting
-1. **Bug fixes**
-   Many crash issues and hangs fixed, such as the infamous Elemental Node lag and Scather hang  
-   Many spell & ability fixes  
-1. **New Races & Classes, Prestige Classes**
-1. **New Feats (60+) and combat actions** such as Disarm and Trip Attack of Opportunity
-1. **House Rules options**
-1. **AI enhancements & fixes** such as usage of 5' step + Full attack, waking up sleeping friends
+1. **New Races & Classes**  
+   8 Prestige Classes such as the Arcane Trickster, Dwarven Defender, Mystic Theurge  
+   6 new classes such as Favored Soul, Swashbuckler, Warmage
+1. **New Feats and combat actions**  
+   Over 60 new feats including Battlecaster, Divine Might, Practised Spellcaster, Sudden Metamagic
+   Disarm Attack and Trip Attack of Opportunity
+1. **House Rules options**  
+   Including fog of war settings, townsfolk tolerating monstrous companions, fast sneak animation
+1. **AI enhancements & fixes**  
+   Including usage of 5' step + Full attack, waking up sleeping friends
+1. **Dungeon Master**  
+   Allows to spawn & edit creatures on the fly
 1. **Vastly improved modability & Python API**  
    Create new classes, races, actions and status effects all via python
 
