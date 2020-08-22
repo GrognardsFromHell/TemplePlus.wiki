@@ -25,11 +25,9 @@
     * Scout
     * Swashbuckler
     * Warmage
-1. New playable Races: (to enable, enter the House Rules configuration menu)
+1. New playable Races: (to enable, use the House Rules configuration menu)
     * Subraces: Aasimar, Aquatic Elf, Drow, Duergar, Ghostwise Halfling, Gold Dwarf, Gray Elf, Strongheart Halfling, Svirfneblin, Tallfellow Halfling, Tiefling, Wild Elf, Wood Elf
-    * Monstrous Races:
-        * Hill Giant
-        * Troll
+    * Monstrous Races: Hill Giant, Troll
 1. New Feats Added:
     * Deadly Precision
     * Divine Might
@@ -199,17 +197,14 @@
       * Point buy stats uncapped (so you can go over 18 and below 8)
       * No alignment restrictions on party members with respect to party alignment
       * Cancels multiclass XP reduction penalties
-3. Pathfinding improvements
-    [LIST]
+1. Pathfinding improvements
     * Path nodes can now store the actual distance it takes to travel to their neighbours
     * Maps store precomputed clearance information for faster short-range pathfinding, affording more PF polls for the AI
     * PF zigzagging reduced
     * AI will check if target is surrounded before attempting impossible (and thus costly!) PF queries; speeds up combat for solo characters against many enemies
     * Added some wiggle room for AI Flanking attempts (AIs will now check a range of angles instead of just the diametrically opposed location)
     * General improvements to AI PF to reduce chance of failing to navigate to a target.
-    [/LIST]
-* Spell Improvements
-    [LIST]
+1. Spell Improvements
     * Added Wall of Fire spell (available for Co8 users only since it's new-content oriented)
     * Read Magic will now identify all of your party's scrolls and potions with a single casting, if cast in a safe area.
     * Casting Defensively will now forego the concentration check outside of combat.
@@ -220,54 +215,51 @@
     Affected spells include:
     Scorching Ray, Chill Touch, Vampiric Touch, Produce Flame, Ray of Frost, Acid Splash, Melf's Acid Arrow, Inflict X Wounds, Disintegrate, Polar Ray, Meteor Swarm, Magic Stone, Searing Light, Flame Tongue
     * Dismiss spell now shows a submenu where you can select individual spells to dismiss
-
     * Added the missing particle effects to Summon Nature's Ally and Summon Monster spells (Co8 only)
-    [/LIST]
 1. Crafting Improvements
    * Expanded Craft Magic Arms & Armor:
         * +4 and +5 enhancement bonuses now possible
-        * New weapon [URL='http://www.d20srd.org/srd/magicItems/magicWeapons.htm#speed']enchantments[/URL] available: Merciful, Seeking, Speed, Thundering, Wounding
+        * New weapon [enchantments](http://www.d20srd.org/srd/magicItems/magicWeapons.htm#speed) available: Merciful, Seeking, Speed, Thundering, Wounding
         * New Armor/Shield enchantments available: Spell Resistance 15/17/19, Twilight Armor (-10% spell failure chance; available only with Non-Core Materials enabled), Freedom
    * Altered Scribe Scroll and Craft Wand to support setting the caster level, with item cost adjusted.
    * Crafted Wands now all have 50 charges too! (since you can no longer exploit the system by crafting at your current level without paying extra for it)
 1. Moddability
    * New classes can be defined via scripts, and existing ones can similarly be altered:
-     * Spells per day, spells known per level, spell lists (you can now create custom spell lists for new classes), spell Readying Type (Vancian / Spontaneous)
-     * Class skills and Skill points per level
-     * Class bonus feats
-     * Hit Dice, BAB type, favored Saving Throw types
+      * Spells per day, spells known per level, spell lists (you can now create custom spell lists for new classes), spell Readying Type (Vancian / Spontaneous)
+      * Class skills and Skill points per level
+      * Class bonus feats
+      * Hit Dice, BAB type, favored Saving Throw types
    * New races definition infrastructure - similar to the above approach for Class definitions via script
    * Many new python commands useful for modding
    * Feat properties externalized to .tab file
    * New feats definable via .txt files in rules\feats, with scriptable custom prereqs
    * Python based definition of new Modifiers (aka Conditions)
    * Externalized radial menu choices to the rules\spells definition files (this is through added support for "choices: " and "proto choices: " lines)
-
    * New Action definitions via python files (rules\d20_actions)
-   * Support for third-party extender files for many specification files, such as protos.tab. See info in [URL='https://github.com/GrognardsFromHell/TemplePlus/wiki/Files#extender-files']wiki entry[/URL].
+   * Support for third-party extender files for many specification files, such as protos.tab. See info in [wiki entry](https://github.com/GrognardsFromHell/TemplePlus/wiki/Files#extender-files).
    * rules\spells entries: extended Moebius' max_targets mod to the following format
    max_Target: -daabc
    So the max number of targets is then
    min(aa, ( caster_level - d + b) / (c+1)
-   * Added infrastructure for defining new Status Indicators via formatted text file entries. See [URL='https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators']wiki entry[/URL].
+   * Added infrastructure for defining new Status Indicators via formatted text file entries. See [wiki entry](https://github.com/GrognardsFromHell/TemplePlus/wiki/New-Indicators).
    * Generalized Arcane Armor Spell Failure for use with Python Modifiers (use with new query key 
    EK_Q_Get_Arcane_Spell_Failure to modify item failure chance)
    * Added support for Wall-type spells
 1. Added logging for to-hit rolls so you can see for yourself if the RNG is fair :)
-* Implemented Trip Weapons (weapons that do not trigger AoO on trip attempts): Flails, Gnome Hooked Hammer, Guisarme, Halberd, Scythe, Sickle, Spiked Chain.
-* Added KotB support
-* (Co8) Ring of Resonance now works for Sorcerers and Bards too
-* Monk gets to choose a feat at level 6 now (Improved Trip or Improved Disarm)
-* Full Attack initiated as a default click action will now allow carryover of remaining attacks if the target becomes unconscious.
-* Cast Defensively will be disregarded out of combat or if there are no threatening critters (it's annoying when you fail the concentration check when out of harm's reach just because you forgot to turn it off!!!)
-* Added sound on levelup (LEVEL_UP.WAV from the original game files)
-* Left clicking on NPCs to talk will now only pick from amongst PCs to perform the action
-* Left clicking on door icons will now only pick from amongst PCs to perform the action
-* Added weapon type: mindblade
-* Added support for modular portrait packs
-* Camping will now consider HD for healing rate (so animal companions don't require a huge amount of days to rest).
-* Resting for 24 hours or more will trigger accelerated healing if you have a Druid or a Cleric in your party (to approximately account for casting healing spells in between rests - benefit is calculated as Cleric spell level * 5 or Druid spell level *4).
-* Added Walk Distance option to make characters walk short distances (instead of running). Walk distance is user configurable, override with holding ctrl and toggleable with numlock.
+1. Implemented Trip Weapons (weapons that do not trigger AoO on trip attempts): Flails, Gnome Hooked Hammer, Guisarme, Halberd, Scythe, Sickle, Spiked Chain.
+1. Added KotB support
+1. (Co8) Ring of Resonance now works for Sorcerers and Bards too
+1. Monk gets to choose a feat at level 6 now (Improved Trip or Improved Disarm)
+1. Full Attack initiated as a default click action will now allow carryover of remaining attacks if the target becomes unconscious.
+1. Cast Defensively will be disregarded out of combat or if there are no threatening critters (it's annoying when you fail the concentration check when out of harm's reach just because you forgot to turn it off!!!)
+1. Added sound on levelup (LEVEL_UP.WAV from the original game files)
+1. Left clicking on NPCs to talk will now only pick from amongst PCs to perform the action
+1. Left clicking on door icons will now only pick from amongst PCs to perform the action
+1. Added weapon type: mindblade
+1. Added support for modular portrait packs
+1. Camping will now consider HD for healing rate (so animal companions don't require a huge amount of days to rest).
+1. Resting for 24 hours or more will trigger accelerated healing if you have a Druid or a Cleric in your party (to approximately account for casting healing spells in between rests - benefit is calculated as Cleric spell level x5 or Druid spell level x4).
+1. Added Walk Distance option to make characters walk short distances (instead of running). Walk distance is user configurable, override with holding ctrl and toggleable with numlock.
 
 
 ## Bug Fixes
