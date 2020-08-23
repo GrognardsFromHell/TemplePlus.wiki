@@ -508,7 +508,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 
 ### **v1.0.82 (released 2020-08-23)**
 
-* Hotfix for charge bug
+* Hotfix for charge attack bug
 
 ### **v1.0.81 (released 2020-08-22)**
 
