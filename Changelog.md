@@ -1,4 +1,4 @@
-**Current Release: 1.0.81**
+**Current Release: 1.0.82**
 
 # **Highlights**
 
@@ -505,6 +505,10 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 ## Change History
 <details open>
 <summary></summary>
+
+### **v1.0.82 (released 2020-08-23)**
+
+* Hotfix for charge bug
 
 ### **v1.0.81 (released 2020-08-22)**
 
