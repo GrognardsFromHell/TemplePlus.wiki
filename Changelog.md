@@ -9,9 +9,8 @@
    Many crash issues and hangs fixed, such as the infamous Elemental Node lag and Scather hang  
    Dozens of spell & ability fixes, UI glitches, and many other bugs  
 1. **UI Improvements**  
-   Alt-click to sell items when bartering, ctrl-click to quickly increase skill points when leveling up, right-click to assign stats in character creation  
-   Enter key to confirm various dialogs  
-   "Next" button for looting
+   Quality of life improvements: Alt-click to sell items when bartering, ctrl-click to quickly increase skill points when leveling up, right-click to assign stats in character creation, Enter key to confirm various dialogs, "Next" button for looting  
+   Inventory UI - more info regarding scrolls and wands (charges, spell school, level)  
 1. **New Races & Classes**  
    8 Prestige Classes such as Arcane Trickster, Dwarven Defender, Mystic Theurge  
    6 new Base Classes such as Favored Soul, Swashbuckler, Warmage
