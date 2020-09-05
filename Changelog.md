@@ -498,7 +498,10 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 * Ability to leave PCs at Inn (modified script / dialogue)
 * New spells
 </details>
-<br>
+<br>  
+
+Atari Buglist:  
+https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 
 ----
 
@@ -1170,5 +1173,3 @@ Added "Tripping Bite" ability for wolves
 
 </details>
   
-Atari Buglist:  
-https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
