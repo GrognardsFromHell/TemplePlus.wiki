@@ -1169,3 +1169,6 @@ Added "Tripping Bite" ability for wolves
   * Added python command obj.trip_check(target) - does a trip check vs. target
 
 </details>
+  
+Atari Buglist:  
+https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
