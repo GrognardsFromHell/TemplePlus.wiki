@@ -1,61 +1,60 @@
-Reproducing the [URL='http://www.co8.org/community/index.php?threads/the-atari-buglist.4051/']Atari Buglist[/URL] here for convenience (i.e. having all of them on the same page), and also because the Co8 thread isn't being updated anymore.
+Reproducing the [Atari Buglist](http://www.co8.org/community/index.php?threads/the-atari-buglist.4051/) here for convenience (i.e. having all of them on the same page), and also because the Co8 thread isn't being updated anymore.  
 
-
-Bugs fixed in Temple+:
-002 - Lag at Temple/Nodes
-003 - Power Attack damage when using shield
-027 - Buckler damage when two-handed wielding
-029 - Ability damage can reduce stats below 0
-035 - Opportunist
-039 - Ochre Jellies taking damage from Piercing+Slashing weapons
-043 - Monster charge attack nonlethal
-049 - Silence should disrupt scrolls and wands
-051 - Secretdoor bug
-057 - Greater Invisibility infinite AoO
-071 - Greater Turning should be usable once per day, and deduct a Turn Undead charge
-072 - Healing at range
-075 - Wild Shape charge attack bug
-076 - Wild Shape encumbrance bug
-081 - Druids can cast with metal shields
-082 - Inspire Greatness requires level 10
-084 - Inspire Competene wrong icon
-085 - Fascinate multitarget
-090 - Bracers of Archery proficiency
-098 - Crash due to long crafted item name
-115,248 - Scrolls/Wands with spell selection
-116 - Double charge for miscasting sorcs/bards
-123 - Crafting items when inventory full issue
-132 - Divine Power BAB not stacking with Weapon Enh. bonus
-135 - weapon damage dice when enlarged (I think Longsword was actually ok but others weren't)
-139 - AI doesn't try to Break Free (replaces Co8 fix)
-143 - grease vs. freedom of movement
-149 - color spray knocking prone
-150 - haste stacking
-160 - Mind fog
-179 - Shocking grasp d8
-180 - Sleet Storm infinite AoO issue (same as 057 really)
-209 - Calm Emotions particles (and other fubars...)
-211 - Inspire Greatness particle fx stackage
-267 - Necklace of Prayer Beads
-280 - Enemy summons enmity (lack summoner factions)
-294 - Heal spell hostility
-413 - losing turns from concurrent turns
-415 - Prot. from Align. preventing
-431 - Neck. of Adap.
-444 - Balor CTD (actually related to suggestion spell)
-473 - Vampiric touch
-473 - NPC in leftmost slot
-487 - Spike stones / growth crash
-493 - Ghoul Touch spell paralyzes with no saving throw
-495 - Fragarach/Scather lockup
-504 - Crafting cost integer overflow
-513 - Boots of Speed refresh when re-equipping
-(probably) 521 - potions sometimes don't stack
-536 - Fixed issue when selecting multiple targets for spell and the mouse goes into Fog of War
-556 - Trip dex/str bug
-570 - Halfling bonus to slings
-572 - Copy scroll from stack destroyed the whole stack
-576 - Remove Fear doing nothing
+Bugs fixed in Temple+:  
+002 - Lag at Temple/Nodes  
+003 - Power Attack damage when using shield  
+027 - Buckler damage when two-handed wielding  
+029 - Ability damage can reduce stats below 0  
+035 - Opportunist  
+039 - Ochre Jellies taking damage from Piercing+Slashing weapons  
+043 - Monster charge attack nonlethal  
+049 - Silence should disrupt scrolls and wands  
+051 - Secretdoor bug  
+057 - Greater Invisibility infinite AoO  
+071 - Greater Turning should be usable once per day, and deduct a Turn Undead charge  
+072 - Healing at range  
+075 - Wild Shape charge attack bug  
+076 - Wild Shape encumbrance bug  
+081 - Druids can cast with metal shields  
+082 - Inspire Greatness requires level 10  
+084 - Inspire Competene wrong icon  
+085 - Fascinate multitarget  
+090 - Bracers of Archery proficiency  
+098 - Crash due to long crafted item name  
+115,248 - Scrolls/Wands with spell selection  
+116 - Double charge for miscasting sorcs/bards  
+123 - Crafting items when inventory full issue  
+132 - Divine Power BAB not stacking with Weapon Enh. bonus  
+135 - weapon damage dice when enlarged (I think Longsword was actually ok but others weren't)  
+139 - AI doesn't try to Break Free (replaces Co8 fix)  
+143 - grease vs. freedom of movement  
+149 - color spray knocking prone  
+150 - haste stacking  
+160 - Mind fog  
+179 - Shocking grasp d8  
+180 - Sleet Storm infinite AoO issue (same as 057 really)  
+209 - Calm Emotions particles (and other fubars...)  
+211 - Inspire Greatness particle fx stackage  
+267 - Necklace of Prayer Beads  
+280 - Enemy summons enmity (lack summoner factions)  
+294 - Heal spell hostility  
+413 - losing turns from concurrent turns  
+415 - Prot. from Align. preventing  
+431 - Neck. of Adap.  
+444 - Balor CTD (actually related to suggestion spell)  
+473 - Vampiric touch  
+473 - NPC in leftmost slot  
+487 - Spike stones / growth crash  
+493 - Ghoul Touch spell paralyzes with no saving throw  
+495 - Fragarach/Scather lockup  
+504 - Crafting cost integer overflow  
+513 - Boots of Speed refresh when re-equipping  
+(probably) 521 - potions sometimes don't stack  
+536 - Fixed issue when selecting multiple targets for spell and the mouse goes into Fog of War  
+556 - Trip dex/str bug  
+570 - Halfling bonus to slings  
+572 - Copy scroll from stack destroyed the whole stack  
+576 - Remove Fear doing nothing  
 
 [spoiler]
 
