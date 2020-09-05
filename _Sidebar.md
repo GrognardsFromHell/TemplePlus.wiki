@@ -1,4 +1,5 @@
 * [Changelog](https://github.com/GrognardsFromHell/TemplePlus/wiki/Changelog)
+  * [Atari Buglist fixes](https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist)
 * ToEE Engine Modding
   * [General Architecture](https://github.com/GrognardsFromHell/TemplePlus/wiki/General-Architecture)
   * [Accessing DLL Data](https://github.com/GrognardsFromHell/TemplePlus/wiki/Accessing-temple.dll-Data-and-Functions)
