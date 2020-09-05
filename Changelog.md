@@ -20,7 +20,7 @@
 1. **House Rules options**  
    Including: number of point buy points, HP on levelup, fog of war settings, townsfolk tolerating monstrous companions, fast sneak animation
 1. **AI enhancements & fixes**  
-   Including usage of 5' step + Full attack, waking up sleeping friends
+   Including usage of 5' step + Full attack, waking up sleeping friends, breaking free from Web/Entangle, better awareness of warding spells & threat level
 1. **Dungeon Master**  
    Allows to spawn & edit creatures on the fly
 1. **Vastly improved modability & Python API**  
