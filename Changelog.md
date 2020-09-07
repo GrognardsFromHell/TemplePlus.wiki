@@ -508,6 +508,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.83 (unreleased 2020-??-??)**  
+
+* Fixed Wildshape not changing size category
+
 ### **v1.0.82 (released 2020-08-23)**
 
 * Hotfix for charge attack bug
