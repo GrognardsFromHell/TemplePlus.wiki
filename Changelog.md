@@ -510,7 +510,11 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 
 ### **v1.0.83 (unreleased 2020-??-??)**  
 
+* Wild Shape / Animal Companion - added Dire Wolf option
+* Added House Rule: Wild Shape Usable Items. Allow you to retain bonuses from some of your equipment while wildshaped (Bracers, Cloaks, Helmets, Necklaces, Rings) and to use potions.
+* Dungeon Master: Added Items menu to allow giving and spawning items. Including search by name.
 * Fixed Wildshape not changing size category
+* Fixed Wildshape not applying special monster conditions (such as Tripping Bite for Wolf/Dire Wolf, Fire damage/immunity for Fire Elementals)
 
 ### **v1.0.82 (released 2020-08-23)**
 
@@ -524,8 +528,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Added option for NPC HD - average (doug1234)
 * Arcane Archer Bug Fixes: Enhance arrows now bypasses magic DR and hail of arrows has the correct number of targets (doug1234)
 * Fixed charge attack minimum move distance to 10 feet, and is disallowed if fatigued or exhausted (doug1234)
-* Inflict spells now use melee touch attach instead of ranged (anatoliy-savchak)
-* Added a melee touch attack to the harm spell (doug1234)
+* Fixed Inflict spells touch attack - now use melee touch attach instead of ranged (anatoliy-savchak)
+* Fix Harm spell lack of touch attack (doug1234)
 
 ### **v1.0.80 (released 2020-07-12)**
 
