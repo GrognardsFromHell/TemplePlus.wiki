@@ -515,7 +515,9 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Dungeon Master: Added Items menu to allow giving and spawning items. Including search by name.
 * Fixed Wildshape not changing size category
 * Fixed Wildshape not applying special monster conditions (such as Tripping Bite for Wolf/Dire Wolf, Fire damage/immunity for Fire Elementals)
-* Fixed issue with tooltips in inventory UI
+* Fixed tooltips in inventory UI not appearing straight away until the user jiggles the mouse
+* Fixed sprung traps locking you into pseudo-combat mode
+* Fixed script issues with Bassanio regarding opening his chest (he interrupted it even when he's dead, and did not initiate convo when the trap was set off) (Co8)
 
 ### **v1.0.82 (released 2020-08-23)**
 
