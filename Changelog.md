@@ -513,6 +513,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Wild Shape / Animal Companion - added Dire Wolf option
 * Added House Rule: Wild Shape Usable Items. Allow you to retain bonuses from some of your equipment while wildshaped (Bracers, Cloaks, Helmets, Necklaces, Rings) and to use potions.
 * Dungeon Master: Added Items menu to allow giving and spawning items. Including search by name.
+* Dungeon Master: Added Pathfinding menu, allowing you to see the Path Nodes, add new ones & save them.
 * Fixed Wildshape not changing size category
 * Fixed Wildshape not applying special monster conditions (such as Tripping Bite for Wolf/Dire Wolf, Fire damage/immunity for Fire Elementals)
 * Fixed tooltips in inventory UI not appearing straight away until the user jiggles the mouse
