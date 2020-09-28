@@ -233,7 +233,9 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 1. Pathfinding improvements
     * Path nodes can now store the actual distance it takes to travel to their neighbours
     * Maps store precomputed clearance information for faster short-range pathfinding, affording more PF polls for the AI
-    * PF zigzagging reduced
+    * PF zigzagging reduced:  
+        * Try to path from 2nd last pathnode directly to destination. This prevents going to the pathnode and then doing a backtrack to the actual destination. Note: if no clearance data is available, it will only attempt this with a straight line path.
+        * Relatively short paths that go through only two neighboring path nodes - will attempt direct path.
     * AI will check if target is surrounded before attempting impossible (and thus costly!) PF queries; speeds up combat for solo characters against many enemies
     * Added some wiggle room for AI Flanking attempts (AIs will now check a range of angles instead of just the diametrically opposed location)
     * General improvements to AI PF to reduce chance of failing to navigate to a target.
