@@ -515,12 +515,20 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Wild Shape / Animal Companion - added Dire Wolf option
 * Added House Rule: Wild Shape Usable Items. Allow you to retain bonuses from some of your equipment while wildshaped (Bracers, Cloaks, Helmets, Necklaces, Rings) and to use potions.
 * Dungeon Master: Added Items menu to allow giving and spawning items. Including search by name.
-* Dungeon Master: Added Pathfinding menu, allowing you to see the Path Nodes, add new ones & save them.
+* Dungeon Master: Added Pathfinding menu, allowing you to edit & save Path Nodes; generate Clearance data
+* Changed Craft Magic Arms & Armor so that you can move over effects to the left even if you don't have the resources, just to see how much is needed.
+* Pathfinding improvements to further reduce zig-zag in mid/long range navigation
 * Fixed Wildshape not changing size category
 * Fixed Wildshape not applying special monster conditions (such as Tripping Bite for Wolf/Dire Wolf, Fire damage/immunity for Fire Elementals)
 * Fixed tooltips in inventory UI not appearing straight away until the user jiggles the mouse
 * Fixed sprung traps locking you into pseudo-combat mode
 * Fixed script issues with Bassanio regarding opening his chest (he interrupted it even when he's dead, and did not initiate convo when the trap was set off) (Co8)
+* Fixed Co8 Spell Object to be un-pickpocketable
+* Fixed Practiced Spellcaster to grant CL for item crafting.
+* Fixed hit_dice_num for PC characters with monster levels. Affects things like spells with HD-based effects (e.g. Cloudkill)
+* Fixed "Always Fog" House Rules option to not blacken the main menu background
+* Fixed misplaced 'Center on Party' button in non-Co8 games (Temple+ bug)
+* Fixed max spell level to be determined by base stat (Temple+ bug)
 
 ### **v1.0.82 (released 2020-08-23)**
 
