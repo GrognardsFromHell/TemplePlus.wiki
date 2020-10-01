@@ -516,7 +516,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Added House Rule option: Wild Shape Usable Items. Allow you to retain bonuses from some of your equipment while wildshaped (Bracers, Cloaks, Helmets, Necklaces, Rings) and to use potions.
 * Dungeon Master: Added Items menu to allow giving and spawning items. Including search by name.
 * Dungeon Master: Added Pathfinding menu, allowing you to edit & save Path Nodes; generate Clearance data
-* Changed Craft Magic Arms & Armor so that you can apply enchantments even if you don't have the resources, just to see how much is needed.
+* Changed Craft Magic Arms & Armor so that you can move enchantments to the right even if you don't have the resources, just to see how much is needed.
 * Pathfinding improvements to further reduce zig-zag in mid/long range navigation
 * Fixed Wildshape not changing size category
 * Fixed Wildshape not applying special monster conditions (such as Tripping Bite for Wolf/Dire Wolf, Fire damage/immunity for Fire Elementals)
