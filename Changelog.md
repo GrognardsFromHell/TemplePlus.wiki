@@ -530,7 +530,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed misplaced 'Center on Party' button in non-Co8 games (Temple+ bug)
 * Fixed max spell level to be determined by base stat (Temple+ bug)
 * Fixed levelup feat selection: right clicking on feat bypassed check if you already had it (Atari bug #343)
-* Fixed Metamagic menu issue: checked if you had the feat exactly once, which would cause a bug in case the player had selected the feat more than once (probably related to above..)
+* Fixed Metamagic menu issue: checked if you had the feat exactly once, which would cause the MM effect to be unavailable in case the player had selected the feat more than once (probably related to above..)
+* Fixed spell extender classes Caster Level calculation on levelup for feat selection (e.g. Mystic Theurge)
 
 ### **v1.0.82 (released 2020-08-23)**
 
