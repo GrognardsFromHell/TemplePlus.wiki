@@ -37,7 +37,8 @@ Bugs fixed in Temple+:
 211 - Inspire Greatness particle fx stackage  
 267 - Necklace of Prayer Beads  
 280 - Enemy summons enmity (lack summoner factions)  
-294 - Heal spell hostility  
+294 - Heal spell hostility 
+343 - You can pick feat twice despite it being greyed out (by rightclick)
 413 - losing turns from concurrent turns  
 415 - Prot. from Align. preventing  
 431 - Neck. of Adap.  
