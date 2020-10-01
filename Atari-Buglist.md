@@ -1417,7 +1417,7 @@ Confirmed
 <em>Some locked doors can be walked through in and out of combat mode. (Temple lvl 2, central stair room, east door.)</em>  
 
 <strong>343</strong>  
-Cannot reproduce  
+Fixed Temple+ v1.0.83
 <em>You can pick the same feat twice, even if it's greyed out. (Precise shot, Cleave.)</em>  
 
 <strong>344</strong>  
