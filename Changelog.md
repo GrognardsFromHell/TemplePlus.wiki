@@ -529,6 +529,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed "Always Fog" House Rules option to not blacken the main menu background
 * Fixed misplaced 'Center on Party' button in non-Co8 games (Temple+ bug)
 * Fixed max spell level to be determined by base stat (Temple+ bug)
+* Fixed levelup feat selection: right clicking on feat bypassed check if you already had it
+* Fixed Metamagic menu issue: checked if you had the feat exactly once, which would cause a bug in case the player had selected the feat more than once (probably related to above..)
 
 ### **v1.0.82 (released 2020-08-23)**
 
