@@ -513,7 +513,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 ### **v1.0.83 (unreleased 2020-??-??)**  
 
 * Wild Shape / Animal Companion - added Dire Wolf option
-* Added House Rule: Wild Shape Usable Items. Allow you to retain bonuses from some of your equipment while wildshaped (Bracers, Cloaks, Helmets, Necklaces, Rings) and to use potions.
+* Added House Rule option: Wild Shape Usable Items. Allow you to retain bonuses from some of your equipment while wildshaped (Bracers, Cloaks, Helmets, Necklaces, Rings) and to use potions.
 * Dungeon Master: Added Items menu to allow giving and spawning items. Including search by name.
 * Dungeon Master: Added Pathfinding menu, allowing you to edit & save Path Nodes; generate Clearance data
 * Changed Craft Magic Arms & Armor so that you can move over effects to the left even if you don't have the resources, just to see how much is needed.
