@@ -31,7 +31,7 @@ Bugs fixed in Temple+:
 149 - color spray knocking prone  
 150 - haste stacking  
 160 - Mind fog  
-170 - Rays of Enfeeblement: cannot be empowered
+170 - Rays of Enfeeblement: cannot be empowered  
 179 - Shocking grasp d8  
 180 - Sleet Storm infinite AoO issue (same as 057 really)  
 209 - Calm Emotions particles (and other fubars...)  
