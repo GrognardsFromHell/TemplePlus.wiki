@@ -738,6 +738,7 @@ Cannot reproduce
 <em>Raise Dead: raised characters sometimes only have Dex 1.</em>  
 
 <strong>170</strong>  
+<span style="color: #000066">Fixed Temple+ v1.0.83</span>
 Confirmed  
 <em>Rays of Enfeeblement: cannot be empowered.</em>  
 
