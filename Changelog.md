@@ -535,6 +535,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Metamagic menu issue: checked if you had the feat exactly once, which would cause the MM effect to be unavailable in case the player had selected the feat more than once (probably related to above..)
 * Fixed spell extender classes Caster Level calculation on levelup for feat selection (e.g. Mystic Theurge)
 * Fixed swapping a wooden shield with a metal one for druids (doug1234)
+* Fixed mousewheel scrolling in Debug GUI & Dungeon Master
+* Fixed Metamagic visual glitch when adding metamagic to the highest known level or above it (it would place it at the top of the list, and not create a new Spell Level label if necessary). Known issue: when the new level is 9, it still doesn't add the label, so it could appear to be level 8 or lower.
 
 ### **v1.0.82 (released 2020-08-23)**
 
