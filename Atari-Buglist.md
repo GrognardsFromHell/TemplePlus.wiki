@@ -34,6 +34,7 @@ Bugs fixed in Temple+:
 170 - Rays of Enfeeblement: cannot be empowered  
 179 - Shocking grasp d8  
 180 - Sleet Storm infinite AoO issue (same as 057 really)  
+184 - Stinking Cloud: Nauseated creatures still make Attacks of opportunity but not normal attacks.  
 209 - Calm Emotions particles (and other fubars...)  
 211 - Inspire Greatness particle fx stackage  
 267 - Necklace of Prayer Beads  
@@ -795,7 +796,7 @@ Confirmed
 <em>Stinking Cloud: monsters do not exit cloud.</em>  
 
 <strong>184</strong>  
-Confirmed  
+<span style="color: #000066">Fixed Temple+</span>    
 <em>Stinking Cloud: Nauseated creatures still make Attacks of opportunity but not normal attacks.</em>  
 
 <strong>185</strong>  
