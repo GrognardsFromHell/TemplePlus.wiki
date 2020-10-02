@@ -516,8 +516,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Added House Rule option: Wild Shape Usable Items. Allow you to retain bonuses from some of your equipment while wildshaped (Bracers, Cloaks, Helmets, Necklaces, Rings) and to use potions.
 * Dungeon Master: Added Items menu to allow giving and spawning items. Including search by name.
 * Dungeon Master: Added Pathfinding menu, allowing you to edit & save Path Nodes; generate Clearance data
+* Added Stricter Rules Enforcement configuration option:  Corrects the grease spell radius to 5 feet (doug 1234).
 * Changed Craft Magic Arms & Armor so that you can move enchantments to the right even if you don't have the resources, just to see how much is needed.
 * Pathfinding improvements to further reduce zig-zag in mid/long range navigation
+* Empower and maximize now works for:  aid, false life (Atari Bug #170), Ray of Enfeeblement and Ray of Clumsiness (doug1234)
 * Fixed Wildshape not changing size category
 * Fixed Wildshape not applying special monster conditions (such as Tripping Bite for Wolf/Dire Wolf, Fire damage/immunity for Fire Elementals)
 * Fixed tooltips in inventory UI not appearing straight away until the user jiggles the mouse
@@ -532,6 +534,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed levelup feat selection: right clicking on feat bypassed check if you already had it (Atari bug #343)
 * Fixed Metamagic menu issue: checked if you had the feat exactly once, which would cause the MM effect to be unavailable in case the player had selected the feat more than once (probably related to above..)
 * Fixed spell extender classes Caster Level calculation on levelup for feat selection (e.g. Mystic Theurge)
+* Fixed swapping a wooden shield with a metal one for druids (doug1234)
 
 ### **v1.0.82 (released 2020-08-23)**
 
