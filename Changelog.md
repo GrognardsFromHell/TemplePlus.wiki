@@ -539,6 +539,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Metamagic visual glitch when adding metamagic to the highest known level or above it (it would place it at the top of the list, and not create a new Spell Level label if necessary). Known issue: when the new level is 9, it still doesn't add the label, so it could appear to be level 8 or lower.
 * Fixed bug in loading Hotkey action names; caused text glitch when reassigning hotkeys ("Key Currently assigned to '' ")
 * Prayer Beads of Karma - does not require wearing anymore, and fixed the tooltip.
+* Fixed scrolling in Load Game UI (previously it only worked while the mouse was over the scrollbar itself)
 
 ### **v1.0.82 (released 2020-08-23)**
 
