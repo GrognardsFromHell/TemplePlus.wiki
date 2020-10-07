@@ -530,7 +530,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed hit_dice_num for PC characters with monster levels. Affects things like spells with HD-based effects (e.g. Cloudkill)
 * Fixed "Always Fog" House Rules option to not blacken the main menu background
 * Fixed misplaced 'Center on Party' button in non-Co8 games (Temple+ bug)
-* Fixed max spell level to be determined by base stat (Temple+ bug)
+* Changed max spell level to be determined by base stat + permanent item effects only (rather than current stat level e.g. including temporary spells which explicitly state they should not grant bonus spells)
 * Fixed levelup feat selection: right clicking on feat bypassed check if you already had it (Atari bug #343)
 * Fixed Metamagic menu issue: checked if you had the feat exactly once, which would cause the MM effect to be unavailable in case the player had selected the feat more than once (probably related to above..)
 * Fixed spell extender classes Caster Level calculation on levelup for feat selection (e.g. Mystic Theurge)
