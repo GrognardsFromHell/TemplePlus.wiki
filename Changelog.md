@@ -541,6 +541,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Prayer Beads of Karma - does not require wearing anymore, and fixed the tooltip.
 * Fixed scrolling in Save/Load Game UI (previously it only worked while the mouse was over the scrollbar itself)
 * Fixed issue with using number keys to select dialogue where it would change the selected character at the end of dialogue
+* Fixed Sorcerers being unable to progress beyond level 25 (they will now get a new spell every level which can be from any spell level)
 
 ### **v1.0.82 (released 2020-08-23)**
 
