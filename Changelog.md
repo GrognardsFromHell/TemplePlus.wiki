@@ -543,6 +543,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed issue with using number keys to select dialogue where it would change the selected character at the end of dialogue
 * Fixed Sorcerers being unable to progress beyond level 25 (they will now get a new spell every level which can be from any spell level)
 * Fixed visual glitch in Char Ui 3d Model view (scaling the model by 1.5x messed up some hair and clothing)
+* Fixed loading Flee Combat data from save
 
 ### **v1.0.82 (released 2020-08-23)**
 
