@@ -684,7 +684,7 @@ Confirmed
 <em>Invisibility Sphere: causes permanent invisibility for some party members on changing maps, graphics-wise and gameplay-wise.</em>  
 
 <strong>157</strong>  
-Confirmed  
+Fixed Temple+ v1.0.83  
 <em>Magic Circle vs Evil: No +2 AC bonus for those within its 10' radius against evil creatures.</em>  
 
 <strong>158</strong>  
