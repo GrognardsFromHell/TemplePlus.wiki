@@ -544,7 +544,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Sorcerers being unable to progress beyond level 25 (they will now get a new spell every level which can be from any spell level)
 * Fixed visual glitch in Char Ui 3d Model view (scaling the model by 1.5x messed up some hair and clothing)
 * Fixed loading Flee Combat data from save
-* Fixed magic circle vs good/evil/law/chaos (Atair Bug 157).
+* Fixed magic circle vs good/evil/law/chaos (Atair Bug 157)
 
 ### **v1.0.82 (released 2020-08-23)**
 
