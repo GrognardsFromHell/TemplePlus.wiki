@@ -30,6 +30,7 @@ Bugs fixed in Temple+:
 143 - grease vs. freedom of movement  
 149 - color spray knocking prone  
 150 - haste stacking  
+157 - Magic Circle vs Evil AoE
 160 - Mind fog  
 170 - Rays of Enfeeblement: cannot be empowered  
 179 - Shocking grasp d8  
