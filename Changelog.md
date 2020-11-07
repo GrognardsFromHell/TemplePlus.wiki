@@ -510,7 +510,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.83 (unreleased 2020-11-06)**  
+### **v1.0.83 (released 2020-11-06)**  
 
 * Wild Shape / Animal Companion - added Dire Wolf option
 * Added House Rule option: Wild Shape Usable Items. Allow you to retain bonuses from some of your equipment while wildshaped (Bracers, Cloaks, Helmets, Necklaces, Rings) and to use potions.
