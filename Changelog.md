@@ -512,7 +512,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 
 ### **v1.0.84 (unreleased 2020-)**  
 * Fixed crash issue related to unfulfilled Counterspell action
-* Fixed Metamagic handling for vanilla
+* Fixed Metamagic handling for non-Co8 versions (patch2, GoG)
+* Stackable Metamagic effects feature (from Moebious patch) converted to House Rules option
 
 ### **v1.0.83 (released 2020-11-06)**  
 
