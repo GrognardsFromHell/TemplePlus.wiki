@@ -510,6 +510,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.84 (unreleased 2020-)**  
+* Fixed crash issue related to unfulfilled Counterspell action
+* Fixed Metamagic handling for vanilla
+
 ### **v1.0.83 (released 2020-11-06)**  
 
 * Wild Shape / Animal Companion - added Dire Wolf option
