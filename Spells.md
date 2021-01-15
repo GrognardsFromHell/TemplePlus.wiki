@@ -45,6 +45,9 @@ Vanilla ToEE allows spell enums up to 801. In Temple+ this has been expanded up 
 
 Besides that, most of the enums in the range of 1-800 are already taken by either pre-existing D20 spells or other people's mods (notably Rudy's mod). Hence you should take advantage of the expanded range in Temple+ if you wish to add new spells - please reserve enums for your personal use.
 
+* Kosciei & Etharil 850-949
+* Endarire 950-999
+* Sagenlicht - 1000-1050
 
 ***
 
