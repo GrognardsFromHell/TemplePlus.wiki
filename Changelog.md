@@ -516,7 +516,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Stackable Metamagic effects feature (from Moebious patch) converted to House Rules option
 * Fixed missing max dex bonus for tower shields
 * Mirror image now works with Empower (up to 12) and maximize
-* Crafted Shields, weapons and armor long descriptions now display all added effects
+* Crafted shields, weapons and armor long descriptions now display all added effects
 * Newly Craftable Armor (core):  Energy resistance (Fire, Cold, Electric, Acid and Sonic), Silent Moves and Shadow
 * Newly Craftable Shields (core): Energy resistance armor and shiled (Fire, Cold, Electric, Acid and Sonic)
 * New Craftable Armor (non-core):  Hammerblock, Axeblock, Spearblock, Stamina, Agility, Nimbleness, Mobility and Quickness
