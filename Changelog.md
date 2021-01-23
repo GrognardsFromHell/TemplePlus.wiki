@@ -510,7 +510,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.84 (unreleased 2020-)**  
+### **v1.0.84 (released 2021-01-22)**  
 * Stackable Metamagic effects feature (from Moebious patch) converted to House Rules option
 * Mirror image now works with Empower (up to 12) and maximize
 * Crafted shields, weapons and armor long descriptions now display all added effects
