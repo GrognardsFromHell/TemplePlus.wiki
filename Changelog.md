@@ -132,10 +132,14 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Spellbook now sorted alphabetically
    * Character Creation:
      * Expanded character creation portraits to 8
-     * When picking rolled stats, can now right click to assign stats
-   * Added MMB scrolling (hold and move to scroll)
-   * Item tooltip when buying items will warn of item non-proficiency
-   * Expanded the scrolling margin in windowed mode
+     * When rolling stats, right click the number to assign to the first empty stat
+     * Ctrl+click Skill Increase button will increment by 4. (Alt+click works too)
+   * Console: Replaced with entirely new UI, including menus
+   * Added "Next" button to looting UI. Allows for quickly cycling nearby lootable critters.
+   * Added Enter key shortcut support for:
+        * UI popup . Affects the "Overwrite save game?", "Are you sure you want to remove this character?" dialogs and a few others.
+        * Item Transfer Slider UI
+        * Multi-select target picker UI.
    * Item Crafting:
      * Alt-clicking the Create button will keep the window open
      * Improved automatic item naming:
@@ -147,21 +151,17 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Caster Level and Spell School for Potions & Scrolls
         * Whether scrolls are Divine or Arcane
         * Remaining charges for Wands
+   * Item tooltip when buying items will warn of item non-proficiency
    * Crafted wands will have their Caster Level appended to their name
-   * Console: Replaced with entirely new UI, including menus
+   * Added MMB scrolling (hold and move to scroll)
+   * Expanded the scrolling margin in windowed mode
    * Levelup lists for Feats & Spells now use the Priory-12 font (as in Co8), made text boxes slightly bigger / more spaced out
-   * Added Enter key shortcut support for:
-        * UI popup . Affects the "Overwrite save game?", "Are you sure you want to remove this character?" dialogs and a few others.
-        * Item Transfer Slider UI
-        * Multi-select target picker UI.
    * Bardic Music remaining uses displayed in the radial menu.
    * Radial menu inventory item will display quantity (charges / number of items in the stack) for potions, scrolls and wands.
    * Added charges remaining display for Staffs in inventory UI box
    * Improved Pickpocket feedback on usage result
    * Added Arcane Spell Failure roll to roll history console
-   * Ability to right click to assign stats in character creation
-   * Ctrl+click in character creation/levelup Skill Increase button will increment by 4. (Alt+click works too)
-   * Added "Next" button to looting UI. Allows for quickly cycling nearby lootable critters.
+   * Crafted shields, weapons and armor long descriptions (shift click) now display all added effects
 1. High level class features: (levels 11+)
    * XP table now scales to level 20 properly
    * Druids:
@@ -222,8 +222,9 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fog of War options (normal, unfogged, always fogged)
     * Tolerant Townsfolk option (NPCs will converse with you even if you have monstrous party members)
     * Transparent NPC Stats (shows NPC exact HP and NPC followers' stats in the character UI)
-    * Option to disable doors re-locking
+    * Disable doors re-locking when returning to map
     * AIs alerting each other across rooms toggle option
+    * Metamagic Stacking - allows stacking several MM effects including Widen, Enlarge and Extend. (Converted from Moebius Patch modification to be optional rule)
     * Lax Rules options to ease some restrictions:
       * No alignment requirements for Prestige Classes
       * No spell requirements for crafting Magic Arms & Armor and Craft Wondrous Items
@@ -255,7 +256,9 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Expanded Craft Magic Arms & Armor:
         * +4 and +5 enhancement bonuses now possible
         * New weapon [enchantments](http://www.d20srd.org/srd/magicItems/magicWeapons.htm#speed) available: Merciful, Seeking, Speed, Thundering, Wounding
-        * New Armor/Shield enchantments available: Spell Resistance 15/17/19, Twilight Armor (-10% spell failure chance; available only with Non-Core Materials enabled), Freedom
+        * New Armor/Shield enchantments available: Spell Resistance 15/17/19, Energy Resistance, Freedom, Silent Moves, Shadow
+        * Optional effects (enabled with Non-Core Material option):
+          * Armor/Shield: Axeblock, Hammerblock, Spearblock, Twilight Armor (-10% spell failure chance), Agility, Nimbleness, Stamina, Mobility, Quickness
    * Altered Scribe Scroll and Craft Wand to support setting the caster level, with item cost adjusted.
    * Crafted Wands now all have 50 charges too! (since you can no longer exploit the system by crafting at your current level without paying extra for it)
 1. Moddability
@@ -318,6 +321,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed crash when AI tries to back off but target is not set
     * Fixed crash when reopening dialog tab after map change
     * Fixed crash when summon monster proto is undefined
+    * Fixed crash related to unfulfilled Counterspell action
 1. Hangup issues fixed:
     * Fixed Fragarach / Scather AoO hang when attacking fire creatures
     * Fixed hang when dual wielding Fragarach + Scather
@@ -390,6 +394,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * The level check cap is now enforced for dispel magic, break enchantment and greater dispel magic
     * Inflict X Wounds spells now use melee touch attack (instead of ranged touch attack)
     * Added missing melee touch attack to the harm spell
+    * Mirror image now works with Empower (up to 12) and maximize
 1. Ability/Action Fixes:
     * Rogue Crippling Strike damage to Strength corrected to 2 points
     * Dwarves can now Tumble in Heavy Armor
@@ -435,10 +440,11 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed scrolls/potions of different levels stacking, and likewise for divine/arcane scrolls
     * Kukri proficiency is now Martial
     * Wands/Scrolls with multiple options (such as Summon Monster) will now allow you to select an option
-    * Fixed crafted items not getting their Long Description (shift+click). The description popup will describe the base item however.
+    * Fixed crafted items not getting their Long Description (shift+click). The description popup will now also describe the additional applied effects.
     * Fixed bugs with Boots of Speed (wouldn't reset uses per day when resting, and would replenish uses per day when unequipped)
     * Fixed Bracers of Archery proficiency
     * Fixed Druids being able to cast with metal shields
+    * Fixed missing max dex bonus for tower shields
 1. Creature Fixes:
     * Fixed protos.tab parsing of mc_subtype_extraplanar (due to typo it was registered as "extraplan**e**r") and mc_subtype_water (was just plain missing).
     * Fixed poison bugs:
