@@ -166,7 +166,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * XP table now scales to level 20 properly
    * Druids:
         * Extended Animal Companions to level 13 (added Dire Bear)
-        * Extended Wild Shape to include Dire Bear (at level 12) and Elementals (Large Elementals at level 16, Huge Elementals at 20)
+        * Extended Wild Shape to include Dire Wolf (at level 8), Dire Bear (at level 12) and Elementals (Large Elementals at level 16, Huge Elementals at 20)
         Also extended times per day to higher levels (5/day at 14 and 6/day at 18)
    * Rangers get Combat Style Mastery benefits (Improved Precise Shot or Greater Two Weapon Fighting) at level 11.
    * Barbarians:
@@ -188,7 +188,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Ability to do Trip Attacks as part of Full Attacks.
    * Added "Prefer One-Handed Wield" option to let characters with Bucklers go one-handed rather than two-handed with their weapons.
    * Added option for default action being 5 foot step + full attack when possible.
-1. Dungeon Master UI that allows you to spawn creatures and modify them.
+1. Dungeon Master UI that allows you to spawn creatures and modify them, and more.
 1. Python:
     * Python upgraded to 2.7
     * Python API vastly expanded (see e.g. [ObjHandle methods](https://github.com/GrognardsFromHell/TemplePlus/blob/43643d458a4f000b6a7e6d8077b8b60d746cf66b/TemplePlus/python/python_object.cpp#L3488))
@@ -224,6 +224,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Transparent NPC Stats (shows NPC exact HP and NPC followers' stats in the character UI)
     * Disable doors re-locking when returning to map
     * AIs alerting each other across rooms toggle option
+    * Wild Shape Usable Items. Allow you to retain bonuses from some of your equipment while wildshaped (Bracers, Cloaks, Helmets, Necklaces, Rings) and to use potions.
     * Metamagic Stacking - allows stacking several MM effects including Widen, Enlarge and Extend. (Converted from Moebius Patch modification to be optional rule)
     * Lax Rules options to ease some restrictions:
       * No alignment requirements for Prestige Classes
@@ -231,6 +232,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
       * Point buy stats uncapped (so you can go over 18 and below 8)
       * No alignment restrictions on party members with respect to party alignment
       * Cancels multiclass XP reduction penalties
+    * Stricter Rules Enforcement option:
+      * Corrects Grease spell radius to 5 feet
 1. Pathfinding improvements
     * Path nodes can now store the actual distance it takes to travel to their neighbours
     * Maps store precomputed clearance information for faster short-range pathfinding, affording more PF polls for the AI
@@ -339,6 +342,10 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Home key / clicking on portrait not centering the screen if Scroll Acceleration is off
     * Fixed casting spell with multiple targets selection issue - will no longer reset targets when mouse goes into fog of war
     * Fixed Craft Wondrous Items prerequisite printout with 'O' condition (e.g. Monk's Belt used to print "null")
+    * Fixed levelup feat selection issue where right clicking on feat bypassed check if you already had it (Atari bug #343)
+    * Fixed Metamagic visual glitch when adding metamagic to the highest known level or above it (it would place it at the top of the list, and not create a new Spell Level label if necessary). Known issue: when the new level is 9, it still doesn't add the label, so it could appear to be level 8 or lower.
+    * Fixed scrolling in Save/Load Game UI (previously it only worked while the mouse was over the scrollbar itself)
+    * Fixed issue with using number keys to select response, where it would change the selected character at the end of dialogue
 1. Spell Fixes:
     * Fixed spell permanency bug ([e.g.](http://www.co8.org/forum/showthread.php?p=137440&highlight=upload#post137440))
     * Fixed Protection From Alignment spells blocking friendly mind affecting spells (such as Bless)
@@ -394,7 +401,10 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * The level check cap is now enforced for dispel magic, break enchantment and greater dispel magic
     * Inflict X Wounds spells now use melee touch attack (instead of ranged touch attack)
     * Added missing melee touch attack to the harm spell
-    * Mirror image now works with Empower (up to 12) and maximize
+    * Changed max spell level to be determined by base stat + permanent item effects only (rather than current stat level e.g. including temporary spells which explicitly state they should not grant bonus spells)
+    * Fixed Sorcerers being unable to progress beyond level 25 (they will now get a new spell every level which can be from any spell level)
+    * Fixed Metamagic menu issue: checked if you had the feat exactly once, which would cause the MM effect to be unavailable in case the player had selected the feat more than once.
+    * Empower and Maximize now work for: Aid, False Life, Mirror Image, Ray of Enfeeblement, Ray of Clumsiness
 1. Ability/Action Fixes:
     * Rogue Crippling Strike damage to Strength corrected to 2 points
     * Dwarves can now Tumble in Heavy Armor
@@ -408,9 +418,10 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Scrolls and Wands are also subject to interruption if silenced.
     * Wild Shape fixes:
         * Movement rate bug due to encumbrance.
-        * Corrected number of Natural Attacks, Model Scale and Reach.
+        * Corrected number of Natural Attacks, Model Scale, Size Category and Reach.
         * Fixed use of Charge Attack while Wild Shaped.
-        * Fixed not being able to make AoOs
+        * Fixed not being able to make AoOs.
+        * Fixed applying special monster conditions (such as Tripping Bite for Wolf/Dire Wolf, Fire damage/immunity for Fire Elementals).
     * Fixed weapon damage dice for Enlarged characters ( 1d10 → 2d8 and 1d12 → 3d6 ).
         * Now also regards usage of off-hand. I.e. it will not enlarge the weapon damage dice if doing so implies that the weapon becomes wielded Two-Handed while using the offhand for a non-buckler Shield or Offhand Weapon. (makes your head spin, doesn't it?)
     * Fixed Power Attack bonus for enlarged characters (similar to above)
@@ -429,13 +440,15 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Improved Unarmed Strike will now prevent triggering AoOs when doing a Trip attack
     * Fixed Unconscious enemies triggering AoOs / Tumble checks
     * Fixed Sun Domain Greater Turning usage limit (atari bug #71)
+    * Fixed magic circle vs good/evil/law/chaos (Atari Bug #157)
     * Fixed Magic Circle vs. Alignment spells not preventing damage from summoned creatures when armed (was checking if target is armed instead of attacker)
-    * Fixed manyshot not triggering sometimes
+    * Fixed Manyshot not triggering sometimes
     * Fixed Weapon Finesse when STR modifier is negative
     * Fixed wrong bardic music sounds
     * Fixed low Charisma penalty for Paladin's Divine Grace and Smite Evil
 1. Item Fixes:
     * Necklace of Adaptation now properly protects from Stinking Cloud and Cloudkill
+    * Fixed Prayer Beads of Karma effect; also does not require wearing to activate.
     * Fixed enchanted ammo items giving plus to damage for non-ranged weapons
     * Fixed scrolls/potions of different levels stacking, and likewise for divine/arcane scrolls
     * Kukri proficiency is now Martial
@@ -487,6 +500,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Iuz script bug that could cause multiple St. Cuthberts to spawn when your party runs far away
     * Fixed Neutral Evil vignette acolyte not attacking
     * Fixed Pishella not offering to join after having attacked the Traders
+    * Fixed script issues with Bassanio regarding opening his chest (he interrupted it even when he's dead, and did not initiate convo when the trap was set off)
+    * Fixed Co8 Spell Object to be un-pickpocketable
 1. Spawning items via console made safe (will not create invalid protos, so you can relax and not worry about corrupting the savegame by using the console)
 1. Fixed skill_tumble / skill_use_magic_device python enum mixup
 1. Fixed narrow map limits for higher resolutions to prevent "shaking" when scrolling (will now automatically pad out the map limits if narrower than resolution)
@@ -496,6 +511,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 1. Fixed Roll History printout not regarding natural 20s / 1s
 1. Fixed issue with Tolub brawl (initial state was sometimes buggy, made sure to reset it on brawl start). This also allows recycling the brawl procedure.
 1. Fixed bug when entering dialog while picking spell target (will now properly end the spell targeting phase when entering dialog)
+1. Fixed sprung traps locking you into pseudo-combat mode
 
 **Note:** some of these changes require the Co8 modpack to manifest, such as:
 
