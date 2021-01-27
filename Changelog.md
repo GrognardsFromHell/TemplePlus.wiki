@@ -49,7 +49,55 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 1. Dynamic party composition:
     * PC/NPC ratio is now flexible
     * Added ability to temporarily leave PCs at the Hommlet Inn and re-add them later with all stats and equipment intact. (with Co8 only)
-1. New Classes:
+1. UI
+   * Added Alt-click to quickly sell items to vendors or transfer to chests
+   * Added Shift+click for long description to vendor inventories
+   * Hotkey configuration now gets saved to file, and applies it to new games
+   * Spellbook now sorted alphabetically
+   * Character Creation:
+     * Expanded character creation portraits to 8
+     * When rolling stats, right click the number to assign to the first empty stat
+     * Ctrl+click Skill Increase button will increment by 4. (Alt+click works too)
+   * Console: Replaced with entirely new UI, including menus
+   * Added "Next" button to looting UI. Allows for quickly cycling nearby lootable critters.
+   * Added Enter key shortcut support for:
+        * UI popup . Affects the "Overwrite save game?", "Are you sure you want to remove this character?" dialogs and a few others.
+        * Item Transfer Slider UI
+        * Multi-select target picker UI.
+   * Item Crafting:
+     * Alt-clicking the Create button will keep the window open
+     * Improved automatic item naming:
+     Will automatically remove the "Masterwork" from the name, update the bonus, and prepend the other effects (so e.g. instead of "Masterwork Ranseur +1 +2 Holy" you'll automatically get "Holy Ranseur +2" in the item name box)
+     * Added tooltips for enchantment requirements
+     * Enhancement bonus has its own +/- buttons for ease of use
+     * Widened UI to accommodate longer names / size 12 font
+   * Item description box extra information:
+        * Caster Level and Spell School for Potions & Scrolls
+        * Whether scrolls are Divine or Arcane
+        * Remaining charges for Wands
+   * Item tooltip when buying items will warn of item non-proficiency
+   * Crafted wands will have their Caster Level appended to their name
+   * Added MMB scrolling (hold and move to scroll)
+   * Expanded the scrolling margin in windowed mode
+   * Levelup lists for Feats & Spells now use the Priory-12 font (as in Co8), made text boxes slightly bigger / more spaced out
+   * Bardic Music remaining uses displayed in the radial menu.
+   * Radial menu inventory item will display quantity (charges / number of items in the stack) for potions, scrolls and wands.
+   * Added charges remaining display for Staffs in inventory UI box
+   * Improved Pickpocket feedback on usage result
+   * Added Arcane Spell Failure roll to roll history console
+   * Crafted shields, weapons and armor long descriptions (shift click) now display all added effects
+1. New Tactical Combat Options:
+   * Trip Attack of Opportunity radial menu option - will make your character do Trip attacks on AoOs instead of normal attacks. Requires Improved Trip.
+   * Ability to do Trip Attacks as part of Full Attacks.
+   * Disarm attack
+     * Including +2 bonuses to weapons: Ranseur, Spiked Chain, Nunchaku, Flails
+     * For those disarmed - "Retrieve Disarmed Weapon" action becomes available to retrieve the disarmed weapon, if possible. Will provoke an AoO if done within combat.
+      AI uses this too when disarmed so you can't completely cheese it!
+   * Disable Attacks of Opportunity radial menu option (in case you want to preserve your invisibility / sneak status and such)
+   * Aid Another - Wake Up (to wake up characters put to sleep)
+   * Added "Prefer One-Handed Wield" option to let characters with Bucklers go one-handed rather than two-handed with their weapons.
+   * Added option for default action being 5 foot step + full attack when possible.
+1. New Classes: (optional)
     * Prestige Classes: Arcane Archer, Arcane Trickster, Assassin, Blackguard, Dwarven Defender, Duelist, Eldritch Knight, Mystic Theurge
     * Non-core classes: (enabled with Non-Core Materials option)
     * Beguiler
@@ -58,10 +106,10 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Scout
     * Swashbuckler
     * Warmage
-1. New playable Races: (to enable, use the House Rules configuration menu)
+1. New playable Races: (optional; to enable, use the House Rules configuration menu)
     * Subraces: Aasimar, Aquatic Elf, Drow, Duergar, Ghostwise Halfling, Gold Dwarf, Gray Elf, Strongheart Halfling, Svirfneblin, Tallfellow Halfling, Tiefling, Wild Elf, Wood Elf
     * Monstrous Races: Hill Giant, Troll
-1. New Feats Added:
+1. New Feats:
     * Deadly Precision
     * Divine Might
     * Greater Two-Weapon Fighting
@@ -125,43 +173,6 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Touch of Fatigue
    * Waves of Exhaustion
    * Waves of Fatigue
-1. UI
-   * Added Alt-click to quickly sell items to vendors or transfer to chests
-   * Added Shift+click for long description to vendor inventories
-   * Hotkey configuration now gets saved to file, and applies it to new games
-   * Spellbook now sorted alphabetically
-   * Character Creation:
-     * Expanded character creation portraits to 8
-     * When rolling stats, right click the number to assign to the first empty stat
-     * Ctrl+click Skill Increase button will increment by 4. (Alt+click works too)
-   * Console: Replaced with entirely new UI, including menus
-   * Added "Next" button to looting UI. Allows for quickly cycling nearby lootable critters.
-   * Added Enter key shortcut support for:
-        * UI popup . Affects the "Overwrite save game?", "Are you sure you want to remove this character?" dialogs and a few others.
-        * Item Transfer Slider UI
-        * Multi-select target picker UI.
-   * Item Crafting:
-     * Alt-clicking the Create button will keep the window open
-     * Improved automatic item naming:
-     Will automatically remove the "Masterwork" from the name, update the bonus, and prepend the other effects (so e.g. instead of "Masterwork Ranseur +1 +2 Holy" you'll automatically get "Holy Ranseur +2" in the item name box)
-     * Added tooltips for enchantment requirements
-     * Enhancement bonus has its own +/- buttons for ease of use
-     * Widened UI to accommodate longer names / size 12 font
-   * Item description box extra information:
-        * Caster Level and Spell School for Potions & Scrolls
-        * Whether scrolls are Divine or Arcane
-        * Remaining charges for Wands
-   * Item tooltip when buying items will warn of item non-proficiency
-   * Crafted wands will have their Caster Level appended to their name
-   * Added MMB scrolling (hold and move to scroll)
-   * Expanded the scrolling margin in windowed mode
-   * Levelup lists for Feats & Spells now use the Priory-12 font (as in Co8), made text boxes slightly bigger / more spaced out
-   * Bardic Music remaining uses displayed in the radial menu.
-   * Radial menu inventory item will display quantity (charges / number of items in the stack) for potions, scrolls and wands.
-   * Added charges remaining display for Staffs in inventory UI box
-   * Improved Pickpocket feedback on usage result
-   * Added Arcane Spell Failure roll to roll history console
-   * Crafted shields, weapons and armor long descriptions (shift click) now display all added effects
 1. High level class features: (levels 11+)
    * XP table now scales to level 20 properly
    * Druids:
@@ -177,17 +188,6 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Added bard songs Suggestion, Inspire Heroics, Song of Freedom, Mass Suggestion
         * Fascinate is now multitargeting (however, targets will get to roll a saving throw every round in combat!)
         * Inspire Greatness & Heroics multitageting
-1. New Tactical Combat Options:
-   * Disarm attack
-     * Including +2 bonuses to weapons: Ranseur, Spiked Chain, Nunchaku, Flails
-     * For those disarmed - "Retrieve Disarmed Weapon" action becomes available to retrieve the disarmed weapon, if possible. Will provoke an AoO if done within combat.
-      AI uses this too when disarmed so you can't completely cheese it!
-   * Disable Attacks of Opportunity radial menu option (in case you want to preserve your invisibility / sneak status and such)
-   * Aid Another - Wake Up (to wake up characters put to sleep)
-   * Trip Attack of Opportunity radial menu option - will make your character do Trip attacks on AoOs instead of normal attacks. Requires Improved Trip.
-   * Ability to do Trip Attacks as part of Full Attacks.
-   * Added "Prefer One-Handed Wield" option to let characters with Bucklers go one-handed rather than two-handed with their weapons.
-   * Added option for default action being 5 foot step + full attack when possible.
 1. Dungeon Master UI that allows you to spawn creatures and modify them, and more.
 1. Python:
     * Python upgraded to 2.7
