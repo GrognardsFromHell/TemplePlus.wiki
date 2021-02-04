@@ -535,6 +535,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 ### **v1.0.85 (unreleased 2021-)**  
 * Fixed issue with bonus cap buffer overflow that led to crashes (e.g. when having more than 10 armor items with caps to dex bonus)
 * Fixed crash due to invalid proto ID choices as in Summon X spells (namely, KotB with Temple+)
+* Fixed Summon Familiar script bug that could cause PCs left at the Inn to be destroyed (co8)
 
 ### **v1.0.84 (released 2021-01-22)**  
 * Stackable Metamagic effects feature (from Moebious patch) converted to House Rules option
