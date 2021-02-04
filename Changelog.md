@@ -532,6 +532,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.85 (unreleased 2021-)**  
+* Fixed issue with bonus cap buffer overflow that led to crashes (e.g. when having more than 10 armor items with caps to dex bonus)
+* Fixed crash due to invalid proto ID choices as in Summon X spells (namely, KotB with Temple+)
+
 ### **v1.0.84 (released 2021-01-22)**  
 * Stackable Metamagic effects feature (from Moebious patch) converted to House Rules option
 * Mirror image now works with Empower (up to 12) and maximize
