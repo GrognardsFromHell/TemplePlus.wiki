@@ -183,6 +183,15 @@ For full lists of methods & properties, see:
   The D20 Send Signal S_Spell_End will usually take care of sub-modifiers (e.g. “Invisible”).
   Sometimes it does the D20 Send Signal on the **caster** instead of the **attachee**. I’ve seen this cause a bug at least once, when the spell target is different than the caster (e.g. sp-Invisibility; fixed in Temple+).
 
+## Spell_remove_mod (0x100CBAB0)
+* This is often called right after Spell_remove_spell. But sometimes also without it.
+* Python API:  
+  > `args.remove_spell_mod()`  
+
+* Has similar gatekeeping to Spell_remove_spell.
+* It has a switch case on the condition's static parameter (data1).
+  Normally this just calls ConditionRemove.
+* There is one special case (data1 == 2) where it also sends S_Concentration_Broken to the attachee and target list. The condition sp-Concentrating has this.
 
 ## SpellModCountdownRemove   (0x100DC100)
 * Python API: You can add this standard callback by using e.g.
@@ -220,20 +229,6 @@ For full lists of methods & properties, see:
 * Normally does a loop over target count. For each iteration does Spell_remove_spell and then Spell_remove_mod.
 * Python API: not available. TODO (but can be fairly easily replicated)  
 
-
-
-
-
-
-## Spell_remove_mod (0x100CBAB0)
-* This is often called right after Spell_remove_spell. But sometimes also without it.
-* Python API:  
-  > `args.remove_spell_mod()`  
-
-* Has similar gatekeeping to Spell_remove_spell.
-* It has a switch case on the condition's static parameter (data1).
-  Normally this just calls ConditionRemove.
-* There is one special case (data1 == 2) where it also sends S_Concentration_Broken to the attachee and target list. The condition sp-Concentrating has this.
 
 
 ## AoeSpellRemove 0x100D3430
