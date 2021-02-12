@@ -217,14 +217,16 @@ Todo
 ## SpellEnd (0x10079980)
 * Called from:
   * Spell_remove_spell, as noted above
-  * Python API: called via spell.spell_end( spell.id, [force_end])
-* Normally checks that the target list is empty before executing!  
-  It has a flag for overriding this however. In the Python API this is an optional argument.
+  * Frog Tongue effect ender
+  * PotionOnRemoveEffect (OnRemoveEffect handler for potion effects)
+* Python API: called via spell.spell_end( spell.id, [force_end])
+* Gating: Normally checks that the target list is empty before executing!  
+  It has a flag for overriding this however. In the Python API this is an optional 2nd argument (force_end).
 * What it does:
-  SpellTrigger( spell_id, OnEndSpellCast)
+  SpellTrigger( spell_id, OnEndSpellCast) - plays the python spell script OnEndSpellCast
   Removes spell from PySpellList
-  Flags spell as inactive in the Active Spell List
-* This will usually cause the spell to be removed from the Active Spell List (on map change or save).
+  Flags spell as inactive in the ASL. 
+  This will usually cause the spell to be pruned from the ASL on map change or save.
 
 ## SpellTrigger (0x100C0180)
 * Executes python spell events, such as OnSpellEffect, OnSpellEnd etc.
