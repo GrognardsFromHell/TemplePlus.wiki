@@ -8,7 +8,7 @@ Getting this wrong (and it is easy to get it wrong) can result in:
 * Unterminated spells (can slow down the game)
 
 # TOC
-* Prior Knowledge
+* [Prior Knowledge](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#prior-knowledge)
 * [Expiry Flows](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#expiry-flows)
   * [Instant Effect](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#instant-effect)
   * [Duration Countdown](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#duration-countdown)
