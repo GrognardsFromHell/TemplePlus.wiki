@@ -160,25 +160,25 @@ For full lists of methods & properties, see:
 * Tries to fetch the spell from the spells cast registry. If none is found, returns without doing anything.
   Remember that non-active spells will be pruned on map transfer & game save. Probably causes bugs...
 * What it does:
-  * Enters a huge switch-case table by spell_enum.
+  * Enters a huge switch-case table by spell_enum.  
     This is the core of the function, and includes all the special case handling.
-  * The default case removal (this will be the case for all new spells basically):
+  * The default case removal (this will be the case for all new spells basically):  
 
-    d20SendSignal( attachee, S_Spell_End, spell_id, 0)
-    EndSpellParticlesForTargetObj( attachee )
-    SpellSoundPlay( OnEndSpellCast )
-    SpellRemoveObjFromTargetList( attachee ) - Note that if this fails, it returns from the function! (i.e. quits the Spell_remove_spell process, though it may be called again)
-    SpellEnd( spell_id )
+    d20SendSignal( attachee, S_Spell_End, spell_id, 0)  
+    EndSpellParticlesForTargetObj( attachee )  
+    SpellSoundPlay( OnEndSpellCast )  
+    SpellRemoveObjFromTargetList( attachee ) - Note that if this fails, it returns from the function! (i.e. quits the Spell_remove_spell process, though it may be called again)  
+    SpellEnd( spell_id )  
 
   * Customized spell removals may do the following: (not necessarily in this order)
-    d20SendSignal( spell.caster, S_Spell_End, spell_id, 0)
-    d20SendSignal( spell.aoe_obj, S_Spell_End, spell_id, 0)
-    Iterate target list and end their associated spell PFX, send signal  S_Spell_End, and then remove from spell target list.
-    Float some text message
-    Play a particular particle effect, such as “Fizzle” or “sp-XXX-END”
-    Enlarge/Reduce related changes to obj_f_speed_run etc.
-    Special handling for Invisibility (S_Sequence…)
-    Special handling for item enchantments (e.g. Magic Weapn / Keen etc)
+    * d20SendSignal( spell.caster, S_Spell_End, spell_id, 0)  
+    * d20SendSignal( spell.aoe_obj, S_Spell_End, spell_id, 0)  
+    * Iterate target list and end their associated spell PFX, send signal  S_Spell_End, and then remove from spell target list.  
+    * Float some text message  
+    * Play a particular particle effect, such as “Fizzle” or “sp-XXX-END”  
+    * Enlarge/Reduce related changes to obj_f_speed_run etc.  
+    * Special handling for Invisibility (S_Sequence…)  
+    * Special handling for item enchantments (e.g. Magic Weapn / Keen etc)  
 * Notes:
   The D20 Send Signal S_Spell_End will usually take care of sub-modifiers (e.g. “Invisible”).
   Sometimes it does the D20 Send Signal on the **caster** instead of the **attachee**. I’ve seen this cause a bug at least once, when the spell target is different than the caster (e.g. sp-Invisibility; fixed in Temple+).
