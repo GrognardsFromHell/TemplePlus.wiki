@@ -164,7 +164,13 @@ The following is a list of functions commonly used in the process.
 
 ## Spell_remove_spell (0x100D7620)
 * The central spell removal function. 
-* Includes all the specialized spell removals in a huge switch case, including a default remover.
+  Includes all the specialized spell removals in a huge switch case, including a default remover.
+* Python API: 
+  > # From 'args' in Python Modifier hook callbacks
+  > `args.remove_spell()` # removes spell using the same event args (event type, key, event obj etc.)  
+  > `args.remove_spell_with_key(evt_key)` # same, but using a different Event Key than the original event
+  >  # E.g. to convert S_TouchAttack to S_Concentration_Broken so Spell_remove_spell handles it despite not having the correct spell ID. (see spell Touch of Fatigue)
+
 * Gate keeping:
   * For d20 signal handling:
     Checks Signal type, and matches spell ID (event arg == condition arg(0) ).
