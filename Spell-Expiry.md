@@ -9,6 +9,7 @@ Getting this wrong (and it is easy to get it wrong) can result in:
 
 Note: This section assumes you are already acquainted with the following:
 * Modifiers (a.k.a Conditions) - the internal processes of spell expiry makes heavy use of various D20 Signal Events and such, which are responded to by the various spell conditions.
+* [Spell Engine Internals](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Engine-Internals) - Active Spell List, SpellPackets
 
 
 ## Function used
