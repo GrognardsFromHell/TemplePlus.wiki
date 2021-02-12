@@ -4,9 +4,8 @@ It is an important and yet at the same time fragile aspect of the ToEE engine.
 Getting this wrong (and it is easy to get it wrong) can result in:  
 * Spell permanency
 * Particle effect permanency
-* Crashes (perhaps less so in Temple+)
-* Unterminated spells
-  * → OnBeginRound spell event spam that even slow down the game
+* Crashes due to invalid handles (mitigated in Temple+)
+* Unterminated spells (can slow down the game)
 
 # TOC
 * Prior Knowledge
