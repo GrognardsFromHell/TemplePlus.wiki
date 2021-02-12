@@ -14,19 +14,19 @@ Getting this wrong (and it is easy to get it wrong) can result in:
   * Duration Countdown
   * Death
   * Dismissal
-  * Stop Concentration
-* Function Reference
-  * ConditionRemove
-  * Spell_remove_spell
-  * Spell_remove_mod
-  * SpellEnd
-  * SpellModCountdownRemove
-  * SpellTrigger
-  * AoeSpellRemove 
-  * SpellDismissSignalHandler 
-  * D20ModCountdownHandler  
-  * D20ModCountdownEndHandler 
-  * D20ModsSpellEndHandler 
+  * Stop Concentration 
+* [Function Reference](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#function-reference)
+  * [ConditionRemove]( https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#conditionremove-0x1004d5f0)
+  * [Spell_remove_spell](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#spell_remove_spell-0x100d7620)
+  * [Spell_remove_mod](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#spell_remove_mod-0x100cbab0)
+  * [SpellEnd](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#spellend-0x10079980)
+  * [SpellModCountdownRemove](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#spellmodcountdownremove---0x100dc100)
+  * [SpellTrigger](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#spelltrigger-0x100c0180)
+  * [AoeSpellRemove](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#aoespellremove-0x100d3430)
+  * [SpellDismissSignalHandler](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#spelldismisssignalhandler-0x100de3f0)
+  * [D20ModCountdownHandler](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#d20modcountdownhandler--0x100ec9b0)
+  * [D20ModCountdownEndHandler](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#d20modcountdownendhandler-0x100e98b0) 
+  * [D20ModsSpellEndHandler](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#d20modsspellendhandler-0x100e9680)
   
 # Prior knowledge
 This section assumes you are already acquainted with the following:
