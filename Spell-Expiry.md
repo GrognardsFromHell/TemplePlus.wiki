@@ -9,12 +9,13 @@ Getting this wrong (and it is easy to get it wrong) can result in:
 
 # TOC
 * Prior Knowledge
-* Expiry Flows
-  * Instant Effect
-  * Duration Countdown
-  * Death
-  * Dismissal
-  * Stop Concentration 
+* [Expiry Flows](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#expiry-flows)
+  * [Instant Effect](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#instant-effect)
+  * [Duration Countdown](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#duration-countdown)
+  * [Death](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#death)
+  * [Dismissal](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry/#dismissal)
+  * [Stop Concentration](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#stop-concentration)
+  * [Sub-Modifier Handling](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#sub-modifier-handling)
 * [Function Reference](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#function-reference)
   * [ConditionRemove](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#conditionremove-0x1004d5f0)
   * [Spell_remove_spell](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#spell_remove_spell-0x100d7620)
