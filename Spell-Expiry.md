@@ -1,5 +1,6 @@
-# Spell Expiry
-This section is dedicated to how spells are (or should be) ended. It is an important and yet at the same time frail aspect of the ToEE engine.  
+This section is dedicated to how spells are (or should be) ended.  
+It is an important and yet at the same time fragile aspect of the ToEE engine.  
+
 Getting this wrong (and it is easy to get it wrong) can result in:  
 * Spell permanency
 * Particle effect permanency
@@ -7,12 +8,99 @@ Getting this wrong (and it is easy to get it wrong) can result in:
 * Unterminated spells
   * → OnBeginRound spell event spam that even slow down the game
 
-Note: This section assumes you are already acquainted with the following:
+# Prior knowledge
+This section assumes you are already acquainted with the following:
 * Modifiers (a.k.a Conditions) - the internal processes of spell expiry makes heavy use of various D20 Signal Events and such, which are responded to by the various spell conditions.
-* [Spell Engine Internals](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Engine-Internals) - Active Spell List, SpellPackets
+* [Spell Engine Internals](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Engine-Internals) - **Active Spell List (ASL)**, SpellPackets
+
+# Expiry Flows
+This section details the flows of various spell termination cases.
+
+## Instant Effect
+* The simplest use case is when the spell effect is instant, with no lingering effects. This mainly applies to direct damage / heal spells.
+* In this case, there is usually* no persistent condition being added, and the effect is applied in the spell script itself (e.g. the OnSpellEffect or OnEndProjectile events).  
+* Usually, you will see the following code at the end of the script:  
+  > `spell.target_list.remove_target( target_item.obj )` # for single target spells  
+  > `spell.target_list.remove_list( remove_list )` # for multi-targets; `remove_list` is constructed from objects in `spell.target_list`.   
+  > `spell.spell_end( spell.id )`  
+  
+  `spell.spell_end`, as described below, is in charge of removing the spell from the **ASL**. This is basically all that's needed to expire spells of this type.  
+  `remove_target` and `remove_list` are used to clear the spell.target_list.  
+  Here is why it's important:
+  * When spell_end is called, it internally checks that the target_list is empty.  
+  * **If the target_list is not empty, it will not actually end the spell**!  
+  * A common mistake in several fan-made spells is to forget about clearing the target_list in such instant-effect spells, which causes them to never actually expire.  
+  Besides never releasing unneeded entries in the ASL, it causes the OnBeginRound event to continue ticking _for every spell cast of this type_. This can add up, and eventually even slow the game down!
+    
+* *Notable exceptions:  
+  * **Magic Missile** does apply a condition ('sp-Magic Missile'). This is an ephemeral condition that promptly removes itself after applying the damage, all during its OnAdd event. I think the purpose here is mainly to allow other conditions to react to it in a modular fashion (i.e. without hardcoding inside the MM script itself).  
+  * **Poison** applies a 'Poisoned' condition, which obviously is lingering. However, it is not 'linked' to the spell after it is applied, and manages itself on its own like normal Poison from a spider bite, so the spell can safely expire.
 
 
-## Function used
+
+## Duration countdown
+* The other common effect type is one with some duration.  
+  Here, the spell script will usually add a condition as in the following example:  
+  > `target_item.obj.condition_add_with_args( 'sp-Bless', spell.id, spell.duration, 0 )`  
+
+* It may also collect a `remove_list`, as with the instant effect type. Often, this is for targets that make their saving throws and don't get a condition applied to them, or where the condition_add fails.  
+  This is then followed at the end of the spell with  
+  > `target_list.remove_X`  
+  > `spell.spell_end(spell.id)`  
+
+  Similar to what you see in the instant effect spell.  
+  **However**, unlike the instant effect type spell, here we have an ongoing active spell! Why should it be removed from the ASL then?  
+  The reason is - if no targets are actually affected, then we do want the spell to end.  
+  As we know, `spell_end` will only actually end the spell when the target_list is empty. In the normal case, this will simply have no actual effect, and is just meant as a safeguard.
+* The spell condition usually has an **OnBeginRound** event handler.  
+  * This event generally fires every 6 seconds (or every combat round when in combat mode), and most of these spells utilize the generic callback **SpellModCountdownRemove()**.  
+  * This callback counts down the duration variable _in the spell condition_, as well as update the spell's remaining duration in the ASL.  
+  Note that there can generally be several of these for multi-target spells, but the counts stored in the duration variables should be identical.
+  * When the countdown expires (reaches below 0), it normally triggers **Spell_remove_spell()** and **Spell_remove_mod()**.  
+    * The first knocks the targets off the `target_list`, and when the last one is cleared, will end the spell.  
+    * The latter removes the spell condition from the individual target.  
+  * See Function Reference section for more detail on what these functions do in more detail.  
+
+## Dismissal
+Spells that can be dismissed will add the “Dismiss” condition.
+This allows you to perform a Dismiss Spell action, which will send a d20 signal S_Dismiss_Spells with the spell ID.
+“Dismiss” condition has a handler for this event. It will generate additional S_Dismiss_Spells signals for the spell’s Target List and AoE object.
+SpellDismissSignalHandler is usually triggered at this point, if it hasn’t already.
+As noted below, this invokes Spell_remove_spell and Spell_remove_mod, using the same event spec (D20 signal S_Dismiss_Spells).
+
+## Death
+Todo
+
+## Stop Concentration
+The Stop Concentration action sends the D20Signal as such:
+d20_send_signal( performer, S_Remove_Concentration, performer)
+
+	This reacts with the condition ‘sp-Concentrating’ which is added to the caster (who is concentrating). 
+The condition has a S_Remove_Concentration signal handler, whose callback is Spell_remove_mod.
+As detailed below, Spell_remove_mod has a special case effectively dedicated for S_Remove_Concentration wherein it sends a S_Concentration_Broken signal on the condition attachee and the spell’s target list.
+Example: sp-Animal Trance: has 2 signal handlers for S_Concentration_Broken:
+Spell_remove_spell, Spell_remove_mod
+
+## Sub-modifier handling
+Some Modifiers create an additional sub-modifier, which can be useful when the same effect is generated by different conditions
+Example sub-modifiers: “Invisible”, “Temporary_Hit_Points”, “Paralyzed”
+The submodifier may feature the following event handlers:
+D20Signal S_Spell_End:
+D20ModsSpellEndHandler
+D20Signal S_Killed:
+ConditionRemove
+OnBeginRound: 
+D20ModCountdownHandler
+
+
+Example spell with sub-modifier: “sp-Invisibility”
+Applied with:
+condition_add_with_args( 'sp-Invisibility', spell.id, spell.duration, 0 )
+sp-Invisibility has an OnConditionAdd handler that applies the sub-modifier “Invisible”
+
+
+## Function reference
+
 The following is a list of functions commonly used in the process.
 ### ConditionRemove (0x1004D5F0)
 * The basic function for removing the condition.
