@@ -84,11 +84,11 @@ This section details the flows of various spell termination cases.
   * See Function Reference section for more detail on what these functions do in more detail.  
 
 ## Dismissal
-Spells that can be dismissed will add the “Dismiss” condition.
-This allows you to perform a Dismiss Spell action, which will send a d20 signal S_Dismiss_Spells with the spell ID.
-“Dismiss” condition has a handler for this event. It will generate additional S_Dismiss_Spells signals for the spell’s Target List and AoE object.
-SpellDismissSignalHandler is usually triggered at this point, if it hasn’t already.
-As noted below, this invokes Spell_remove_spell and Spell_remove_mod, using the same event spec (D20 signal S_Dismiss_Spells).
+* Spells that can be dismissed will add the “Dismiss” condition.  
+  This allows you to perform a "Dismiss Spell" action, which will send a d20 signal S_Dismiss_Spells with the spell ID.  
+* The “Dismiss” condition has a handler for this event. It will generate additional S_Dismiss_Spells signals for the spell’s Target List and AoE object.  
+* SpellDismissSignalHandler is usually triggered at this point, if it hasn’t already.  
+  As noted below, this invokes Spell_remove_spell and Spell_remove_mod, using the same event spec (D20 signal S_Dismiss_Spells).  
 
 ## Death
 Todo
