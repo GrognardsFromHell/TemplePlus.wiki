@@ -16,7 +16,7 @@ Getting this wrong (and it is easy to get it wrong) can result in:
   * Dismissal
   * Stop Concentration 
 * [Function Reference](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#function-reference)
-  * [ConditionRemove]( https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#conditionremove-0x1004d5f0)
+  * [ConditionRemove](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#conditionremove-0x1004d5f0)
   * [Spell_remove_spell](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#spell_remove_spell-0x100d7620)
   * [Spell_remove_mod](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#spell_remove_mod-0x100cbab0)
   * [SpellEnd](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry#spellend-0x10079980)
