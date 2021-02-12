@@ -10,13 +10,13 @@ This is the object that is passed to the vanilla ToEE Python API for spell scrip
 [Propeties](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_spell.cpp#L596)
 
 ### SpellPacket
-The data class storing cast spell data, including caster, target list, etc. PySpell is based on this. Temple+ exposes this class directly to the Python layer. 
-Python API: [tpdp.SpellPacket](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_dispatcher.cpp#L793)
+The data class storing cast spell data, including caster, target list, etc. PySpell is based on this. Temple+ exposes this class directly to the Python layer.  
+**Python API**: [tpdp.SpellPacket](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_dispatcher.cpp#L793)
 
 
 ### SpellEntry
 The data class containing spell rules (parsed from rules/spells/XXX - XXX.txt).  
-Python API: [tpdp.SpellEntry](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_dispatcher.cpp#L761)
+**Python API**: [tpdp.SpellEntry](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_dispatcher.cpp#L761)
 
 
 ## The Active Spell List (ASL)
