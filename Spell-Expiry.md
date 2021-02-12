@@ -146,24 +146,22 @@ For full lists of methods & properties, see:
   Includes all the specialized spell removals in a huge switch case, including a default remover.
 * Python API: 
   > `args.remove_spell()` # removes spell using the same event args (event type, key, event obj etc.)  
-  > `args.remove_spell_with_key(evt_key)` # same, but using a different Event Key than the original event
-  >  # E.g. to convert S_TouchAttack to S_Concentration_Broken so Spell_remove_spell handles it despite not having the correct spell ID. (see spell Touch of Fatigue)
+  > `args.remove_spell_with_key(evt_key)` # same, but using a different Event Key than the original event  
+  > `# E.g. to convert S_TouchAttack to S_Concentration_Broken so Spell_remove_spell handles it despite not having the correct spell ID. (see spell Touch of Fatigue)`
 
 * Gate keeping:
   * For d20 signal handling:
     Checks Signal type, and matches spell ID (event arg == condition arg(0) ).
 
-    The following events will forego matching spell ID:
+    The following events will forego matching spell ID:  
     S_Killed, S_Sequence, S_Critter_Killed, S_Spell_Cast, S_Concentration_Broken, S_Action_Recipient, S_TouchAttackAdded, S_Teleport_Prepare, S_Teleport_Reconnect
     I.e. they are catch all spell removers, regardless of spell ID.
-
   * Likewise for non-d20signal events (does that ever happen?? I think I’ve seen one case at least...)
 * Tries to fetch the spell from the spells cast registry. If none is found, returns without doing anything.
   Remember that non-active spells will be pruned on map transfer & game save. Probably causes bugs...
 * What it does:
   * Enters a huge switch-case table by spell_enum.
     This is the core of the function, and includes all the special case handling.
-
   * The default case removal (this will be the case for all new spells basically):
 
     d20SendSignal( attachee, S_Spell_End, spell_id, 0)
