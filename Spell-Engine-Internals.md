@@ -10,7 +10,7 @@ This is the object that is passed to the vanilla ToEE Python API for spell scrip
 [Propeties](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_spell.cpp#L596)
 
 ### SpellPacket
-The spell data class itself is a struct called SpellPacket.  
+The data class storing cast spell data, including caster, target list, etc. PySpell is based on this. Temple+ exposes this class directly to the Python layer. 
 Python API: [tpdp.SpellPacket](https://github.com/GrognardsFromHell/TemplePlus/blob/master/TemplePlus/python/python_dispatcher.cpp#L793)
 
 
