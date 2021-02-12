@@ -9,22 +9,6 @@ Getting this wrong (and it is easy to get it wrong) can result in:
 
 Note: This section assumes you are already acquainted with the following:
 * Modifiers (a.k.a Conditions) - the internal processes of spell expiry makes heavy use of various D20 Signal Events and such, which are responded to by the various spell conditions.
-* Spell internals
-
-## Relevant classes
-There are three main data classes used to represent spells:  
-* PySpell  
-* SpellPacket
-* SpellEntry
-
-### PySpell
-This is the object that is passed to the vanilla ToEE Python API for spell scripts (spellXXX.py).
-
-### SpellPacket
-The spell data class itself is a struct called SpellPacket (in Python: tpdp.SpellPacket)
-
-## The Active Spell List (ASL)
-ToEE uses a central database for all active spells, which we'll call the Active Spell List.
 
 
 ## Function used
