@@ -120,17 +120,17 @@ condition_add_with_args( 'sp-Invisibility', spell.id, spell.duration, 0 )
 sp-Invisibility has an OnConditionAdd handler that applies the sub-modifier “Invisible”
 
 
-## Function reference
+# Function reference
 
 The following is a list of functions commonly used in the process.
-### ConditionRemove (0x1004D5F0)
+## ConditionRemove (0x1004D5F0)
 * The basic function for removing the condition.
 * Python API: args.condition_remove()
 * Note: This will remove the modifier condition for which the handler is spawned from, naturally.  
   To remove a different (other) condition, you will have to invoke an event that the other condition responds to, where its own handler calls ConditionRemove. Usually for spells this is done through the D20 Signal S_Spell_End.
 
 
-### D20ModsSpellEndHandler (0x100E9680)
+## D20ModsSpellEndHandler (0x100E9680)
 * Gates by checking spell ID (arg0) is equal to event object data1.
 * Features a bunch of special-case condition removers (e.g. for ‘Sleeping’, ‘TempHp’, ‘Charmed’ etc). 
   These look like fail-safe removers, since the log says ‘forcibly removing X’.
@@ -138,14 +138,14 @@ The following is a list of functions commonly used in the process.
 * At the end calls ConditionRemove.
 
 
-### D20ModCountdownHandler  (0x100EC9B0)
+## D20ModCountdownHandler  (0x100EC9B0)
 * When the new remaining duration goes below 0, calls **D20ModCountdownEndHandler**
 
-### D20ModCountdownEndHandler (0x100E98B0)
+## D20ModCountdownEndHandler (0x100E98B0)
 * Almost identical to D20ModsSpellEndHandler.
 * The difference seems to be that it also handles more event types, not 100% sure.
 
-### SpellModCountdownRemove   (0x100DC100)
+## SpellModCountdownRemove   (0x100DC100)
 * Ticks down the duration by the specified amount in evt_obj data1 (can be more than 1 round e.g. when resting)
 * When the new duration dips below 0, it normally:  
   * Floats a spell expired message.
@@ -155,13 +155,13 @@ The following is a list of functions commonly used in the process.
 
 
 
-### SpellDismissSignalHandler (0x100DE3F0)
+## SpellDismissSignalHandler (0x100DE3F0)
 * Gates by spell ID, and also checks that attachee == spell’s caster
 * Normally does a loop over target count that does Spell_remove_spell and then Spell_remove_mod.
 
 
 
-### Spell_remove_spell (0x100D7620)
+## Spell_remove_spell (0x100D7620)
 * The central spell removal function. 
 * Includes all the specialized spell removals in a huge switch case, including a default remover.
 * Gate keeping:
@@ -203,7 +203,7 @@ The following is a list of functions commonly used in the process.
 
 
 
-### Spell_remove_mod (0x100CBAB0)
+## Spell_remove_mod (0x100CBAB0)
 * This is often called right after Spell_remove_spell. But sometimes also without it.
 * Has similar gatekeeping to Spell_remove_spell.
 * It has a switch case on the condition's static parameter (data1).
@@ -211,10 +211,10 @@ The following is a list of functions commonly used in the process.
 * There is one special case (data1 == 2) where it also sends S_Concentration_Broken to the attachee and target list. The condition sp-Concentrating has this.
 
 
-### AoeSpellRemove 0x100D3430
+## AoeSpellRemove 0x100D3430
 Todo
 
-### SpellEnd (0x10079980)
+## SpellEnd (0x10079980)
 * Called from:
   * Spell_remove_spell, as noted above
   * Python API: called via spell.spell_end( spell.id, [force_end])
@@ -226,7 +226,7 @@ Todo
   Flags spell as inactive in the Active Spell List
 * This will usually cause the spell to be removed from the Active Spell List (on map change or save).
 
-### SpellTrigger (0x100C0180)
+## SpellTrigger (0x100C0180)
 * Executes python spell events, such as OnSpellEffect, OnSpellEnd etc.
 * Also triggers san_spell_cast on each target in the Spell’s target list.
 * This is done when the event is OnSpellEffect. 
