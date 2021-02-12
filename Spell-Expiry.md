@@ -8,10 +8,32 @@ Getting this wrong (and it is easy to get it wrong) can result in:
 * Unterminated spells
   * → OnBeginRound spell event spam that even slow down the game
 
+# TOC
+* Prior Knowledge
+* Expiry Flows
+  * Instant Effect
+  * Duration Countdown
+  * Death
+  * Dismissal
+  * Stop Concentration
+* Function Reference
+  * ConditionRemove
+  * Spell_remove_spell
+  * Spell_remove_mod
+  * SpellEnd
+  * SpellModCountdownRemove
+  * SpellTrigger
+  * AoeSpellRemove 
+  * SpellDismissSignalHandler 
+  * D20ModCountdownHandler  
+  * D20ModCountdownEndHandler 
+  * D20ModsSpellEndHandler 
+  
 # Prior knowledge
 This section assumes you are already acquainted with the following:
 * Modifiers (a.k.a Conditions) - the internal processes of spell expiry makes heavy use of various D20 Signal Events and such, which are responded to by the various spell conditions.
 * [Spell Engine Internals](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Engine-Internals) - **Active Spell List (ASL)**, SpellPackets
+
 
 # Expiry Flows
 This section details the flows of various spell termination cases.
@@ -140,7 +162,7 @@ The following is a list of functions commonly used in the process.
 
 
 
-### Spell_remove_spell 0x100D7620
+### Spell_remove_spell (0x100D7620)
 * The central spell removal function. 
 * Includes all the specialized spell removals in a huge switch case, including a default remover.
 * Gate keeping:
@@ -182,7 +204,7 @@ The following is a list of functions commonly used in the process.
 
 
 
-### Spell_remove_mod 0x100CBAB0
+### Spell_remove_mod (0x100CBAB0)
 * This is often called right after Spell_remove_spell. But sometimes also without it.
 * Has similar gatekeeping to Spell_remove_spell.
 * It has a switch case on the condition's static parameter (data1).
@@ -196,22 +218,16 @@ Todo
 ### SpellEnd (0x10079980)
 * Called from:
   * Spell_remove_spell, as noted above
-  * Python spell script via spell.spell_end() where appropriate - usually when the spell doesn't have lingering effects.
+  * Python API: called via spell.spell_end( spell.id, [force_end])
 * Normally checks that the target list is empty before executing!  
-  It has a flag for overriding this however.
+  It has a flag for overriding this however. In the Python API this is an optional argument.
 * What it does:
   SpellTrigger( spell_id, OnEndSpellCast)
   Removes spell from PySpellList
   Flags spell as inactive in the Active Spell List
 * This will usually cause the spell to be removed from the Active Spell List (on map change or save).
 
-### PySPell_Spell_End 0x100BE450
-* PySpell method that wraps SpellEnd.  
-* Invoked by spell.spell_end( spell.id, [endDespiteTargetlist] )
-* Note the 2nd optional argument that, when true, forces spell end despite a non-empty target list. 
-  Many added Co8 spells with one-off effects (forget to clear the target list, resulting in unterminated spells that linger on and needlessly spam OnBeginRound events.
-
-### SpellTrigger 0x100C0180
+### SpellTrigger (0x100C0180)
 * Executes python spell events, such as OnSpellEffect, OnSpellEnd etc.
 * Also triggers san_spell_cast on each target in the Spell’s target list.
 * This is done when the event is OnSpellEffect. 
