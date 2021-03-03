@@ -48,7 +48,7 @@ Besides that, most of the enums in the range of 1-800 are already taken by eithe
 * Kosciei & Etharil 850-949
 * Endarire 950-999
 * Doug - 1000-1049
-* Sagenlicht - 1050-1099
+* Sagenlicht - 1050-1199
 
 ***
 
