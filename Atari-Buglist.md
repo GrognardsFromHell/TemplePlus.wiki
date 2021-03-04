@@ -2228,7 +2228,7 @@ Unconfirmed
 <em>Enlarge person: Does not increase monk unarmed damage.</em>  
 
 <strong>558</strong>  
-Unconfirmed  
+Fixed Co8 5.0.2
 <em>Inspire courage seems to give no bonus against cause fear spell.</em>  
 
 <strong>559</strong>  
