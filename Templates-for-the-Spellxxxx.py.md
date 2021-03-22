@@ -70,12 +70,14 @@ spell.spell_end(spell.id)
 spell.duration = 0
 ```
 Values I used so far:
-> `0 (instantanious or swift round action)`
-> `1 * spell.caster_level (1 round/caster_level)`
-> `10 * spell.caster_level (1 minute/caster_level)`
-> `100 * spell.caster_level (10 minute/caster_level)`
-> `600 * spell.caster_level (1 hour/caster_level)`
-> `14400 (1 day)`
+```
+0 (instantanious or swift round action)
+1 * spell.caster_level (1 round/caster_level)
+10 * spell.caster_level (1 minute/caster_level)
+100 * spell.caster_level (10 minute/caster_level)
+600 * spell.caster_level (1 hour/caster_level)
+14400 (1 day)
+```
 
 ### Game Particles
 You can add game particles to the spell. If the particles are not permanent you can simply do:
