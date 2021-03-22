@@ -26,3 +26,4 @@
     * [Spell Expiry](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry)
     * [Step by Step guide by Sagenlicht](https://github.com/GrognardsFromHell/TemplePlus/wiki/Step-by-Step-Guide-for-creating-a-new-spell)
     * [Template for Spellxxxx.py](https://github.com/GrognardsFromHell/TemplePlus/wiki/Templates-for-the-Spellxxxx.py)
+    * [Template for tpModifer Spell Conditions](https://github.com/GrognardsFromHell/TemplePlus/wiki/Templates-for-tpModifier-Spell-Conditions)
