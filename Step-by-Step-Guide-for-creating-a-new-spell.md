@@ -280,7 +280,7 @@ scr
 Spellxxxx - Spell Name.py
 ```
 
-The spell file, for details see [here](https://github.com/GrognardsFromHell/TemplePlus/wiki/Templates-for-the-Spellxxxx.py)
+I have done a seperate page for this, see [here](https://github.com/GrognardsFromHell/TemplePlus/wiki/Templates-for-the-Spellxxxx.py)
 
 ### 10. Spell Condition file
 File location and name:
@@ -289,7 +289,7 @@ scr\tpModifiers
 sp_spell_name.py
 ```
 
-For details see here (Not yet done!.
+I have done a seperate page for this, see [here](https://github.com/GrognardsFromHell/TemplePlus/wiki/Templates-for-tpModifier-Spell-Conditions)
 
 ### 11. Create a new particle effect
 File location and name:
