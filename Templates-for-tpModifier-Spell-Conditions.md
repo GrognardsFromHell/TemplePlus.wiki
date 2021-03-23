@@ -405,6 +405,7 @@ def nauseatedConditionAoOPossible(attachee, args, evt_obj): #Can't AoO under Nau
     evt_obj.return_val = 0
     return 0
 ```
+```
 nauseatedCondition.AddHook(ET_OnD20Query, EK_Q_AOOPossible, nauseatedConditionAoOPossible, ())
 ```
 ### Set a D20CAF_FLAG
