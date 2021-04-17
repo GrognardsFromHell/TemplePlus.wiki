@@ -44,7 +44,7 @@ Bugs fixed in Temple+:
 343 - You can pick feat twice despite it being greyed out (by rightclick)
 413 - losing turns from concurrent turns  
 415 - Prot. from Align. preventing  
-431 - Neck. of Adaptation
+431 - Neck. of Adaptation  
 433 - Double door issue  
 444 - Balor CTD (actually related to suggestion spell)  
 473 - Vampiric touch  
