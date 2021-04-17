@@ -44,7 +44,8 @@ Bugs fixed in Temple+:
 343 - You can pick feat twice despite it being greyed out (by rightclick)
 413 - losing turns from concurrent turns  
 415 - Prot. from Align. preventing  
-431 - Neck. of Adap.  
+431 - Neck. of Adaptation
+433 - Double door issue  
 444 - Balor CTD (actually related to suggestion spell)  
 473 - Vampiric touch  
 473 - NPC in leftmost slot  
@@ -1773,8 +1774,9 @@ Confirmed
 <em>HOT KEYS: Hot-Key when assigned to OPEN lock does not work on doors. It still works on chests.</em>  
 
 <strong>433</strong>  
-Confirmed  
+Confirmed <span style="color: #000066">, workaround in Temple+ v1.0.85</span>  
 <em>When you come across a set of double doors that are both locked, if you unlock one and move through it the rest of the party will get caught on the locked door even though they could walk around it through the open one.</em>  
+In Temple+, double doors will be unlocked together now.
 
 <strong>434</strong>  
 Cannot reproduce  
