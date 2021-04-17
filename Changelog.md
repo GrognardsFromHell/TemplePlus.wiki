@@ -536,6 +536,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed issue with bonus cap buffer overflow that led to crashes (e.g. when having more than 10 armor items with caps to dex bonus)
 * Fixed crash due to invalid proto ID choices as in Summon X spells (namely, KotB with Temple+)
 * Fixed Summon Familiar script bug that could cause PCs left at the Inn to be destroyed (co8)
+* Fixed double door unlocking (workaround for atari bug #433)
 * New Optional (non-core) craftable effects:  Hunting, Berserker and Warning
 * Added descriptions for all craftable effects
 
