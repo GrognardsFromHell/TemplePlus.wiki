@@ -537,7 +537,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed crash due to invalid proto ID choices as in Summon X spells (namely, KotB with Temple+)
 * Fixed Summon Familiar script bug that could cause PCs left at the Inn to be destroyed (co8)
 * Fixed double door unlocking (workaround for atari bug #433)
-* Fixed Temporary Negative Level not taking monster HD into account (thus insta-killing NPCs); this fixes the Sword of Life Stealing issue as a result
+* Fixed Quickened spells provoking AoOs  
+* Fixed Temporary Negative Level not taking monster HD into account (thus insta-killing NPCs); this fixes the Sword of Life Stealing issue as a result  
 * New Optional (non-core) craftable effects:  Hunting, Berserker and Warning
 * Added descriptions for all craftable effects
 
