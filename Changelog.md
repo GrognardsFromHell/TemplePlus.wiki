@@ -539,6 +539,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed double door unlocking (workaround for atari bug #433)
 * Fixed Quickened spells provoking AoOs  
 * Fixed Temporary Negative Level not taking monster HD into account (thus insta-killing NPCs); this fixes the Sword of Life Stealing issue as a result  
+* Fixed Keen Weapon effect stacking with itself and with Improved Critical  
 * New Optional (non-core) craftable effects:  Hunting, Berserker and Warning
 * Added descriptions for all craftable effects
 
