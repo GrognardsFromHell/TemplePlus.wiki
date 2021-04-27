@@ -53,6 +53,7 @@ Bugs fixed in Temple+:
 493 - Ghoul Touch spell paralyzes with no saving throw  
 495 - Fragarach/Scather lockup  
 504 - Crafting cost integer overflow  
+506 - Doors re-locking (added as house rule option)  
 513 - Boots of Speed refresh when re-equipping  
 (probably) 521 - potions sometimes don't stack  
 536 - Fixed issue when selecting multiple targets for spell and the mouse goes into Fog of War  
@@ -2055,7 +2056,7 @@ Confirmed
 <em>Fighting the balor, the lead character was charmed. I charmed him back and from then on when I tried to use the right click menu the right click came up for the leader instead of the currently active player character.</em>  
 
 <strong>506</strong>  
-Confirmed  
+Fixed Temple+ (as House rule option)  
 <em>The doors in the area above Alremm constantly relock themselves when the party leaves.</em>  
 
 <strong>507</strong>  
