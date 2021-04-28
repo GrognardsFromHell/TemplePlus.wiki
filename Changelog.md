@@ -540,7 +540,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Quickened spells provoking AoOs  
 * Fixed Temporary Negative Level not taking monster HD into account (thus insta-killing NPCs); this fixes the Sword of Life Stealing issue as a result  
 * Fixed Keen Weapon effect stacking with itself and with Improved Critical  
-* New Optional (non-core) craftable effects:  Hunting, Berserker and Warning
+* New Optional (non-core) craftable effects:  Hunting, Berserker, Precise and Warning
+* New Optional (non-core) feats:  Crossbow Sniper and Shielded Casting
 * Added descriptions for all craftable effects
 
 ### **v1.0.84 (released 2021-01-22)**  
