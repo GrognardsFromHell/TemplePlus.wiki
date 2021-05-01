@@ -538,7 +538,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Summon Familiar script bug that could cause PCs left at the Inn to be destroyed (co8)
 * Fixed double door unlocking (workaround for atari bug #433)
 * Fixed Quickened spells provoking AoOs  
-* Fixed Temporary Negative Level not taking monster HD into account (thus insta-killing NPCs); this fixes the Sword of Life Stealing issue as a result  
+* Fixed Negative Level not taking monster HD into account (thus insta-killing NPCs); this fixes the Sword of Life Stealing issue as a result  
+* Fixes Negative Level being removed when critter dies (thus bringing the character back to life)
 * Fixed Keen Weapon effect stacking with itself and with Improved Critical  
 * New Optional (non-core) craftable effects:  Hunting, Berserker, Precise and Warning
 * New Optional (non-core) feats:  Crossbow Sniper and Shielded Casting
