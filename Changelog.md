@@ -541,6 +541,11 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Negative Level not taking monster HD into account (thus insta-killing NPCs); this fixes the Sword of Life Stealing issue as a result  
 * Fixes Negative Level being removed when critter dies (thus bringing the character back to life)
 * Fixed Keen Weapon effect stacking with itself and with Improved Critical  
+* Fixed Natural Armor stacking bugs: Righteous Might, Barkskin and Amulet of Natural Armor will no longer stack with each other (but *will* stack with NPC AC Bonus)
+* Fixed Righteous Might various wrong bonuses (reproduces SpellSlinger fixes)
+* Fixed Spell Resistance spell stacking (reproduces SpellSlinger fix)
+* Fixed Garl Glittergold domain (was Travel instead of Trickery) (reproduces SpellSlinger fix)
+* Fixed Shocking Burst and Icy Burst wrong damage types (reproduces SpellSlinger fix)
 * New Optional (non-core) craftable effects:  Hunting, Berserker, Precise and Warning
 * New Optional (non-core) feats:  Crossbow Sniper and Shielded Casting
 * Added descriptions for all craftable effects
