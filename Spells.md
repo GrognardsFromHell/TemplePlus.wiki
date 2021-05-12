@@ -49,6 +49,7 @@ Besides that, most of the enums in the range of 1-800 are already taken by eithe
 * Endarire 950-999
 * Doug - 1000-1049
 * Sagenlicht - 1050-1199
+* dolio 1300-1350  
 
 ***
 
