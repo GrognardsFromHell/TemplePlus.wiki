@@ -548,6 +548,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Shocking Burst and Icy Burst wrong damage types (reproduces SpellSlinger fix)
 * New Optional (non-core) craftable effects:  Hunting, Berserker, Precise and Warning
 * New Optional (non-core) feats:  Crossbow Sniper and Shielded Casting
+* New spells (co8 only): Enervation and Energy Drain (by dolio)  
 * Added descriptions for all craftable effects
 
 ### **v1.0.84 (released 2021-01-22)**  
