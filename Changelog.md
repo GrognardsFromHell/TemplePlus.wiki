@@ -546,6 +546,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Spell Resistance spell stacking (reproduces SpellSlinger fix)
 * Fixed Garl Glittergold domain (was Travel instead of Trickery) (reproduces SpellSlinger fix)
 * Fixed Shocking Burst and Icy Burst wrong damage types (reproduces SpellSlinger fix)
+* Fixed throwing grenades: Throwing a grenade item via auto-attack action would perform a Throw action rather than Throw Grenade action, which caused the grenade item to appear in the target's inventory.  
+  * Removed Co8 scripted fix for the above since it caused various other bugs ([#461](https://github.com/GrognardsFromHell/TemplePlus/issues/461), [#476](https://github.com/GrognardsFromHell/TemplePlus/issues/476))  
 * New Optional (non-core) craftable effects:  Hunting, Berserker, Precise and Warning
 * New Optional (non-core) feats:  Crossbow Sniper and Shielded Casting
 * New spells (co8 only): Enervation and Energy Drain (by dolio)  
