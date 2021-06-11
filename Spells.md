@@ -50,6 +50,7 @@ Besides that, most of the enums in the range of 1-800 are already taken by eithe
 * Doug - 1000-1049
 * Sagenlicht - 1050-1199
 * dolio 1300-1350  
+* Tome of Battle maneuvers 2000-2200  
 
 ***
 
