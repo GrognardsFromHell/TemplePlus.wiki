@@ -68,4 +68,14 @@ You can also use it for overriding specific entries, since it will take preceden
 Example: Suppose you want to add a few entries to `protos.tab`. 
 
 You can now add a custom-made .tab file inside rules\protos\, e.g. `usermade_protos.tab`, and it will load up that file alongside protos.tab.  
-You should not replicate the entire protos.tab of course, since that defeats the whole purpose of the extenders.
+You should not replicate the entire protos.tab of course, since that defeats the whole purpose of the extenders.  
+
+Mes files have a generic extension capability as of Temple+ 1.0.85. There are two ways to do this:  
+
+1. <mesfilename>_ext.mes
+1. <mesfilename>_ext/*.mes
+
+For example, if you wish to extend description.mes by adding entries or overriding existing ones, you'd either create description_ext.mes (in the same folder), or create a subfolder named description_ext and place mes files inside.  
+
+The former is mainly intended to be used centrally by Temple+, and the latter for user mods.  
+In case of conflicts, the latter takes precedence.
