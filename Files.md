@@ -72,8 +72,8 @@ You should not replicate the entire protos.tab of course, since that defeats the
 
 Mes files have a generic extension capability as of Temple+ 1.0.85. There are two ways to do this:  
 
-1. <mesfilename>_ext.mes
-1. <mesfilename>_ext/*.mes
+1. \<mesfilename>_ext.mes
+1. \<mesfilename>_ext/*.mes
 
 For example, if you wish to extend description.mes by adding entries or overriding existing ones, you'd either create description_ext.mes (in the same folder), or create a subfolder named description_ext and place mes files inside.  
 
