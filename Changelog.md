@@ -535,7 +535,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 ### **v1.0.85 (unreleased 2021-)**  
 * Fixed issue with bonus cap buffer overflow that led to crashes (e.g. when having more than 10 armor items with caps to dex bonus)
 * Fixed crash due to invalid proto ID choices as in Summon X spells (namely, KotB with Temple+)
-* Fixed Summon Familiar script bug that could cause PCs left at the Inn to be destroyed (co8)
+* Fixed Summon Familiar bugs (co8):    
+  * Could cause PCs left at the Inn to be destroyed
+  * Sometimes familiars wouldn't go back into your pack
+  * Lingering spell issue
 * Fixed double door unlocking (workaround for atari bug #433)
 * Fixed Quickened spells provoking AoOs  
 * Fixed Negative Level not taking monster HD into account (thus insta-killing NPCs); this fixes the Sword of Life Stealing issue as a result  
@@ -549,6 +552,9 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed throwing grenades: Throwing a grenade item (e.g. Holy Water and Jaer's Spheres) via auto-attack action would perform a Throw action rather than Throw Grenade action, causing the grenade item to appear in the target's inventory.  
   * Removed Co8 scripted fix for the above since it caused various other bugs ([#461](https://github.com/GrognardsFromHell/TemplePlus/issues/461), [#476](https://github.com/GrognardsFromHell/TemplePlus/issues/476))  
 * Fixed Monk's Purity of Body: would protect against Magical disease (Contagion spell) rather than normal disease (from "Monster Melee Disease" condition, e.g. Dire Rat attacks)  
+* Fixed weapon focus ray
+  * Ray attacks will now not benefit from weapon focus: unarmed strike
+  * Weapon focus feat rewritten completely, replacing co8 fixes via spell edits
 * New classes (non-core): Marshal, Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New Optional (non-core) feats:  Crossbow Sniper and Shielded Casting
