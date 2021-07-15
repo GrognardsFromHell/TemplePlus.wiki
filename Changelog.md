@@ -559,7 +559,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * New classes (non-core): Marshal, Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New Optional (non-core) feats:  Crossbow Sniper and Shielded Casting
-* New spells (co8 only): Enervation and Energy Drain (by dolio)  
+* New spells (co8 only): Disrupting Weapon, Enervation and Energy Drain (by dolio)  
 * Added descriptions for all craftable effects
 
 ### **v1.0.84 (released 2021-01-22)**  
