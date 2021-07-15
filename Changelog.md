@@ -556,6 +556,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
   * Ray attacks will now not benefit from weapon focus: unarmed strike
   * Weapon focus feat rewritten completely, replacing co8 fixes via spell edits
 * Fixed Mirror Image bug: would calculate probability according to original number of images rather than current number of images  
+* Fixed issue with Reactive Water Temple script: would spawn Juggernaut in original location when high resolution was used (Co8)  
 * New classes (non-core): Marshal, Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New Optional (non-core) feats:  Crossbow Sniper and Shielded Casting
