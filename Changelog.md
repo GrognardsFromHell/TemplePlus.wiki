@@ -559,6 +559,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed issue with Reactive Water Temple script: would spawn Juggernaut in original location when high resolution was used (Co8)  
 * Fixed begin_dialog issue during combat: it was supposed to end combat, but the 1ms delay would let AI characters begin an action before actually ending combat (which could result in a loop in some cases). Will now force combat to end properly.  
 * Fixed Touch Spells getting removed when the caster is targeted by a spell cast by someone else  
+* Fixed Warp Wood (Co8): size category calculation had an offset (medium weapons counted as large and so on)
 * New classes (non-core): Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New Optional (non-core) feats:  Crossbow Sniper and Shielded Casting
