@@ -562,7 +562,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Warp Wood (Co8): size category calculation had an offset (medium weapons counted as large and so on)
 * New classes (non-core): Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
-* New Optional (non-core) feats:  Crossbow Sniper and Shielded Casting
+* New Optional (non-core) feats:  Crossbow Sniper, Shielded Casting, Power Throw and Brutal Throw
 * New spells (co8 only): Disrupting Weapon, Enervation and Energy Drain (by dolio), Allegro, Angelskin, Awakin Sin, Blessed Aim, Blessing of Bahamut, Cacaphonic Burst, Camouflage, Conviction (and mass version), Curse of Ill Fortune, Curse of Impending Blades (and mass version), Deific Vengeance, Demon Dirge, Demonhide, Devil Blight, Dissonant Chord, Divine Protection, Energy Vortex, Faith Healing, Focusing Chant, Frost Breath, Herald's Call, Invisibilty Swift, Ironthunder Horn, Nightshield, Nixie's Grace, Quick March, Ray of Light, Resist Energy Mass, Resistance Greater, Resistance Superior, Serene Visage, Sirine's Grace, Slashing Darkness, Sound Lance, Sticky Fingers, Touch of Madness, Undersong, Visage of the Deity Lesser, Wave of Grief (by Sagenlicht)
 * Added descriptions for all craftable effects
 
