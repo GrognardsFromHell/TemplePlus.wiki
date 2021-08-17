@@ -560,7 +560,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed begin_dialog issue during combat: it was supposed to end combat, but the 1ms delay would let AI characters begin an action before actually ending combat (which could result in a loop in some cases). Will now force combat to end properly.  
 * Fixed Touch Spells getting removed when the caster is targeted by a spell cast by someone else  
 * Fixed Warp Wood (Co8): size category calculation had an offset (medium weapons counted as large and so on)  
-* Fixed crash issue when doing ranged touch attack with Produce Flame gets interrupted by a Ready Vs. Spell action  
+* Fixed turn-order issue when interrupted with Ready Vs. Spell while doing ranged touch attack with Produce Flame; could result in losing your turn and crashing  
 * New classes (non-core): Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New Optional (non-core) feats:  Crossbow Sniper, Shielded Casting, Power Throw and Brutal Throw
