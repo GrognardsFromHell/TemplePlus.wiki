@@ -561,7 +561,9 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Touch Spells getting removed when the caster is targeted by a spell cast by someone else  
 * Fixed Warp Wood (Co8): size category calculation had an offset (medium weapons counted as large and so on)  
 * Fixed turn-order issue when interrupted with Ready Vs. Spell while doing ranged touch attack with Produce Flame; could result in losing your turn and crashing  
-* Fixed Greybar Dehanger exploit; improved failsafe measure against hangs in combat mode  
+* Fixed Greybar Dehanger exploit
+* Fixed combat hang issues - improved failsafe measure  
+* Fixed spell permanency - will now garbage collect spells when resting  
 * New classes (non-core): Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New feats (non-core):  Crossbow Sniper, Shielded Casting, Power Throw and Brutal Throw
