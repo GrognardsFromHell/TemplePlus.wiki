@@ -569,7 +569,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New feats (non-core):  Crossbow Sniper, Shielded Casting, Power Throw and Brutal Throw
 * New spells (co8 only): Disrupting Weapon, Enervation and Energy Drain (by dolio), Allegro, Angelskin, Awakin Sin, Blessed Aim, Blessing of Bahamut, Cacaphonic Burst, Camouflage, Conviction (and mass version), Curse of Ill Fortune, Curse of Impending Blades (and mass version), Deific Vengeance, Demon Dirge, Demonhide, Devil Blight, Dissonant Chord, Divine Protection, Energy Vortex, Faith Healing, Focusing Chant, Frost Breath, Herald's Call, Invisibilty Swift, Ironthunder Horn, Nightshield, Nixie's Grace, Quick March, Ray of Light, Resist Energy Mass, Resistance Greater, Resistance Superior, Serene Visage, Sirine's Grace, Slashing Darkness, Sound Lance, Sticky Fingers, Touch of Madness, Undersong, Visage of the Deity Lesser, Wave of Grief (by Sagenlicht)
-* Added descriptions for all craftable effects
+* Added descriptions for all craftable effects  
+* Added DM option to control NPCs in combat (poor man's hotseat :) )  
 
 ### **v1.0.84 (released 2021-01-22)**  
 * Stackable Metamagic effects feature (from Moebious patch) converted to House Rules option
