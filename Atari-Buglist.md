@@ -1406,7 +1406,7 @@ Confirmed
 <em>Rolled stat boxes are accessible in point buy.</em>  
 
 <strong>339</strong>  
-Confirmed  
+Fixed: Temple+ 1.0.85 (converted to House Rules option that works for all attack types)
 <em>Percentage chance to hit shown for unarmed attacks (pressing tab) actually it is hitting alt or alt tab that does this.</em>  
 
 <strong>340</strong>  
