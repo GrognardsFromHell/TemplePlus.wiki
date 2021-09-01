@@ -1406,7 +1406,7 @@ Confirmed
 <em>Rolled stat boxes are accessible in point buy.</em>  
 
 <strong>339</strong>  
-Fixed: Temple+ 1.0.85 (converted to House Rules option that works for all attack types)
+Fixed: Temple+ 1.0.85 (converted to House Rules option that works for all attack types)  
 <em>Percentage chance to hit shown for unarmed attacks (pressing tab) actually it is hitting alt or alt tab that does this.</em>  
 
 <strong>340</strong>  
@@ -1423,7 +1423,7 @@ Confirmed
 <em>Some locked doors can be walked through in and out of combat mode. (Temple lvl 2, central stair room, east door.)</em>  
 
 <strong>343</strong>  
-Fixed Temple+ v1.0.83
+Fixed Temple+ v1.0.83  
 <em>You can pick the same feat twice, even if it's greyed out. (Precise shot, Cleave.)</em>  
 
 <strong>344</strong>  
