@@ -572,6 +572,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Added descriptions for all craftable effects  
 * Added DM option to control NPCs in combat (poor man's hotseat :) )  
 * Added House Rule options:
+  * NPC Stat Boost - increases difficulty by giving a boost to all NPC stats (except party members)  
   * Show Hit Chances - shows the to hit chances in action preview mode. (In vanilla this only worked when unarmed or using a thrown weapon, this has now been fixed and converted to a HR option)
   * Disable Screen Shake - disables the screen shake triggered by animations (e.g. the Hill Giant's movement animation; useful for PC races)  
   * Dialogue Party Skill Checks - uses highest skill level for dialogue skill checks  
