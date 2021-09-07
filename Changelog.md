@@ -533,6 +533,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <summary></summary>
 
 ### **v1.0.85 (unreleased 2021-)**  
+* Fixed reach weapon able to attack adjacent opponents (will now have donut shaped threatening area)  
 * Fixed issue with bonus cap buffer overflow that led to crashes (e.g. when having more than 10 armor items with caps to dex bonus)
 * Fixed crash due to invalid proto ID choices as in Summon X spells (namely, KotB with Temple+)
 * Fixed Summon Familiar bugs (co8):    
