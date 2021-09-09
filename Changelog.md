@@ -568,6 +568,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Co8 Persistent Data not clearing on new game (e.g. if quitting to main menu from a saved game and starting a new one) - courtesy of marc1967  
 * Fixed Falrinth lingering particles issue (Co8)  
 * Fixed Minor Globe of Invulnerability interfering with ending spell effects (also, related to Falrinth issue)  
+* Fixed Countersong Bardic ability (by dolio)
 * New classes (non-core): Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New feats (non-core):  Crossbow Sniper, Shielded Casting, Power Throw and Brutal Throw
