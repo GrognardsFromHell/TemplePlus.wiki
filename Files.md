@@ -17,7 +17,7 @@ The search path is as follows (from lowest precedence to highest):
 1. data\ folder contents
 1. tpgamefiles.dat
 1. co8fixes.dat (or other module-specific files if applicable, e.g. kotbfixes.dat)
-1. overrides\*\ folder contents
+1. overrides\\*\ folder contents
 
 **Remark about the `data\` folder:**  
 It's very important to emphasize that it is **the contents** of the `data\` folder that are added to the search path, and **NOT the folder itself**.  
