@@ -17,7 +17,7 @@ The search path is as follows (from lowest precedence to highest):
 1. data\ folder contents
 1. tpgamefiles.dat
 1. co8fixes.dat (or other module-specific files if applicable, e.g. kotbfixes.dat)
-1. overrides\ folder contents
+1. overrides\*\ folder contents
 
 **Remark about the `data\` folder:**  
 It's very important to emphasize that it is **the contents** of the `data\` folder that are added to the search path, and **NOT the folder itself**.  
@@ -26,7 +26,8 @@ Similarly, when packing files to a DAT file, you should also observe this rule!
 
 
 ## User file overrides
-To override Temple+ files with your own modified files, use the overrides\ folder in your main ToEE folder. 
+To override Temple+ files with your own modified files, create a subfolder within the overrides\ folder in your main ToEE folder, and create a file named mod_specs.json in that subfolder.  
+If done correctly, you will see the subfolder name in the ToEE main menu screen, at the bottom right (right above the version info).   
 
 As noted above, it has the highest precedence over all other search paths. 
 
@@ -34,12 +35,12 @@ In terms of file structure you can use it as though it were the data\ folder.
 
 For instance, a file originally found in `data\scr\` should be replaced via a file in
 
-    <ToEE Folder>\overrides\scr\<filename>
+    <ToEE Folder>\overrides\my_awesome_mod\scr\<filename>
 
 Similarly, if you want to replace a file from inside tpgamefiles.dat, such as the files in `scr\tpModifiers` or `rules\char_class`, you should create the following structure:
 
-    <ToEE Folder>\overrides\scr\tpModifiers\<filename>
-    <ToEE Folder>\overrides\rules\char_class\<filename>
+    <ToEE Folder>\overrides\my_awesome_mod\scr\tpModifiers\<filename>
+    <ToEE Folder>\overrides\my_awesome_mod\rules\char_class\<filename>
 
 
 ## Extender Files
