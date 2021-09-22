@@ -571,7 +571,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Countersong Bardic ability (by dolio)  
 * Fixed being able to do AoO when in Total Defense  
 * Fixed script error in Silence script (Co8 bug)  
-* Fixed AI able to cast spells without LOS  
+* Fixed AI able to cast spells without LOS 
+* Fixed MOB file cloning issue when flagged OF_DYNAMIC (root cause of old jerkstop bug)  
 * New classes (non-core): Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New feats (non-core):  Crossbow Sniper, Shielded Casting, Power Throw and Brutal Throw
