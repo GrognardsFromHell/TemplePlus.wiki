@@ -17,7 +17,7 @@ The search path is as follows (from lowest precedence to highest):
 1. data\ folder contents
 1. tpgamefiles.dat
 1. co8fixes.dat (or other module-specific files if applicable, e.g. kotbfixes.dat)
-1. overrides\\*\ folder contents
+1. overrides\\*\ folder contents - see User file overrides section.
 
 **Remark about the `data\` folder:**  
 It's very important to emphasize that it is **the contents** of the `data\` folder that are added to the search path, and **NOT the folder itself**.  
@@ -26,7 +26,9 @@ Similarly, when packing files to a DAT file, you should also observe this rule!
 
 
 ## User file overrides
-To override Temple+ files with your own modified files, create a subfolder within the overrides\ folder in your main ToEE folder, and create a file named mod_specs.json in that subfolder.  
+Temple+ supports additional mod override folders. These allow you to create mod packages that add or override existing files, so that your mod files don't get all tangled up under the same folder. It also makes it easy to turn off / remove individual mods.  
+
+To do so, create an overrides\ folder in your main ToEE folder, and a subfolder within it for each mod you want to add. Within the subfolder, create a file named mod_specs.json.  
 If done correctly, you will see the subfolder name in the ToEE main menu screen, at the bottom right (right above the version info).   
 
 As noted above, it has the highest precedence over all other search paths. 
