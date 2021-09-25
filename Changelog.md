@@ -536,6 +536,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed reach weapon able to attack adjacent opponents (will now have donut shaped threatening area)  
 * Fixed issue with bonus cap buffer overflow that led to crashes (e.g. when having more than 10 armor items with caps to dex bonus)
 * Fixed crash due to invalid proto ID choices as in Summon X spells (namely, KotB with Temple+)
+* Fixed crash due to NPC new map banter when more than 3 NPCs in party  
 * Fixed Summon Familiar bugs (co8):    
   * Could cause PCs left at the Inn to be destroyed
   * Sometimes familiars wouldn't go back into your pack
@@ -572,7 +573,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed being able to do AoO when in Total Defense  
 * Fixed script error in Silence script (Co8 bug)  
 * Fixed AI able to cast spells without LOS 
-* Fixed MOB file cloning issue when flagged OF_DYNAMIC (root cause of old jerkstop bug)  
+* Fixed MOB file cloning issue when flagged OF_DYNAMIC (root cause of old "jerkstop" bug)  
+* NPC banter fixed:  
+  * Voiced comments about scenery will now play in practice - changed to be prioritized over text-only lines (previously, NPC voiced comments had very virtually zero chances of playing)  
+  *  
 * New classes (non-core): Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New feats (non-core):  Crossbow Sniper, Shielded Casting, Power Throw and Brutal Throw
