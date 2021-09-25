@@ -576,7 +576,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed MOB file cloning issue when flagged OF_DYNAMIC (root cause of old "jerkstop" bug)  
 * NPC banter fixed:  
   * Voiced comments about scenery will now play in practice - changed to be prioritized over text-only lines (previously, NPC voiced comments had very virtually zero chances of playing)  
-  *  
+  * Fixed "Party Banter Text" option being reset after save/load  
 * New classes (non-core): Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New feats (non-core):  Crossbow Sniper, Shielded Casting, Power Throw and Brutal Throw
