@@ -537,6 +537,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed issue with bonus cap buffer overflow that led to crashes (e.g. when having more than 10 armor items with caps to dex bonus)
 * Fixed crash due to invalid proto ID choices as in Summon X spells (namely, KotB with Temple+)
 * Fixed crash due to NPC new map banter when more than 3 NPCs in party  
+* Fixed Chain Lightning crash (occured when  long arcs were used, due to buffer overflow bug)  
 * Fixed Summon Familiar bugs (co8):    
   * Could cause PCs left at the Inn to be destroyed
   * Sometimes familiars wouldn't go back into your pack
