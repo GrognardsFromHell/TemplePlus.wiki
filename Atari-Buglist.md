@@ -2328,8 +2328,8 @@ Confirmed
 Confirmed  
 <em>Gnome sorcerers are not proficient with small quarterstaffs.</em>  
 
-<strong>583</strong>  
-Unconfirmed  
+<strong><span style="color: #000066">583  
+Fixed: Temple+</span></strong>  
 <em>Chain Lightning crashes the game when cast with more than 12 targets.</em>  
 
 <strong>584</strong>  
