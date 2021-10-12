@@ -61,6 +61,7 @@ Bugs fixed in Temple+:
 570 - Halfling bonus to slings  
 572 - Copy scroll from stack destroyed the whole stack  
 576 - Remove Fear doing nothing  
+583 - Chain lightning crash when large number of targets
 
 
 <span style="color: #808080"><strong>001</strong>  
