@@ -21,6 +21,7 @@
   * [Python Modifiers](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Modifiers)
     * [tpdp module](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-builtin-tpdp-module)
     * [Object Events (AoE)](https://github.com/GrognardsFromHell/TemplePlus/wiki/Object-Events-(Area-of-Effect-process))
+  * [Python Races](https://github.com/GrognardsFromHell/TemplePlus/wiki/Python-Races)
   * [Spells](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spells)
     * [Spell Engine Internals](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Engine-Internals)
     * [Spell Expiry](https://github.com/GrognardsFromHell/TemplePlus/wiki/Spell-Expiry)
