@@ -7,7 +7,8 @@ This means the max number of races is 32.
 Retrieve these via stat_level_get(stat_race) and stat_level_get(stat_subrace).  
 
 ## Python file
-See subraces.tab for example.  
+See examples here:  
+https://github.com/GrognardsFromHell/TemplePlus/tree/master/tpdatasrc/tpgamefiles/rules/races  
 
 
 ## Protos entry
