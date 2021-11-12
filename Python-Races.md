@@ -23,5 +23,8 @@ https://github.com/GrognardsFromHell/TemplePlus/tree/master/tpdatasrc/tpgamefile
 This is a permanent modifier which gets automatically applied. It must have 0 args. See python modifiers section and various examples from existing races.  
 
 ## Protos entry
-You need to add a protos entry.  
-Make sure the race field matches the *race name*, as defined in the python race def file. Do NOT rely on the vanilla toee race enums, even if the race already exists there (i.e. for NPCs).
+You need to add a protos entry. See examples here:  
+https://github.com/GrognardsFromHell/TemplePlus/blob/master/tpdatasrc/tpgamefiles/rules/protos/subraces.tab  
+Important notes:  
+* Make sure the race field matches the *race name*, as defined in the python race def file. Do NOT rely on the vanilla toee race enums, even if the race already exists there (i.e. for NPCs).  
+* Note that all the NPC properties will not be parsed by the engine, since the protos define PC prototypes. Hence only critter and object properties will apply.  
