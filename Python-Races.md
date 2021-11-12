@@ -1,4 +1,5 @@
-Python race API is meant for PC races.
+Python race API is meant for PC races, which opens up new races at character creation.  
+NPCs can already be freely defined with various properties at the protos level, so this isn't relevant for them.  
 
 
 ## Enums
