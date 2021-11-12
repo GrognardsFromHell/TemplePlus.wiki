@@ -2,15 +2,26 @@ Python race API is meant for PC races.
 
 
 ## Enums
-The compound race enum packs race and subrace bitwise as race | (subrace <<5).  
-This means the max number of races is 32.  
-Retrieve these via stat_level_get(stat_race) and stat_level_get(stat_subrace).  
+The compound race enum packs race and subrace bitwise as race | (subrace <<5), or  equivalently race + subrace*32.  
+For example:
+Elf (base race) = 2
+Aquatic Elf = 2 +1*32 = 34  
+Drow = 66  
+Gray Elf = 98  
+Wild Elf = 130  
+Wood Elf = 162  
 
-## Python file
+This also means the max number of base races is 32. Currently 12 are used.  
+You can retrieve these via stat_level_get(stat_race) and stat_level_get(stat_subrace).  
+
+## Python race definition file  
+This is where various stat related properties are defined, which cannot be in the protos entry (since PCs cannot make use of NPC fields).  
 See examples here:  
 https://github.com/GrognardsFromHell/TemplePlus/tree/master/tpdatasrc/tpgamefiles/rules/races  
 
+## Python modifier file  
+This is a permanent modifier which gets automatically applied. It must have 0 args. See python modifiers section and various examples from existing races.  
 
 ## Protos entry
 You need to add a protos entry.  
-Make sure the race field matches the race name. Do NOT rely on the vanilla toee race enums.
+Make sure the race field matches the *race name*, as defined in the python race def file. Do NOT rely on the vanilla toee race enums, even if the race already exists there (i.e. for NPCs).
