@@ -532,7 +532,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.85 (unreleased 2021-)**  
+### **v1.0.86 (unreleased 2021-)**  
 * Fixed double door unlocking (workaround for atari bug #433)
 * Fixed Quickened spells provoking AoOs  
 * Fixes Negative Level being removed when critter dies (thus bringing the character back to life)
@@ -575,8 +575,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
   * Disable Screen Shake - disables the screen shake triggered by animations (e.g. the Hill Giant's movement animation; useful for PC races)  
   * Dialogue Party Skill Checks - uses highest skill level for dialogue skill checks  
 
-### **v1.0.84.1 (released 2022-03-20)**  
-* This is a fixes-only version for major fixes gathered from 1.0.84 release. Split it off from 1.0.85 since it is taking longer than expected.
+### **v1.0.85 (released 2022-03-20)**  
+* This is a fixes-only version for major fixes gathered from 1.0.84 release. The rest has been postponed to next version (1.0.86) since it is taking longer than expected.
 * Fixed reach weapon able to attack adjacent opponents (will now have donut shaped threatening area)  
 * Fixed MOB file cloning issue when flagged OF_DYNAMIC (root cause of old "jerkstop" bug)  
 * Fixed Chain Lightning crash (occured when  long arcs were used, due to buffer overflow bug)  
