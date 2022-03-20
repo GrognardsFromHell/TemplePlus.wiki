@@ -533,19 +533,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <summary></summary>
 
 ### **v1.0.85 (unreleased 2021-)**  
-* Fixed reach weapon able to attack adjacent opponents (will now have donut shaped threatening area)  
-* Fixed issue with bonus cap buffer overflow that led to crashes (e.g. when having more than 10 armor items with caps to dex bonus)
-* Fixed crash due to invalid proto ID choices as in Summon X spells (namely, KotB with Temple+)
-* Fixed crash due to NPC new map banter when more than 3 NPCs in party  
-* Fixed crash when AoE spells effects have more than the max number of targets (32) are in range (e.g. Wind Wall)  
-* Fixed Chain Lightning crash (occured when  long arcs were used, due to buffer overflow bug)  
-* Fixed Summon Familiar bugs (co8):    
-  * Could cause PCs left at the Inn to be destroyed
-  * Sometimes familiars wouldn't go back into your pack
-  * Lingering spell issue
 * Fixed double door unlocking (workaround for atari bug #433)
 * Fixed Quickened spells provoking AoOs  
-* Fixed Negative Level not taking monster HD into account (thus insta-killing NPCs); this fixes the Sword of Life Stealing issue as a result  
 * Fixes Negative Level being removed when critter dies (thus bringing the character back to life)
 * Fixed Keen Weapon effect stacking with itself and with Improved Critical  
 * Fixed Natural Armor stacking bugs: Righteous Might, Barkskin and Amulet of Natural Armor will no longer stack with each other (but *will* stack with NPC AC Bonus)
@@ -559,14 +548,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed weapon focus ray
   * Ray attacks will now not benefit from weapon focus: unarmed strike
   * Weapon focus feat rewritten completely, replacing co8 fixes via spell edits
-* Fixed Mirror Image bug: would calculate probability according to original number of images rather than current number of images  
 * Fixed issue with Reactive Water Temple script: would spawn Juggernaut in original location when high resolution was used (Co8)  
 * Fixed begin_dialog issue during combat: it was supposed to end combat, but the 1ms delay would let AI characters begin an action before actually ending combat (which could result in a loop in some cases). Will now force combat to end properly.  
-* Fixed Touch Spells getting removed when the caster is targeted by a spell cast by someone else  
 * Fixed Warp Wood (Co8): size category calculation had an offset (medium weapons counted as large and so on)  
 * Fixed turn-order issue when interrupted with Ready Vs. Spell while doing ranged touch attack with Produce Flame; could result in losing your turn and crashing  
-* Fixed Greybar Dehanger exploit
-* Fixed combat hang issues - improved failsafe measure  
 * Fixed spell permanency - will now garbage collect spells when resting  
 * Fixed Co8 Persistent Data not clearing on new game (e.g. if quitting to main menu from a saved game and starting a new one) - courtesy of marc1967  
 * Fixed Falrinth lingering particles issue (Co8)  
@@ -574,8 +559,6 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Countersong Bardic ability (by dolio)  
 * Fixed being able to do AoO when in Total Defense  
 * Fixed script error in Silence script (Co8 bug)  
-* Fixed AI able to cast spells without LOS 
-* Fixed MOB file cloning issue when flagged OF_DYNAMIC (root cause of old "jerkstop" bug)  
 * NPC banter fixed:  
   * Voiced comments about scenery will now play in practice - changed to be prioritized over text-only lines (previously, NPC voiced comments had very virtually zero chances of playing)  
   * Fixed "Party Banter Text" option being reset after save/load  
@@ -591,6 +574,38 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
   * Show Hit Chances - shows the to hit chances in action preview mode. (In vanilla this only worked when unarmed or using a thrown weapon, this has now been fixed and converted to a HR option)
   * Disable Screen Shake - disables the screen shake triggered by animations (e.g. the Hill Giant's movement animation; useful for PC races)  
   * Dialogue Party Skill Checks - uses highest skill level for dialogue skill checks  
+
+### **v1.0.84.1 (released 2022-03-20)**  
+* This is a fixes-only version for major fixes gathered from 1.0.84 release. Split it off from 1.0.85 since it is taking longer than expected.
+* Fixed reach weapon able to attack adjacent opponents (will now have donut shaped threatening area)  
+* Fixed MOB file cloning issue when flagged OF_DYNAMIC (root cause of old "jerkstop" bug)  
+* Fixed Chain Lightning crash (occured when  long arcs were used, due to buffer overflow bug)  
+* Fixed crash when AoE spells effects have more than the max number of targets (32) are in range (e.g. Wind Wall)  
+* Fixed issue with bonus cap buffer overflow that led to crashes (e.g. when having more than 10 armor items with caps to dex bonus)
+* Fixed crash due to NPC new map banter when more than 3 NPCs in party  
+* Fixed crash due to invalid proto ID choices as in Summon X spells (namely, KotB with Temple+)
+* Fixes some compatibility issues with older Co8 versions:
+  * Startup 3.0.4 crash due to different Moebius feat table length
+  * Start equipment issues in Terra Arcanum version of 3.0.4
+  * Fixes < 5.0.2 worldmap issues (expanded worldmap was introduced in Co8 5.0.2)
+* Fixed Negative Level not taking monster HD into account (thus insta-killing NPCs); this fixes the Sword of Life Stealing issue as a result  
+* Fixed Summon Familiar bugs (co8):    
+  * Could cause PCs left at the Inn to be destroyed
+  * Sometimes familiars wouldn't go back into your pack
+  * Lingering spell issue
+* Fixed Mirror Image bug: would calculate probability according to original number of images rather than current number of images  
+* Fixed Concurrent Turns issue with AI Flank tactic (and probably Trip as well)
+* Fixed Touch Spells getting removed when the caster is targeted by a spell cast by someone else  
+* Fixed Greybar Dehanger exploit
+* Fixed combat hang issues - improved failsafe measure  
+* Fixed worldmap hang when backtrekking from a random encounter (Temple+ issue)
+* Fixed corrupted critter 3d height (added failsafe)
+* Fixed AI able to cast area spells without LOS 
+* Fixed monster-splitting (such as Ochre Jelly) not inheriting factions from parent MOB (e.g. Blood Amniote issue in Co8)
+* Toned down AI pull-in distance
+* Performance improvement for item_wield_best_all (will defer 3d model update until finished equipping all items)
+* Overrides folder restructured; now with better modularity. See wiki for more info.
+
 
 ### **v1.0.84 (released 2021-01-22)**  
 * Stackable Metamagic effects feature (from Moebious patch) converted to House Rules option
