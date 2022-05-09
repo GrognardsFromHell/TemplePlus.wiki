@@ -3,10 +3,10 @@ NPCs can already be freely defined with various properties at the protos level, 
 
 
 ## Enums
-The compound race enum packs race and subrace bitwise as race | (subrace <<5), or  equivalently race + subrace*32.  
+The compound race enum packs race and subrace bitwise as race | (subrace <<5), or  equivalently race + subrace\*32.  
 For example:
 Elf (base race) = 2
-Aquatic Elf = 2 +1*32 = 34  
+Aquatic Elf = 2 +1\*32 = 34  
 Drow = 66  
 Gray Elf = 98  
 Wild Elf = 130  
