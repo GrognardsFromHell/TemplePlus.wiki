@@ -1,4 +1,4 @@
-**Current Release: 1.0.84**
+**Current Release: 1.0.85**
 
 # **Highlights**
 
@@ -533,6 +533,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <summary></summary>
 
 ### **v1.0.86 (unreleased 2021-)**  
+* Fixed crash for Cleric level >20 in spellbook UI  
 * Fixed double door unlocking (workaround for atari bug #433)
 * Fixed Quickened spells provoking AoOs  
 * Fixes Negative Level being removed when critter dies (thus bringing the character back to life)
