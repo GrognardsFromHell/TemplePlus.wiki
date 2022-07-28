@@ -2282,8 +2282,9 @@ Unconfirmed
 <em><span style="color: #000066">Halflings don't receive +1 bonus when using slings.</span></em>  
 
 <strong>571</strong>  
-Confirmed  
+Fixed: Temple+ 1.0.86  
 <em>Combat Reflexes feat is troublesome.</em>  
+Was giving dex mod AOOs instead of 1+dex mod.
 
 <strong><span style="color: #000066">572</span></strong>  
 <span style="color: #000066">Fixed: Temple+</span>  
