@@ -532,7 +532,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.86 (unreleased 2021-)**  
+### **v1.0.86 (released 2022-09-06)**  
 * Fixed corrupt calculation of object radius / height due to uninitialized mesh vertices when objects were created  
 * Fixed crashes resulting from corrupt radius (when radius was very large, object queries could cause a buffer overflow)  
 * Fixed crash for Cleric level >20 in spellbook UI  
