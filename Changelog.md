@@ -537,6 +537,11 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed crashes resulting from corrupt radius (when radius was very large, object queries could cause a buffer overflow)  
 * Fixed crash for Cleric level >20 in spellbook UI  
 * Fixed crash when shooting projectile into the same tile (e.g. when firing at an adjacent foe and missing, the random offset could cause this scenario)  
+* Fixed turn-order issue when interrupted with Ready Vs. Spell while doing ranged touch attack with Produce Flame; could result in losing your turn and crashing  
+* Fixed NPC banter:  
+  * Voiced comments about scenery will now play in practice - changed to be prioritized over text-only lines (previously, NPC voiced comments had virtually zero chances of playing)  
+  * Fixed "Party Banter Text" option being reset after save/load  
+* Fixed various spell permanency issues - will now garbage collect spells when resting  
 * Fixed arrow keys scrolling the game when window is out of focus  
 * Fixed double door unlocking (workaround for atari bug #433)
 * Fixed Quickened spells provoking AoOs  
@@ -556,8 +561,6 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed issue with Reactive Water Temple script: would spawn Juggernaut in original location when high resolution was used (Co8)  
 * Fixed begin_dialog issue during combat: it was supposed to end combat, but the 1ms delay would let AI characters begin an action before actually ending combat (which could result in a loop in some cases). Will now force combat to end properly.  
 * Fixed Warp Wood (Co8): size category calculation had an offset (medium weapons counted as large and so on)  
-* Fixed turn-order issue when interrupted with Ready Vs. Spell while doing ranged touch attack with Produce Flame; could result in losing your turn and crashing  
-* Fixed spell permanency - will now garbage collect spells when resting  
 * Fixed Co8 Persistent Data not clearing on new game (e.g. if quitting to main menu from a saved game and starting a new one) - courtesy of marc1967  
 * Fixed Falrinth lingering particles issue (Co8)  
 * Fixed Minor Globe of Invulnerability interfering with ending spell effects (also, related to Falrinth issue)  
@@ -566,15 +569,12 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed script error in Silence script (Co8 bug)  
 * Fixed script error in harpy script (Co8 bug)
 * Fixed doors marked OF_SEE_THROUGH blocking fog of war LOS.
-  * This fixes an issue with the harpy grates scenario (Co8)
+  * This fixes an issue with the harpy grates scenario (Co8)  
 * Fixed tutorial zombie factions (Co8)
 * Fixed NPC alerting objects marked OF_DONTDRAW (affected Lareth fight scripting)  
 * Fixed Tower Shield attack penalty (was unimplemented) - requires Stricter Rules config option  
 * Fixed Touch Attack penalty on spells when "Deal Normal Unarmed Damage" is enabled  
 * Fixed Combat Reflexes number of AoOs, was DexMod instead of 1+DexMod (atari bug #571)  
-* NPC banter fixed:  
-  * Voiced comments about scenery will now play in practice - changed to be prioritized over text-only lines (previously, NPC voiced comments had virtually zero chances of playing)  
-  * Fixed "Party Banter Text" option being reset after save/load  
 * New classes (non-core): Stormlord (by Sagenlicht), Abjurant Champion, Ultimate Magus
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New feats (non-core):  Battle Blessing (by Pygmy), Brutal Throw, Captivating Melody, Crossbow Sniper, Divine Metamagic, Power Throw, Shielded Casting   
