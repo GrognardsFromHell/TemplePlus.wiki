@@ -533,7 +533,11 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <summary></summary>
 
 ### **v1.0.86 (unreleased 2021-)**  
+* Fixed corrupt calculation of object radius / height due to uninitialized mesh vertices when objects were created  
+* Fixed crashes resulting from corrupt radius (when radius was very large, object queries could cause a buffer overflow)  
 * Fixed crash for Cleric level >20 in spellbook UI  
+* Fixed crash when shooting projectile into the same tile (e.g. when firing at an adjacent foe and missing, the random offset could cause this scenario)  
+* Fixed arrow keys scrolling the game when window is out of focus  
 * Fixed double door unlocking (workaround for atari bug #433)
 * Fixed Quickened spells provoking AoOs  
 * Fixes Negative Level being removed when critter dies (thus bringing the character back to life)
@@ -560,8 +564,14 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed Countersong Bardic ability (by dolio)  
 * Fixed being able to do AoO when in Total Defense  
 * Fixed script error in Silence script (Co8 bug)  
+* Fixed script error in harpy script (Co8 bug)
+* Fixed doors marked OF_SEE_THROUGH blocking fog of war LOS.
+  * This fixes an issue with the harpy grates scenario (Co8)
+* Fixed tutorial zombie factions (Co8)
+* Fixed NPC alerting objects marked OF_DONTDRAW (affected Lareth fight scripting)  
+* Fixed Tower Shield 
 * NPC banter fixed:  
-  * Voiced comments about scenery will now play in practice - changed to be prioritized over text-only lines (previously, NPC voiced comments had very virtually zero chances of playing)  
+  * Voiced comments about scenery will now play in practice - changed to be prioritized over text-only lines (previously, NPC voiced comments had virtually zero chances of playing)  
   * Fixed "Party Banter Text" option being reset after save/load  
 * New classes (non-core): Stormlord (by Sagenlicht), Abjurant Champion
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
