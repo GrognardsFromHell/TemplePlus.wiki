@@ -100,15 +100,18 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 1. New Classes: (optional)
     * Prestige Classes: Arcane Archer, Arcane Trickster, Assassin, Blackguard, Dwarven Defender, Duelist, Eldritch Knight, Mystic Theurge
     * Non-core classes: (enabled with Non-Core Materials option)
-    * Beguiler
-    * Favored Soul
-    * Fochlucan Lyrist
+    * Abjurant Champion  
+    * Beguiler  
+    * Favored Soul  
+    * Fochlucan Lyrist  
     * Scout
+    * Stormlord
     * Swashbuckler
+    * Ultimate Magus
     * Warmage
 1. New playable Races: (optional; to enable, use the House Rules configuration menu)
     * Subraces: Aasimar, Aquatic Elf, Drow, Duergar, Ghostwise Halfling, Gold Dwarf, Gray Elf, Strongheart Halfling, Svirfneblin, Tallfellow Halfling, Tiefling, Wild Elf, Wood Elf
-    * Monstrous Races: Hill Giant, Troll
+    * Monstrous Races: Bugbear, Hill Giant, Troll
 1. New Feats:
     * Deadly Precision
     * Divine Might
@@ -123,7 +126,10 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Monk high level feats: Diamond Soul, Quivering Palm, Empty Body, Perfect Self
     * Non-Core feats: (Need to enable Non-Core Materials)
         * Augment Healing
+        * Battle Blessing
         * Battle Caster
+        * Brutal Throw
+        * Captivating Melody
         * Craven
         * Daring Outlaw
         * Deadly Defense
@@ -480,6 +486,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Bracers of Archery proficiency
     * Fixed Druids being able to cast with metal shields
     * Fixed missing max dex bonus for tower shields  
+    * Fixed Tower Shield attack penalty (was unimplemented) - when Stricter Rules config is active  
     * Fixed Shocking Burst and Icy Burst wrong damage types (reproduces Co8 SpellSlinger fix)  
 1. Creature Fixes:
     * Fixed protos.tab parsing of mc_subtype_extraplanar (due to typo it was registered as "extraplan**e**r") and mc_subtype_water (was just plain missing).
