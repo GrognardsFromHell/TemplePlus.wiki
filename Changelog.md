@@ -22,7 +22,7 @@
 1. **AI enhancements & fixes**  
    Including usage of 5' step + Full attack, waking up sleeping friends, breaking free from Web/Entangle, better awareness of warding spells & threat level
 1. **Dungeon Master**  
-   Allows to spawn & edit creatures on the fly
+   Allows to spawn & edit creatures on the fly, and even control them in combat!
 1. **Vastly improved modability & Python API**  
    Create new classes, races, actions and status effects all via python
 
@@ -71,6 +71,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
      * Added tooltips for enchantment requirements
      * Enhancement bonus has its own +/- buttons for ease of use
      * Widened UI to accommodate longer names / size 12 font
+     * Added descriptions for all craftable effects  
    * Item description box extra information:
         * Caster Level and Spell School for Potions & Scrolls
         * Whether scrolls are Divine or Arcane
@@ -82,6 +83,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Levelup lists for Feats & Spells now use the Priory-12 font (as in Co8), made text boxes slightly bigger / more spaced out
    * Bardic Music remaining uses displayed in the radial menu.
    * Radial menu inventory item will display quantity (charges / number of items in the stack) for potions, scrolls and wands.
+   * Radial menu will display Turn Undead remaining charges  
    * Added charges remaining display for Staffs in inventory UI box
    * Improved Pickpocket feedback on usage result
    * Added Arcane Spell Failure roll to roll history console
@@ -131,10 +133,12 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Brutal Throw
         * Captivating Melody
         * Craven
+        * Crossbow Sniper
         * Daring Outlaw
         * Deadly Defense
         * Deft Opportunist
         * Divine Armor
+        * Divine Metamagic
         * Divine Shield
         * Divine Spell Power
         * Divine Vigor
@@ -157,12 +161,14 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Oversized two-weapon fighting
         * Pain Touch
         * Power Critical
+        * Power Throw
         * Powerful Charge, Greater Powerful Charge
         * Practiced Spellcaster
         * Quicken Turn Undead
         * Ranged Weapon Mastery
         * Rapid Metamagic
         * Reckless Rage
+        * Shielded Casting
         * Staggering Strike
         * Sudden Empower/Enlarge/Extend/Maximize/Quicken/Silent/Still/Widen
         * Swift Ambusher
@@ -171,7 +177,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Versatile Unarmed Strike
         * Vexing Flanker
         * Wolverine's Rage
-1. New spells: (Co8 only)
+1. New spells: (Co8 only or non-core)
    * Foresight
    * Mind Blank
    * Moment of Prescience
@@ -194,7 +200,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Added bard songs Suggestion, Inspire Heroics, Song of Freedom, Mass Suggestion
         * Fascinate is now multitargeting (however, targets will get to roll a saving throw every round in combat!)
         * Inspire Greatness & Heroics multitageting
-1. Dungeon Master UI that allows you to spawn creatures and modify them, and more.
+1. Dungeon Master UI that allows you to spawn creatures and modify them, control them in combat, and more.
 1. Python:
     * Python upgraded to 2.7
     * Python API vastly expanded (see e.g. [ObjHandle methods](https://github.com/GrognardsFromHell/TemplePlus/blob/43643d458a4f000b6a7e6d8077b8b60d746cf66b/TemplePlus/python/python_object.cpp#L3488))
@@ -219,15 +225,18 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Archers with no LOS will attempt to approach targets until they have LOS.
     * AI can now throw daggers
 1. House Rules Options
+    * Dialogue Party Skill Checks - uses highest skill level for dialogue skill checks 
     * Freely configurable amount of Point Buy points
     * Max Level raised up to 50 (experimental; change "Max Level" in the configuration utility to enable)
     * HP on levelup configurable to: Normal (random as usual), Average or Max
     * NPC Hitdice configurable: Normal, Average or Max
+    * NPC Stat Boost - increases difficulty by giving a boost to all NPC stats (except party members)  
     * Allow XP overflow option, so it can accumulate beyond the next level's XP
     * Slower Levelling option - substantially slows down XP gain after level 3 so you lag 1-2 levels behind a normal game
     * Fog of War options (normal, unfogged, always fogged)
     * Tolerant Townsfolk option (NPCs will converse with you even if you have monstrous party members)
     * Transparent NPC Stats (shows NPC exact HP and NPC followers' stats in the character UI)
+    * Show Hit Chances - shows the to hit chances in action preview mode. (this only worked when unarmed or using a thrown weapon, this has now been fixed and converted to a HR option)
     * Disable doors re-locking when returning to map
     * AIs alerting each other across rooms toggle option
     * Wild Shape Usable Items. Allow you to retain bonuses from some of your equipment while wildshaped (Bracers, Cloaks, Helmets, Necklaces, Rings) and to use potions.
@@ -240,6 +249,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
       * Cancels multiclass XP reduction penalties
     * Stricter Rules Enforcement option:
       * Corrects Grease spell radius to 5 feet
+      * Tower Shield attack penalty
+    * Disable Screen Shake - disables the screen shake triggered by animations (e.g. the Hill Giant's movement animation; useful for PC races)  
 1. Pathfinding improvements
     * Path nodes can now store the actual distance it takes to travel to their neighbours
     * Maps store precomputed clearance information for faster short-range pathfinding, affording more PF polls for the AI
@@ -267,6 +278,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * New weapon [enchantments](http://www.d20srd.org/srd/magicItems/magicWeapons.htm#speed) available: Merciful, Seeking, Speed, Thundering, Wounding
         * New Armor/Shield enchantments available: Spell Resistance 15/17/19, Energy Resistance, Freedom, Silent Moves, Shadow
         * Optional effects (enabled with Non-Core Material option):
+          * Berserker, Hunting, Precise, Warning
           * Armor/Shield: Axeblock, Hammerblock, Spearblock, Twilight Armor (-10% spell failure chance), Agility, Nimbleness, Stamina, Mobility, Quickness
    * Altered Scribe Scroll and Craft Wand to support setting the caster level, with item cost adjusted.
    * Crafted Wands now all have 50 charges too! (since you can no longer exploit the system by crafting at your current level without paying extra for it)
@@ -427,6 +439,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Empower and Maximize now work for: Aid, False Life, Mirror Image, Ray of Enfeeblement, Ray of Clumsiness  
     * Fixed Quickened spells provoking AoOs  
     * Fixed Minor Globe of Invulnerability interfering with ending spell effects (affects Falrinth scenario)  
+    * Fixed turn-order issue when interrupted with Ready Vs. Spell while doing ranged touch attack with Produce Flame; could result in losing your turn and crashing  
 1. Ability/Action Fixes:
     * Rogue Crippling Strike damage to Strength corrected to 2 points
     * Dwarves can now Tumble in Heavy Armor
@@ -465,6 +478,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Manyshot not triggering sometimes
     * Fixed Weapon Finesse when STR modifier is negative
     * Fixed wrong bardic music sounds
+    * Fixed Countersong Bardic ability  
     * Fixed low Charisma penalty for Paladin's Divine Grace and Smite Evil
     * Fixed Monk's Purity of Body: would protect against Magical disease (Contagion spell) rather than normal disease (from "Monster Melee Disease" condition, e.g. Dire Rat attacks)  
     * Fixed Combat Reflexes number of AoOs, was DexMod instead of 1+DexMod (atari bug #571)  
@@ -474,6 +488,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Weapon Focus: Ray
       * Ray attacks will now not benefit from weapon focus: unarmed strike  
       * Weapon focus feat rewritten completely, replacing co8 fixes via manual spell edits  
+    * Fixed being able to do AoO when in Total Defense  
+    * Fixed double door unlocking (workaround for atari bug #433)
 1. Item Fixes:
     * Necklace of Adaptation now properly protects from Stinking Cloud and Cloudkill
     * Fixed Prayer Beads of Karma effect; also does not require wearing to activate.
@@ -488,6 +504,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed missing max dex bonus for tower shields  
     * Fixed Tower Shield attack penalty (was unimplemented) - when Stricter Rules config is active  
     * Fixed Shocking Burst and Icy Burst wrong damage types (reproduces Co8 SpellSlinger fix)  
+    * Fixed Garl Glittergold domain (was Travel instead of Trickery) (reproduces SpellSlinger fix)  
 1. Creature Fixes:
     * Fixed protos.tab parsing of mc_subtype_extraplanar (due to typo it was registered as "extraplan**e**r") and mc_subtype_water (was just plain missing).
     * Fixed poison bugs:
@@ -517,6 +534,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Fixed AI spellcast targeting so it can now use multiple projectiles (e.g. with Magic Missile).
    * Fixed AI triggering when playing solo character vs. other PCs
    * AI "default cast" strategy and spell target picker now support spell targeting like bless (target mode Personal but with Area of Effect)
+   * Fixed NPC alerting objects marked OF_DONTDRAW (affected Co8 Lareth fight scripting)  
 1. Fixed the infamous NPC-in-leftmost-portrait bug (which had caused quests not to be completed)
 1. Co8-specific fixes:
     * Fixed misaligned buttons in Co8 Transfer Item dialogues
@@ -550,6 +568,9 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 1. Fixed issue with Tolub brawl (initial state was sometimes buggy, made sure to reset it on brawl start). This also allows recycling the brawl procedure.
 1. Fixed bug when entering dialog while picking spell target (will now properly end the spell targeting phase when entering dialog)
 1. Fixed sprung traps locking you into pseudo-combat mode
+1. Fixed doors marked OF_SEE_THROUGH blocking fog of war LOS. (affected Co8 harpy scenario)  
+1. Fixed begin_dialog issue during combat: it was supposed to end combat, but the 1ms delay would let AI characters begin an action before actually ending combat (which could result in a loop in some cases). Will now force combat to end properly.  
+1. Fixed corrupt calculation of object radius / height due to uninitialized mesh vertices when objects are initialized  
 
 **Note:** some of these changes require the Co8 modpack to manifest, such as:
 
@@ -557,7 +578,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 * Vampiric Touch Fix (modified script file)
 * Rend for Trolls (altered protos.tab)
 * Ability to leave PCs at Inn (modified script / dialogue)
-* New spells
+* Some New spells
 </details>
 <br>  
 
