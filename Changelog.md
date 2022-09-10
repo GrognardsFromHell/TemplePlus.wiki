@@ -27,6 +27,11 @@
 
 Note: New feats, classes and races are optional. Use configuration menu to enable.
 
+# Credits
+- Core team members: doug1234, Pugmeister, Sagenlicht, Sitra Achara
+- anatoliy, dolio, edoipi, IPDT_FE, marc1967, Pygmy, Risewild (see changelog history for more details; sorry if I forgot anyone)
+- Everyone who helped with testing, feedback and bug reports! (too many to list...)
+
 -----
 # Full Changelog
 
@@ -596,7 +601,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Co8 Spell Object to be un-pickpocketable
     * Fixed Warp Wood (Co8): size category calculation had an offset (medium weapons counted as large and so on)  
     * Fixed issue with Reactive Water Temple script: would spawn Juggernaut in original location when high resolution was used (Co8)  
-    * Fixed Co8 Persistent Data not clearing on new game (e.g. if quitting to main menu from a saved game and starting a new one) - courtesy of marc1967  
+    * Fixed Co8 Persistent Data not clearing on new game (e.g. if quitting to main menu from a saved game and starting a new one)  
     * Fixed Falrinth lingering particles issue  
     * Fixed script error in Silence script  
     * Fixed script error in harpy script   
