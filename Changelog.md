@@ -29,7 +29,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 
 # Credits
 - Core team members: doug1234, Pugmeister, Sagenlicht, Sitra Achara
-- anatoliy, dolio, edoipi, IPDT_FE, marc1967, Pygmy, Risewild (see changelog history for more details; sorry if I forgot anyone)
+- Contributions: anatoliy, dolio, edoipi, IPDT_FE, marc1967, Pygmy, Risewild (see changelog history for more details; sorry if I forgot anyone)
 - Everyone who helped with testing, feedback and bug reports! (too many to list...)
 
 -----
