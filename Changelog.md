@@ -639,6 +639,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.87 (unreleased 2022-)** 
+* Fixed Orb of Golden Death infinite Summon Earth Elemental
+* Fixed crash issue when an AI party member casts Dominate Monster (or in non-Co8 versions, Suggestion) on an enemy critter (e.g. summoned Balor from Orb of Golden Death). 
+
 ### **v1.0.86 (released 2022-09-06)**  
 * Fixed corrupt calculation of object radius / height due to uninitialized mesh vertices when objects are initialized  
 * Fixed crashes resulting from corrupt radius (when radius was very large, object queries could cause a buffer overflow)  
