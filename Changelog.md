@@ -177,13 +177,57 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Vexing Flanker
         * Wolverine's Rage
 1. New spells: (Co8 only or non-core)
+   * Allegro
+   * Angelskin
+   * Awakin Sin   
+   * Blessed Aim
+   * Blessing of Bahamut
+   * Cacaphonic Burst
+   * Camouflage
+   * Conviction (and mass version)
+   * Curse of Ill Fortune
+   * Curse of Impending Blades (and mass version)
+   * Deific Vengeance
+   * Demon Dirge
+   * Demonhide
+   * Devil Blight
+   * Disrupting Weapon
+   * Dissonant Chord
+   * Divine Protection
+   * Energy Drain
+   * Energy Vortex
+   * Enervation
+   * Faith Healing
+   * Focusing Chant
    * Foresight
+   * Frost Breath
+   * Greater Mirror Image
+   * Heart Ripper
+   * Herald's Call
+   * Invisibilty Swift
+   * Ironthunder Horn
    * Mind Blank
    * Moment of Prescience
+   * Nightshield
+   * Nixie's Grace
+   * Quick March
    * Ray of Exhaustion
+   * Ray of Light
+   * Resist Energy Mass
+   * Resistance Greater
+   * Resistance Superior
+   * Serene Visage
+   * Sirine's Grace
+   * Slashing Darkness
+   * Sound Lance
+   * Sticky Fingers
    * Touch of Fatigue
+   * Touch of Madness
+   * Undersong
+   * Visage of the Deity Lesser
    * Waves of Exhaustion
    * Waves of Fatigue
+   * Wave of Grief
 1. High level class features: (levels 11+)
    * XP table now scales to level 20 properly
    * Druids:
