@@ -11,7 +11,7 @@
 1. **UI Improvements**  
    QoL improvements: Alt-click to sell items when bartering, ctrl-click to quickly increase skill points when leveling up, right-click to assign stats in character creation, Enter key to confirm various dialogs, "Next" button for looting, extra info in various UIs
 1. **New Races & Classes**  
-   11 Prestige Classes such as Arcane Trickster, Dwarven Defender, Mystic Theurge  
+   11 Prestige Classes such as Arcane Trickster, Dwarven Defender, Mystic Theurge, Ultimate Magus  
    6 new Base Classes such as Favored Soul, Swashbuckler, Warmage
 1. **New Feats and combat actions**  
    Over 60 new feats including Battlecaster, Divine Might, Practised Spellcaster, Sudden Metamagic,
