@@ -374,6 +374,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Haste stacking
     * Fixed Keen Weapon effect stacking with itself and with Improved Critical  
     * Fixed Natural Armor stacking bugs: Righteous Might, Barkskin and Amulet of Natural Armor will no longer stack with each other (but *will* stack with NPC AC Bonus)
+    * Fixed Spell Resistance spell stacking (reproduces Co8 SpellSlinger fix)
+    * Fixed Righteous Might various wrong bonuses (reproduces Co8 SpellSlinger fixes)
     * Fixed Blink defensive miss chance to 50%
     * Fixed Divine Power preventing Weapon Enh Bonus from stacking
     * Fixed Bard/Sorc spells counting towards the same spell total of castings per day
@@ -418,6 +420,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Metamagic menu issue: checked if you had the feat exactly once, which would cause the MM effect to be unavailable in case the player had selected the feat more than once.
     * Empower and Maximize now work for: Aid, False Life, Mirror Image, Ray of Enfeeblement, Ray of Clumsiness  
     * Fixed Quickened spells provoking AoOs  
+    * Fixed Minor Globe of Invulnerability interfering with ending spell effects (affects Falrinth scenario)  
 1. Ability/Action Fixes:
     * Rogue Crippling Strike damage to Strength corrected to 2 points
     * Dwarves can now Tumble in Heavy Armor
@@ -458,6 +461,13 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed wrong bardic music sounds
     * Fixed low Charisma penalty for Paladin's Divine Grace and Smite Evil
     * Fixed Monk's Purity of Body: would protect against Magical disease (Contagion spell) rather than normal disease (from "Monster Melee Disease" condition, e.g. Dire Rat attacks)  
+    * Fixed Combat Reflexes number of AoOs, was DexMod instead of 1+DexMod (atari bug #571)  
+    * Fixed Touch Attack penalty on spells when "Deal Normal Unarmed Damage" is enabled  
+    * Fixes Negative Level being removed when critter dies (thus bringing the character back to life)  
+    * Fixed throwing grenades: Throwing a grenade item (e.g. Holy Water and Jaer's Spheres) via auto-attack action would perform a Throw action rather than Throw Grenade action, causing the grenade item to appear in the target's inventory.  
+    * Fixed Weapon Focus: Ray
+      * Ray attacks will now not benefit from weapon focus: unarmed strike  
+      * Weapon focus feat rewritten completely, replacing co8 fixes via manual spell edits  
 1. Item Fixes:
     * Necklace of Adaptation now properly protects from Stinking Cloud and Cloudkill
     * Fixed Prayer Beads of Karma effect; also does not require wearing to activate.
@@ -469,7 +479,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed bugs with Boots of Speed (wouldn't reset uses per day when resting, and would replenish uses per day when unequipped)
     * Fixed Bracers of Archery proficiency
     * Fixed Druids being able to cast with metal shields
-    * Fixed missing max dex bonus for tower shields
+    * Fixed missing max dex bonus for tower shields  
+    * Fixed Shocking Burst and Icy Burst wrong damage types (reproduces Co8 SpellSlinger fix)  
 1. Creature Fixes:
     * Fixed protos.tab parsing of mc_subtype_extraplanar (due to typo it was registered as "extraplan**e**r") and mc_subtype_water (was just plain missing).
     * Fixed poison bugs:
@@ -505,6 +516,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed missing Stat text in character creation UI / skill UI
     * Fixed Jaroo passivity
     * Fixed Tutorial map jumppoints (that had been rewired to Hickory Branch and not reverted when the tutorial was re-enabled)
+    * Fixed Tutorial zombie factions  
     * Removed overzealous scripting for breaking off good-natured NPCs that got triggered on friendly firing NPCs
     * Fixed ring of resonance not working for Wiz/Clr combos
     * Merchant Scales and Eyeglasses bonuses no longer stack
@@ -515,6 +527,12 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed script issues with Bassanio regarding opening his chest (he interrupted it even when he's dead, and did not initiate convo when the trap was set off)
     * Fixed Co8 Spell Object to be un-pickpocketable
     * Fixed Warp Wood (Co8): size category calculation had an offset (medium weapons counted as large and so on)  
+    * Fixed issue with Reactive Water Temple script: would spawn Juggernaut in original location when high resolution was used (Co8)  
+    * Fixed Co8 Persistent Data not clearing on new game (e.g. if quitting to main menu from a saved game and starting a new one) - courtesy of marc1967  
+    * Fixed Falrinth lingering particles issue  
+    * Fixed script error in Silence script  
+    * Fixed script error in harpy script   
+    * Replaced Co8 scripted fix for thrown grenades appearing in inventory with root cause fix; it caused various other bugs ([#461](https://github.com/GrognardsFromHell/TemplePlus/issues/461), [#476](https://github.com/GrognardsFromHell/TemplePlus/issues/476))  
 1. Spawning items via console made safe (will not create invalid protos, so you can relax and not worry about corrupting the savegame by using the console)
 1. Fixed skill_tumble / skill_use_magic_device python enum mixup
 1. Fixed narrow map limits for higher resolutions to prevent "shaking" when scrolling (will now automatically pad out the map limits if narrower than resolution)
