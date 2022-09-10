@@ -372,6 +372,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Grease causing slippage to characters with Freedom of Movement
     * Fixed Color Spray - Unconscious not causing Prone status / graphic
     * Fixed Haste stacking
+    * Fixed Keen Weapon effect stacking with itself and with Improved Critical  
+    * Fixed Natural Armor stacking bugs: Righteous Might, Barkskin and Amulet of Natural Armor will no longer stack with each other (but *will* stack with NPC AC Bonus)
     * Fixed Blink defensive miss chance to 50%
     * Fixed Divine Power preventing Weapon Enh Bonus from stacking
     * Fixed Bard/Sorc spells counting towards the same spell total of castings per day
@@ -407,6 +409,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Break enchantment is limited to transmutation and enchantment
         * Dispel alignment/element touch attack now works to dispel spells (no check now) and kill creatures as appropriate
         * The level check cap is now enforced for dispel magic, break enchantment and greater dispel magic
+    * Fixed Magic Circle vs good/evil/law/chaos (Atari Bug #157)
+    * Fixed Magic Circle vs. Alignment spells not preventing damage from summoned creatures when armed (was checking if target is armed instead of attacker)
     * Inflict X Wounds spells now use melee touch attack (instead of ranged touch attack)
     * Added missing melee touch attack to the harm spell
     * Changed max spell level to be determined by base stat + permanent item effects only (rather than current stat level e.g. including temporary spells which explicitly state they should not grant bonus spells)
@@ -440,7 +444,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Magic Domain so Clerics can now use Arcane Scrolls & Wands at under half their Cleric level.
     * Fixed crafting when inventory is full issue (was placing the new item in "invisible" slots, will now drop them to the ground and make the crafter notify you of this)
     * Fixed Scribe Scroll allowing you to scribe scrolls that you can't actually cast
-    * Fixed scribe scroll / craft wand level for spells that have different levels for different classes (e.g. Bards can now scribe Tasha's Hideous Laughter at level 1)
+    * Fixed Scribe Scroll / Craft Wand level for spells that have different levels for different classes (e.g. Bards can now scribe Tasha's Hideous Laughter at level 1)
     * Fixed Whirlwind Attack to allow usage from outside of combat
     * Fixed halfling to-hit bonus with slings
     * Fixed bug when copying scrolls with quantity > 1 that destroyed the whole stack
@@ -449,12 +453,11 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Improved Unarmed Strike will now prevent triggering AoOs when doing a Trip attack
     * Fixed Unconscious enemies triggering AoOs / Tumble checks
     * Fixed Sun Domain Greater Turning usage limit (atari bug #71)
-    * Fixed magic circle vs good/evil/law/chaos (Atari Bug #157)
-    * Fixed Magic Circle vs. Alignment spells not preventing damage from summoned creatures when armed (was checking if target is armed instead of attacker)
     * Fixed Manyshot not triggering sometimes
     * Fixed Weapon Finesse when STR modifier is negative
     * Fixed wrong bardic music sounds
     * Fixed low Charisma penalty for Paladin's Divine Grace and Smite Evil
+    * Fixed Monk's Purity of Body: would protect against Magical disease (Contagion spell) rather than normal disease (from "Monster Melee Disease" condition, e.g. Dire Rat attacks)  
 1. Item Fixes:
     * Necklace of Adaptation now properly protects from Stinking Cloud and Cloudkill
     * Fixed Prayer Beads of Karma effect; also does not require wearing to activate.
@@ -511,6 +514,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Pishella not offering to join after having attacked the Traders
     * Fixed script issues with Bassanio regarding opening his chest (he interrupted it even when he's dead, and did not initiate convo when the trap was set off)
     * Fixed Co8 Spell Object to be un-pickpocketable
+    * Fixed Warp Wood (Co8): size category calculation had an offset (medium weapons counted as large and so on)  
 1. Spawning items via console made safe (will not create invalid protos, so you can relax and not worry about corrupting the savegame by using the console)
 1. Fixed skill_tumble / skill_use_magic_device python enum mixup
 1. Fixed narrow map limits for higher resolutions to prevent "shaking" when scrolling (will now automatically pad out the map limits if narrower than resolution)
