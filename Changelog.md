@@ -1,4 +1,4 @@
-**Current Release: 1.0.85**
+**Current Release: 1.0.86**
 
 # **Highlights**
 
@@ -325,12 +325,19 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed crash when reopening dialog tab after map change
     * Fixed crash when summon monster proto is undefined
     * Fixed crash related to unfulfilled Counterspell action
+    * Fixed crashes resulting from corrupt radius (when radius was very large, object queries could cause a buffer overflow)  
+    * Fixed crash when shooting projectile into the same tile (e.g. when firing at an adjacent foe and missing, the random offset could cause this scenario)  
+    * Fixed crash for Cleric level >20 in spellbook UI  
+    * Fixed turn-order issue when interrupted with Ready Vs. Spell while doing ranged touch attack with Produce Flame; could result in losing your turn and crashing  
 1. Hangup issues fixed:
     * Fixed Fragarach / Scather AoO hang when attacking fire creatures
     * Fixed hang when dual wielding Fragarach + Scather
     * Fixed hang when updating inventories of characters with abnormally high STR from cheats
 1. Fixed Secret Door bug (where Secret Doors would stop showing for the rest of the game)
 1. Fixed Node lag bug (Off-screen Particle System expiration bug)
+1. Fixed NPC/party banter:  
+    * Voiced comments about scenery will now play in practice - changed to be prioritized over text-only lines (previously, NPC voiced comments had virtually zero chances of playing)  
+    * Fixed "Party Banter Text" option being reset after save/load  
 1. UI / Visual issues fixed:
     * Fixed issue preventing right clicking from spellbook into memorized after removing spells from memorized by left click
     * Fixed Domain spell Metamagic issue when using the scrollbar
@@ -346,8 +353,9 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Fixed Metamagic visual glitch when adding metamagic to the highest known level or above it (it would place it at the top of the list, and not create a new Spell Level label if necessary). Known issue: when the new level is 9, it still doesn't add the label, so it could appear to be level 8 or lower.
     * Fixed scrolling in Save/Load Game UI (previously it only worked while the mouse was over the scrollbar itself)
     * Fixed issue with using number keys to select response, where it would change the selected character at the end of dialogue
+    * Fixed arrow keys scrolling the game when window is out of focus  
 1. Spell Fixes:
-    * Fixed spell permanency bug ([e.g.](http://www.co8.org/forum/showthread.php?p=137440&highlight=upload#post137440))
+    * Fixed various spell permanency issues ([e.g.](http://www.co8.org/forum/showthread.php?p=137440&highlight=upload#post137440)) - will now garbage collect spells when resting  
     * Fixed Protection From Alignment spells blocking friendly mind affecting spells (such as Bless)
     * Fixed double-charging Sorcerers for spell failure
     * Fixed spells that had inaccurate targeting circle: Cloudkill, Entangle, Grease, Ice Storm, Silence, Stinking Cloud, Web, and more.
@@ -404,7 +412,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Changed max spell level to be determined by base stat + permanent item effects only (rather than current stat level e.g. including temporary spells which explicitly state they should not grant bonus spells)
     * Fixed Sorcerers being unable to progress beyond level 25 (they will now get a new spell every level which can be from any spell level)
     * Fixed Metamagic menu issue: checked if you had the feat exactly once, which would cause the MM effect to be unavailable in case the player had selected the feat more than once.
-    * Empower and Maximize now work for: Aid, False Life, Mirror Image, Ray of Enfeeblement, Ray of Clumsiness
+    * Empower and Maximize now work for: Aid, False Life, Mirror Image, Ray of Enfeeblement, Ray of Clumsiness  
+    * Fixed Quickened spells provoking AoOs  
 1. Ability/Action Fixes:
     * Rogue Crippling Strike damage to Strength corrected to 2 points
     * Dwarves can now Tumble in Heavy Armor
@@ -533,7 +542,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <summary></summary>
 
 ### **v1.0.86 (released 2022-09-06)**  
-* Fixed corrupt calculation of object radius / height due to uninitialized mesh vertices when objects were created  
+* Fixed corrupt calculation of object radius / height due to uninitialized mesh vertices when objects are initialized  
 * Fixed crashes resulting from corrupt radius (when radius was very large, object queries could cause a buffer overflow)  
 * Fixed crash for Cleric level >20 in spellbook UI  
 * Fixed crash when shooting projectile into the same tile (e.g. when firing at an adjacent foe and missing, the random offset could cause this scenario)  
