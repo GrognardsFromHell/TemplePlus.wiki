@@ -1,4 +1,4 @@
-**Current Release: 1.0.86**
+**Current Release: 1.0.87**
 
 # **Highlights**
 
