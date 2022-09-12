@@ -639,8 +639,9 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.87 (unreleased 2022-)** 
+### **v1.0.87 (unreleased 2022-09-12)** 
 * Hotfix for python errors on map load (due to forwarding tree animations that try to spawn particles while object handles are still invalid)
+* Scribe scroll - completely revised to automatically list all spells (instead of having to manually create an entry for every spell)
 * Fixed Orb of Golden Death infinite Summon Earth Elemental
 * Fixed crash issue when an AI party member casts Dominate Monster (or in non-Co8 versions, Suggestion) on an enemy critter (e.g. summoned Balor from Orb of Golden Death). 
 
