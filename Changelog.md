@@ -638,6 +638,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 ## Change History
 <details open>
 <summary></summary>
+
 ### **v1.0.88 (released 2022-09-17)**  
 * Hotfix for craft wondrous items XP  
 
