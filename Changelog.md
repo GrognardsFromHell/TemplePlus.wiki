@@ -1,4 +1,4 @@
-**Current Release: 1.0.87**
+**Current Release: 1.0.88**
 
 # **Highlights**
 
@@ -638,6 +638,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 ## Change History
 <details open>
 <summary></summary>
+### **v1.0.88 (released 2022-09-17)**  
+* Hotfix for craft wondrous items XP  
 
 ### **v1.0.87 (released 2022-09-12)** 
 * Hotfix for python errors on map load (due to forwarding tree animations that try to spawn particles while object handles are still invalid)
