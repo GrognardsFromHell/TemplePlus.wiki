@@ -639,6 +639,12 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.90 (unreleased 2022-09-??)**  
+* Fixed crash issue when exiting main menu party pool with unremoved PCs (issue #705)
+
+### **v1.0.89 (released 2022-09-17)**  
+* Hotfix for crash issue (stack overflow) when dialogue breaks up combat and causes a start combat/end combat loop.
+
 ### **v1.0.88 (released 2022-09-17)**  
 * Hotfix for craft wondrous items XP  
 
