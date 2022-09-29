@@ -17,7 +17,7 @@
    Over 60 new feats including Battlecaster, Divine Might, Practised Spellcaster, Sudden Metamagic  
    Disarm Attack, make Trip Attack of Opportunity & use Trips attack as part of Full Attacks
 1. **House Rules options**  
-   Including: number of point buy points, HP on levelup, fog of war settings, townsfolk tolerating monstrous companions, fast sneak animation
+   Including: number of point buy points, HP on levelup, townsfolk tolerating monstrous companions, fast sneak animation, party-wide dialogue skill checks, NPC stat boost
 1. **AI enhancements & fixes**  
    Including usage of 5' step + Full attack, waking up sleeping friends, breaking free from Web/Entangle, better awareness of warding spells & threat level
 1. **Dungeon Master**  
