@@ -1,4 +1,4 @@
-**Current Release: 1.0.88**
+**Current Release: 1.0.90**
 
 # **Highlights**
 
@@ -639,8 +639,12 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.90 (unreleased 2022-09-??)**  
+### **v1.0.90 (released 2022-09-29)**  
 * Fixed crash issue when exiting main menu party pool with unremoved PCs (issue #705)
+* Fixed bug that could cause hang when archers fire projectiles
+* Fixed broken import in various Co8 scripts (mainly affects Hickory Branch)
+* Fixed crash issue due to rare case of null inventory items (will prune these on map change now; whatever item was there will be gone however)
+* Fixed crash issue to due bad spell "prepare for teleport" garbage collection (issue #606)
 
 ### **v1.0.89 (released 2022-09-17)**  
 * Hotfix for crash issue (stack overflow) when dialogue breaks up combat and causes a start combat/end combat loop.
