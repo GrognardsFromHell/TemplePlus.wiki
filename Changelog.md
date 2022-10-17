@@ -1,4 +1,4 @@
-**Current Release: 1.0.90**
+**Current Release: 1.0.91**
 
 # **Highlights**
 
@@ -638,6 +638,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 ## Change History
 <details open>
 <summary></summary>
+
+### **v1.0.91 (released 2022-09-30)**  
+* Hotfix for scribe scroll crash in vanilla ToEE  
+* Minor Co8 script fixes
 
 ### **v1.0.90 (released 2022-09-29)**  
 * Fixed crash issue when exiting main menu party pool with unremoved PCs (issue #705)
