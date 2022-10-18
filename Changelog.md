@@ -29,7 +29,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
 
 # Credits
 - Core team members: doug1234, Pugmeister, Sagenlicht, Sitra Achara
-- Contributions: anatoliy, dolio, edoipi, IPDT_FE, marc1967, Pygmy, Risewild (see changelog history for more details; sorry if I forgot anyone)
+- Contributions: anatoliy, AugustDrake, dolio, edoipi, IPDT_FE, marc1967, Pygmy, Risewild (see changelog history for more details; sorry if I forgot anyone)
 - Everyone who helped with testing, feedback and bug reports! (too many to list...)
 
 -----
@@ -709,7 +709,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * New craftable effects (non-core):  Hunting, Berserker, Precise and Warning
 * New feats (non-core):  Battle Blessing (by Pygmy), Brutal Throw, Captivating Melody, Crossbow Sniper, Divine Metamagic, Power Throw, Shielded Casting   
 * New spells (co8 only): Disrupting Weapon, Enervation, Energy Drain and Greater Mirror Image (by dolio), Allegro, Angelskin, Awakin Sin, Blessed Aim, Blessing of Bahamut, Cacaphonic Burst, Camouflage, Conviction (and mass version), Curse of Ill Fortune, Curse of Impending Blades (and mass version), Deific Vengeance, Demon Dirge, Demonhide, Devil Blight, Dissonant Chord, Divine Protection, Energy Vortex, Faith Healing, Focusing Chant, Frost Breath, Heart Ripper, Herald's Call, Invisibilty Swift, Ironthunder Horn, Nightshield, Nixie's Grace, Quick March, Ray of Light, Resist Energy Mass, Resistance Greater, Resistance Superior, Serene Visage, Sirine's Grace, Slashing Darkness, Sound Lance, Sticky Fingers, Touch of Madness, Undersong, Visage of the Deity Lesser, Wave of Grief (by Sagenlicht)
-* New PC Monstrous race: Bugbear  
+* New PC Monstrous race: Bugbear (courtesy of AugustDrake)  
 * Added descriptions for all craftable effects  
 * Turn Undead radial menu - display remaining charges  
 * Added DM option to control NPCs in combat (poor man's hotseat :) )  
