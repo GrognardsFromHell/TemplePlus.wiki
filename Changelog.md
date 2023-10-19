@@ -639,6 +639,30 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.92 (unreleased)**  
+* Fixed versatile unarmed strike not working
+* Fixed phase arrow not working
+* Now filtering out non arcane spells from expanded spell knowledge
+* Scount skirmish feat will no longer show as active after being added
+* Fixed cleave feat ignoring the reach weapon donut
+* Corrected bugbear racial stats
+* Vigor Fixes (Sagenlicht):
+  * Fixed vigor effects corrupting save files
+  * Vigor spells no longer stack (which they shouldn't), only the highest fast healing effect will stick
+  * Added help file entries for vigor spells
+  * Vigor spells are now hyperlinked to help files in the History Window 
+  * Vigor spells now have a new particle effect
+  * Vigor spells have a Vigor buff icon now
+  * Vigor Buff icons show the correct duration
+  * Vigor spells from circle of eight now have a spell long description
+* Fixed animation logic to make 2-handed animations correlate with game mechanical 2-handed attacks (like, wielding a longsword 2-handed) (dolio)
+* Audited weapon animations and swapped to more sensible choices for some weapons (like, use a thrusting animation for rapiers) (dolio)
+* New Unseen seer prestige class
+* New Karmic strike feat
+* New Extra Edge feat for War Mage
+* New Unarmed Feats: Axiomatic Strike, Fiery Strike, Fiery Ki Defense, Fists of Iron, Flying Kick, Freezing The Lifeblood, Ki Blast, Zen Archery  (Sagenlicht)
+* New Spells:  Vigor, Mass Lesser and Vigor, Mass Improved  (Sagenlicht)
+
 ### **v1.0.91 (released 2022-09-30)**  
 * Hotfix for scribe scroll crash in vanilla ToEE  
 * Minor Co8 script fixes
