@@ -643,7 +643,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed versatile unarmed strike not working
 * Fixed phase arrow not working
 * Now filtering out non arcane spells from expanded spell knowledge
-* Scount skirmish feat will no longer show as active after being added
+* Scout skirmish feat will no longer show as active after being added
 * Fixed cleave feat ignoring the reach weapon donut
 * Corrected bugbear racial stats
 * Vigor Fixes (Sagenlicht):
