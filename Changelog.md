@@ -645,6 +645,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Now filtering out non arcane spells from expanded spell knowledge
 * Scout skirmish feat will no longer show as active after being added
 * Fixed cleave feat ignoring the reach weapon donut
+* Fixed "Reach Weapons Hit Adjacents" configuration setting not working correctly
+* Fixed "Reach Weapons Hit Adjacents" configuration not affecting how the threatened area is drawn
 * Corrected bugbear racial stats
 * Vigor Fixes (Sagenlicht):
   * Fixed vigor effects corrupting save files
