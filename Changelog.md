@@ -1,4 +1,4 @@
-**Current Release: 1.0.91**
+**Current Release: 1.0.92**
 
 # **Highlights**
 
@@ -653,10 +653,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 
 ### **v1.0.92**  
 * Fixed Versatile Unarmed strike not working
-* Fixed phase arrow not working
+* Fixed Phase Arrow not working
 * Now filtering out non arcane spells from expanded spell knowledge
 * Scout Skirmish feat will no longer show as active after being added
-* Fixed cleave feat ignoring the reach weapon donut
+* Fixed Cleave feat ignoring the reach weapon donut
 * Fixed "Reach Weapons Hit Adjacents" configuration setting not working correctly
 * Fixed "Reach Weapons Hit Adjacents" configuration not affecting how the threatened area is drawn
 * Corrected bugbear racial stats
