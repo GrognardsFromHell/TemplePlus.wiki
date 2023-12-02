@@ -11,7 +11,7 @@
 1. **UI Improvements**  
    QoL improvements: Alt-click to sell items when bartering, ctrl-click to quickly increase skill points when leveling up, right-click to assign stats in character creation, Enter key to confirm various dialogs, "Next" button for looting, extra info in various UIs
 1. **New Races & Classes**  
-   11 Prestige Classes such as Arcane Trickster, Dwarven Defender, Mystic Theurge, Ultimate Magus  
+   12 Prestige Classes such as Arcane Trickster, Dwarven Defender, Mystic Theurge, Ultimate Magus  
    6 new Base Classes such as Favored Soul, Swashbuckler, Warmage
 1. **New Feats and combat actions**  
    Over 60 new feats including Battlecaster, Divine Might, Practised Spellcaster, Sudden Metamagic  
@@ -114,6 +114,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Stormlord
     * Swashbuckler
     * Ultimate Magus
+    * Unseen Seer
     * Warmage
 1. New playable Races: (optional; to enable, use the House Rules configuration menu)
     * Subraces: Aasimar, Aquatic Elf, Drow, Duergar, Ghostwise Halfling, Gold Dwarf, Gray Elf, Strongheart Halfling, Svirfneblin, Tallfellow Halfling, Tiefling, Wild Elf, Wood Elf
@@ -132,6 +133,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Monk high level feats: Diamond Soul, Quivering Palm, Empty Body, Perfect Self
     * Non-Core feats: (Need to enable Non-Core Materials)
         * Augment Healing
+        * Axiomatic Strike
         * Battle Blessing
         * Battle Caster
         * Brutal Throw
@@ -146,6 +148,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Divine Shield
         * Divine Spell Power
         * Divine Vigor
+        * Extra Edge
         * Extend Rage
         * Extra Music
         * Extra Rage
@@ -153,10 +156,17 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Extra Stunning
         * Extra Wild Shape
         * Favored Power Attack
+        * Ki Blast
+        * Fiery Ki Defense
+        * Fiery Strike
+        * Fists of Iron
+        * Flying Kick
+        * Freezing The Lifeblood
         * Improved Buckler Defense
         * Improved Favored Enemy
         * Improved Rapid Shot
         * Improved Skirmish
+        * Karmic Strike
         * Lingering Song
         * Melee Weapon Mastery
         * Melodic Casting
@@ -181,6 +191,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Versatile Unarmed Strike
         * Vexing Flanker
         * Wolverine's Rage
+        * Zen Archery
 1. New spells: (Co8 only or non-core)
    * Allegro
    * Angelskin
@@ -229,6 +240,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Touch of Fatigue
    * Touch of Madness
    * Undersong
+   * Vigor, Mass Lesser (and improved version)
    * Visage of the Deity Lesser
    * Waves of Exhaustion
    * Waves of Fatigue
@@ -639,11 +651,11 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.92 (unreleased)**  
-* Fixed versatile unarmed strike not working
+### **v1.0.92**  
+* Fixed Versatile Unarmed strike not working
 * Fixed phase arrow not working
 * Now filtering out non arcane spells from expanded spell knowledge
-* Scout skirmish feat will no longer show as active after being added
+* Scout Skirmish feat will no longer show as active after being added
 * Fixed cleave feat ignoring the reach weapon donut
 * Fixed "Reach Weapons Hit Adjacents" configuration setting not working correctly
 * Fixed "Reach Weapons Hit Adjacents" configuration not affecting how the threatened area is drawn
@@ -659,8 +671,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
   * Vigor spells from circle of eight now have a spell long description
 * Fixed animation logic to make 2-handed animations correlate with game mechanical 2-handed attacks (like, wielding a longsword 2-handed) (dolio)
 * Audited weapon animations and swapped to more sensible choices for some weapons (like, use a thrusting animation for rapiers) (dolio)
-* New Unseen seer prestige class
-* New Karmic strike feat
+* New Unseen Seer prestige class
+* New Karmic Strike feat
 * New Extra Edge feat for War Mage
 * New Unarmed Feats: Axiomatic Strike, Fiery Strike, Fiery Ki Defense, Fists of Iron, Flying Kick, Freezing The Lifeblood, Ki Blast, Zen Archery  (Sagenlicht)
 * New Spells:  Vigor, Mass Lesser and Vigor, Mass Improved  (Sagenlicht)
