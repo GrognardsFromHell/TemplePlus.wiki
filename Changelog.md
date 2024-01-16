@@ -1,4 +1,4 @@
-**Current Release: 1.0.92**
+**Current Release: 1.0.93**
 
 # **Highlights**
 
@@ -651,7 +651,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.93 (unreleased)** 
+### **v1.0.93** 
 * Fixed Brother Smyth not properly doing his forge animation.
 * Fixed 2-handing weapon animation when wearing a buckler.
 * Fixed enemies casting healing spells on PCs.
