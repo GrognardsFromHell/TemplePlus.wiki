@@ -651,6 +651,52 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.94** (unreleased)
+* Shield bashing and enhanced options related to two weapon fighting:
+    * There is a toggle radial for controlling whether you actually use two weapon fighting. This lets you do the following:
+        * Turn off two weapon fighting even while holding two weapons, to avoid taking the two weapon penalties
+        * Turn on two weapon fighting when wielding an appropriate shield to use shield bashing as a second weapon
+        * Turn on two weapon fighting while holding a double weapon
+    * There is a toggle radial for swapping which hand is your primary weapon. This lets you do the following:
+        * Attack with just your left hand if two weapon fighting is off, so you can fight with just your left hand without a penalty
+        * Shield bash as your primary attack
+        * Use the opposite end of your double weapon as a primary attack (only affects animation at the moment)
+* New Spells:  Mass fire shield, Prismatic Ray, hunter's eye, sure strike, tactical precision
+* New Feats:  Improved Shield Bash, Active Shield Defense, Shield Charge, Shield Specialization, Shield Ward, Agile Shield Fighter
+* Added bashing enhancement for shields
+* Added Electic Learning PHB2 options for the warmage (more advanced learning spells will now be available)
+* Stricter rules updates:
+    * Dwarves were getting waraxe proficiency for free, when they're only supposed to treat 1-handed wielding as martial
+    * Gnomes were getting hooked hammer proficiency for free, when they're supposed to treat it as a martial weapon
+    * Half-orcs were getting orc double axe proficiency, but the books don't say that. Orcs weren't getting to treat them as martial weapons.
+    * Dismissing a spell is a standard action
+    * Require 100GP/spell level for copying scrolls
+* Select some weapon animations based on how you're wielding them at the moment:
+   * Double weapons use the staff animation while you're two weapon fighting.
+   * When you're two handing them, double weapons use hammer or axe animations. This seems kind of accurate for staves, based on some brief youtube searching.
+   * Maybe I'll also do the proper toggle for selecting between two damage types for e.g. daggers. Then use different animations based on how you're trying to damage the enemy.
+* Added Animation for dismissing a spell. 
+* Skill point penalties were off at level 1. Odd numbers were rounding toward zero instead of down.
+* Fix spell sizes for some presistent spells.
+* Disarm, trip and unarmed strikes now only provoke AoOs from the target, not everyone who threatens
+* Made finger of death damage negative energy type. Unspecified seems to get cancelled by all damage reduction.
+* Remove +4 ranged attack bonus against helpless targets. (Atari bug 30)
+* Fixed failing to copy one scroll letting you retry others. (Atari bug 124)
+* Treat sleeping/held (helpless) critters as having 0 dex, held as 0 str. Unconscious already did this, but it was missing from these others. (Atari bug 31)
+* Maked coup de grace actually give a saving throw. Previously it was just automatically killing the target as long as you did more than 0 damage.
+* Make troll (and other?) rend attacks 2d6 + 1½ str instead of fixed 2d6+9. +9 is just the pre-calculated value for the typical troll stat block.
+* Hide 'Held' effect indicator when character also has freedom of movement. The other tooltip already did this.
+* Don't do begin-round break free from hold effects when character has freedom of movement; if you succeed, it wastes your turn. Atari bug 119.
+* Remove +4 bonus to avoid being tripped from Improved Trip. Atari bug 34
+* Enable sneak attack on Color Spray stun. Atari bug 42. (Stunning fist seems okay already) Also made the blind effect remove your action, because you're supposed to be stunned as well (there are up to three individual conditions applied in sequence for the effects, rather than up to three simultaneous conditions).
+* Tweaked the copy scroll action check function to enable a better float message if you are being blocked by a previous failure-to-copy.
+* Fix double stacking some NPC save bonus
+* Fixed the way enhancement bonuses to armor and shields work, to prevent stacking and erroneous information in the UI.
+* Fixed fast healing. 
+* Unseen seer has now known spells removed from advanced learning options
+* Improved hydras to have more correct mechanics (dones not effect the hydra in the tmple)
+* Note for modders:  Bumped Maximum conditions from 1000 to 2047
+
 ### **v1.0.93** 
 * Fixed Brother Smyth not properly doing his forge animation.
 * Fixed 2-handing weapon animation when wearing a buckler.
