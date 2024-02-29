@@ -652,32 +652,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <summary></summary>
 
 ### **v1.0.94** (unreleased)
-* Shield bashing and enhanced options related to two weapon fighting:
-    * There is a toggle radial for controlling whether you actually use two weapon fighting. This lets you do the following:
-        * Turn off two weapon fighting even while holding two weapons, to avoid taking the two weapon penalties
-        * Turn on two weapon fighting when wielding an appropriate shield to use shield bashing as a second weapon
-        * Turn on two weapon fighting while holding a double weapon
-    * There is a toggle radial for swapping which hand is your primary weapon. This lets you do the following:
-        * Attack with just your left hand if two weapon fighting is off, so you can fight with just your left hand without a penalty
-        * Shield bash as your primary attack
-        * Use the opposite end of your double weapon as a primary attack (only affects animation at the moment)
-* New Spells:  Mass fire shield, Prismatic Ray, hunter's eye, sure strike, tactical precision
-* New Feats:  Improved Shield Bash, Active Shield Defense, Shield Charge, Shield Specialization, Shield Ward, Agile Shield Fighter
-* Added bashing enhancement for shields
-* Added Electic Learning PHB2 options for the warmage (more advanced learning spells will now be available)
-* Stricter rules updates:
-    * Dwarves were getting waraxe proficiency for free, when they're only supposed to treat 1-handed wielding as martial
-    * Gnomes were getting hooked hammer proficiency for free, when they're supposed to treat it as a martial weapon
-    * Half-orcs were getting orc double axe proficiency, but the books don't say that. Orcs weren't getting to treat them as martial weapons.
-    * Dismissing a spell is a standard action
-    * Require 100GP/spell level for copying scrolls
-* Select some weapon animations based on how you're wielding them at the moment:
-   * Double weapons use the staff animation while you're two weapon fighting.
-   * When you're two handing them, double weapons use hammer or axe animations. This seems kind of accurate for staves, based on some brief youtube searching.
-   * Maybe I'll also do the proper toggle for selecting between two damage types for e.g. daggers. Then use different animations based on how you're trying to damage the enemy.
-* Added Animation for dismissing a spell. 
 * Skill point penalties were off at level 1. Odd numbers were rounding toward zero instead of down.
-* Fix spell sizes for some presistent spells.
+* Fixed spell sizes for some presistent spells.
 * Disarm, trip and unarmed strikes now only provoke AoOs from the target, not everyone who threatens
 * Made finger of death damage negative energy type. Unspecified seems to get cancelled by all damage reduction.
 * Remove +4 ranged attack bonus against helpless targets. (Atari bug 30)
@@ -694,10 +670,34 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed the way enhancement bonuses to armor and shields work, to prevent stacking and erroneous information in the UI.
 * Fixed fast healing. 
 * Unseen seer has now known spells removed from advanced learning options
-* Improved hydras to have more correct mechanics (dones not effect the hydra in the tmple)
+* Improved hydras to have more Paper and Pencil correct mechanics (dones not effect the hydra in the tmple)
+* Shield bashing and enhanced options related to two weapon fighting:
+    * There is a toggle radial for controlling whether you actually use two weapon fighting. This lets you do the following:
+        * Turn off two weapon fighting even while holding two weapons, to avoid taking the two weapon penalties
+        * Turn on two weapon fighting when wielding an appropriate shield to use shield bashing as a second weapon
+        * Turn on two weapon fighting while holding a double weapon
+    * There is a toggle radial for swapping which hand is your primary weapon. This lets you do the following:
+        * Attack with just your left hand if two weapon fighting is off, so you can fight with just your left hand without a penalty
+        * Shield bash as your primary attack
+        * Use the opposite end of your double weapon as a primary attack (only affects animation at the moment)
+* New Spells:  Mass fire shield, Prismatic Ray, Hunter's Eye, Sure Strike, Tactical Precision, Accuracy. Hail of Stone, Lesser Orb of Acid/Cold/Electricity/Fire/Sound, Blades of Fire, Fireburst, Greater Fireburst, Blast of Flame, Orb of Acid/Cold/Electricity/Fire/Sound
+* New Feats:  Improved Shield Bash, Active Shield Defense, Shield Charge, Shield Specialization, Shield Ward, Agile Shield Fighter
+* Added bashing enhancement for shields
+* Added Electic Learning PHB2 options for the warmage (more advanced learning spells will now be available)
+* Select some weapon animations based on how you're wielding them at the moment:
+   * Double weapons use the staff animation while you're two weapon fighting.
+   * When you're two handing them, double weapons use hammer or axe animations. This seems kind of accurate for staves, based on some brief youtube searching.
+   * Maybe I'll also do the proper toggle for selecting between two damage types for e.g. daggers. Then use different animations based on how you're trying to damage the enemy.
+* Additions to the stricter rules option:
+    * Dwarves were getting waraxe proficiency for free, when they're only supposed to treat 1-handed wielding as martial
+    * Gnomes were getting hooked hammer proficiency for free, when they're supposed to treat it as a martial weapon
+    * Half-orcs were getting orc double axe proficiency, but the books don't say that. Orcs weren't getting to treat them as martial weapons.
+    * Dismissing a spell is a standard action
+    * Require 100GP/spell level for copying scrolls
+* Added Animation for dismissing a spell. 
 * Note for modders:  Bumped Maximum conditions from 1000 to 2047
 
-### **v1.0.93** 
+### **v1.0.93 (released 2024-01-15)** 
 * Fixed Brother Smyth not properly doing his forge animation.
 * Fixed 2-handing weapon animation when wearing a buckler.
 * Fixed enemies casting healing spells on PCs.
@@ -705,7 +705,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed school for Waves of Fitague/Exhaustion.
 * Added Foresight to the Druid list.
 
-### **v1.0.92**  
+### **v1.0.92 (released 2023-12-01)**  
 * Fixed Versatile Unarmed strike not working
 * Fixed Phase Arrow not working
 * Now filtering out non arcane spells from expanded spell knowledge
