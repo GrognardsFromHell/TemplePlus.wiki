@@ -652,26 +652,25 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <summary></summary>
 
 ### **v1.0.94** (unreleased)
-* Skill point penalties were off at level 1. Odd numbers were rounding toward zero instead of down.
-* Fixed spell sizes for some presistent spells.
-* Disarm, trip and unarmed strikes now only provoke AoOs from the target, not everyone who threatens
-* Made finger of death damage negative energy type. Unspecified seems to get cancelled by all damage reduction.
-* Remove +4 ranged attack bonus against helpless targets. (Atari bug 30)
-* Fixed failing to copy one scroll letting you retry others. (Atari bug 124)
-* Treat sleeping/held (helpless) critters as having 0 dex, held as 0 str. Unconscious already did this, but it was missing from these others. (Atari bug 31)
-* Maked coup de grace actually give a saving throw. Previously it was just automatically killing the target as long as you did more than 0 damage.
-* Make troll (and other?) rend attacks 2d6 + 1½ str instead of fixed 2d6+9. +9 is just the pre-calculated value for the typical troll stat block.
-* Hide 'Held' effect indicator when character also has freedom of movement. The other tooltip already did this.
-* Don't do begin-round break free from hold effects when character has freedom of movement; if you succeed, it wastes your turn. Atari bug 119.
-* Remove +4 bonus to avoid being tripped from Improved Trip. Atari bug 34
-* Enable sneak attack on Color Spray stun. Atari bug 42. (Stunning fist seems okay already) Also made the blind effect remove your action, because you're supposed to be stunned as well (there are up to three individual conditions applied in sequence for the effects, rather than up to three simultaneous conditions).
-* Tweaked the copy scroll action check function to enable a better float message if you are being blocked by a previous failure-to-copy.
-* Fix double stacking some NPC save bonus
-* Fixed the way enhancement bonuses to armor and shields work, to prevent stacking and erroneous information in the UI.
-* Fixed fast healing. 
+* Skill point penalties were off at level 1. Odd numbers were rounding toward zero instead of down (dolio).
+* Disarm, trip and unarmed strikes now only provoke AoOs from the target, not everyone who threatens (dolio).
+* Made finger of death damage negative energy type. Unspecified seems to get cancelled by all damage reduction (dolio).
+* Remove +4 ranged attack bonus against helpless targets(Atari bug 30).  (dolio)
+* Fixed failing to copy one scroll letting you retry others(Atari bug 124).  (dolio)
+* Treat sleeping/held (helpless) critters as having 0 dex, held as 0 str. Unconscious already did this, but it was missing from these others (Atari bug 31).   (dolio)
+* Made coup de grace actually give a saving throw. Previously it was just automatically killing the target as long as you did more than 0 damage.   (dolio)
+* Make troll (and other?) rend attacks 2d6 + 1½ str instead of fixed 2d6+9. +9 is just the pre-calculated value for the typical troll stat block.  (dolio)
+* Hide 'Held' effect indicator when character also has freedom of movement. The other tooltip already did this.  (dolio)
+* Don't do begin-round break free from hold effects when character has freedom of movement; if you succeed, it wastes your turn. Atari bug 119.   (dolio)
+* Remove +4 bonus to avoid being tripped from Improved Trip. Atari bug 34   (dolio)
+* Enable sneak attack on Color Spray stun. Atari bug 42. (Stunning fist seems okay already) Also made the blind effect remove your action, because you're supposed to be stunned as well (there are up to three individual conditions applied in sequence for the effects, rather than up to three simultaneous conditions).   (dolio)
+* Tweaked the copy scroll action check function to enable a better float message if you are being blocked by a previous failure-to-copy.  (dolio)
+* Fix double stacking some NPC save bonus  (dolio)
+* Fixed the way enhancement bonuses to armor and shields work, to prevent stacking and erroneous information in the UI.   (dolio)
+* Fixed fast healing.   (dolio)
 * Unseen seer has now known spells removed from advanced learning options
-* Improved hydras to have more Paper and Pencil correct mechanics (dones not effect the hydra in the tmple)
-* Shield bashing and enhanced options related to two weapon fighting:
+* Improved hydras to have more paper and pencil correct mechanics (does not effect the hydra in the tmple) (dolio)
+* Shield bashing and enhanced options related to two weapon fighting (dolio):
     * There is a toggle radial for controlling whether you actually use two weapon fighting. This lets you do the following:
         * Turn off two weapon fighting even while holding two weapons, to avoid taking the two weapon penalties
         * Turn on two weapon fighting when wielding an appropriate shield to use shield bashing as a second weapon
@@ -684,17 +683,16 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * New Feats:  Improved Shield Bash, Active Shield Defense, Shield Charge, Shield Specialization, Shield Ward, Agile Shield Fighter
 * Added bashing enhancement for shields
 * Added Electic Learning PHB2 options for the warmage (more advanced learning spells will now be available)
-* Select some weapon animations based on how you're wielding them at the moment:
+* Select some weapon animations based on how you're wielding them at the moment   (dolio):
    * Double weapons use the staff animation while you're two weapon fighting.
    * When you're two handing them, double weapons use hammer or axe animations. This seems kind of accurate for staves, based on some brief youtube searching.
-   * Maybe I'll also do the proper toggle for selecting between two damage types for e.g. daggers. Then use different animations based on how you're trying to damage the enemy.
-* Additions to the stricter rules option:
+* Additions to the stricter rules option   (dolio):
     * Dwarves were getting waraxe proficiency for free, when they're only supposed to treat 1-handed wielding as martial
     * Gnomes were getting hooked hammer proficiency for free, when they're supposed to treat it as a martial weapon
     * Half-orcs were getting orc double axe proficiency, but the books don't say that. Orcs weren't getting to treat them as martial weapons.
     * Dismissing a spell is a standard action
     * Require 100GP/spell level for copying scrolls
-* Added Animation for dismissing a spell. 
+* Added Animation for dismissing a spell   (dolio). 
 * Note for modders:  Bumped Maximum conditions from 1000 to 2047
 
 ### **v1.0.93 (released 2024-01-15)** 
