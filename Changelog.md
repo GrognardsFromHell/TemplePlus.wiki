@@ -685,7 +685,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Added Electic Learning PHB2 options for the warmage (more advanced learning spells will now be available)
 * Select some weapon animations based on how you're wielding them at the moment   (dolio):
    * Double weapons use the staff animation while you're two weapon fighting.
-   * When you're two handing them, double weapons use hammer or axe animations. This seems kind of accurate for staves, based on some brief youtube searching.
+   * When you're two handing them, double weapons use hammer or axe animations.
 * Additions to the stricter rules option   (dolio):
     * Dwarves were getting waraxe proficiency for free, when they're only supposed to treat 1-handed wielding as martial
     * Gnomes were getting hooked hammer proficiency for free, when they're supposed to treat it as a martial weapon
