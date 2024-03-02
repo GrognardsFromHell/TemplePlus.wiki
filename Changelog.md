@@ -658,7 +658,6 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Remove +4 ranged attack bonus against helpless targets(Atari bug 30).  (dolio)
 * Fixed failing to copy one scroll letting you retry others(Atari bug 124).  (dolio)
 * Treat sleeping/held (helpless) critters as having 0 dex, held as 0 str. Unconscious already did this, but it was missing from these others (Atari bug 31).   (dolio)
-* Made coup de grace actually give a saving throw. Previously it was just automatically killing the target as long as you did more than 0 damage.   (dolio)
 * Make troll (and other?) rend attacks 2d6 + 1½ str instead of fixed 2d6+9. +9 is just the pre-calculated value for the typical troll stat block.  (dolio)
 * Hide 'Held' effect indicator when character also has freedom of movement. The other tooltip already did this.  (dolio)
 * Don't do begin-round break free from hold effects when character has freedom of movement; if you succeed, it wastes your turn. Atari bug 119.   (dolio)
@@ -692,6 +691,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
     * Half-orcs were getting orc double axe proficiency, but the books don't say that. Orcs weren't getting to treat them as martial weapons.
     * Dismissing a spell is a standard action
     * Require 100GP/spell level for copying scrolls
+    * Made coup de grace actually give a saving throw. Previously it was just automatically killing the target as long as you did more than 0 damage.
 * Added Animation for dismissing a spell   (dolio). 
 * Note for modders:  Bumped Maximum conditions from 1000 to 2047
 
