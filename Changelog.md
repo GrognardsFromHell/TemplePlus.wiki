@@ -1,4 +1,4 @@
-**Current Release: 1.0.93**
+**Current Release: 1.0.94**
 
 # **Highlights**
 
@@ -651,7 +651,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.94** (unreleased)
+### **v1.0.94**
 * Skill point penalties were off at level 1. Odd numbers were rounding toward zero instead of down (dolio).
 * Disarm, trip and unarmed strikes now only provoke AoOs from the target, not everyone who threatens (dolio).
 * Made finger of death damage negative energy type. Unspecified seems to get cancelled by all damage reduction (dolio).
