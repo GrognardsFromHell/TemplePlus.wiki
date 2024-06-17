@@ -103,6 +103,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Aid Another - Wake Up (to wake up characters put to sleep)
    * Added "Prefer One-Handed Wield" option to let characters with Bucklers go one-handed rather than two-handed with their weapons.
    * Added option for default action being 5 foot step + full attack when possible.
+   * Shield Bash
 1. New Classes: (optional)
     * Prestige Classes: Arcane Archer, Arcane Trickster, Assassin, Blackguard, Dwarven Defender, Duelist, Eldritch Knight, Mystic Theurge
     * Non-core classes: (enabled with Non-Core Materials option)
@@ -126,12 +127,15 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
     * Greater Weapon Specialization
     * Improved Disarm
     * Improved Precise Shot
+    * Improved Shield Bash
     * Reckless Offense
     * Sharp-Shooting
     * Superior Expertise
     * Barbarian Rage high level feats: Greater Rage, Indomitable Will, Tireless Rage, Mighty Rage
     * Monk high level feats: Diamond Soul, Quivering Palm, Empty Body, Perfect Self
     * Non-Core feats: (Need to enable Non-Core Materials)
+        * Active Shield Defense
+        * Agile Shield Fighter
         * Augment Healing
         * Axiomatic Strike
         * Battle Blessing
@@ -182,6 +186,9 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Ranged Weapon Mastery
         * Rapid Metamagic
         * Reckless Rage
+        * Shield Charge
+        * Shield Specialization
+        * Shield Ward
         * Shielded Casting
         * Staggering Strike
         * Sudden Empower/Enlarge/Extend/Maximize/Quicken/Silent/Still/Widen
@@ -193,9 +200,12 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
         * Wolverine's Rage
         * Zen Archery
 1. New spells: (Co8 only or non-core)
+   * Accuracy 
    * Allegro
    * Angelskin
    * Awakin Sin   
+   * Blades of Fire
+   * Blast of Flame
    * Blessed Aim
    * Blessing of Bahamut
    * Cacaphonic Burst
@@ -214,18 +224,24 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Energy Vortex
    * Enervation
    * Faith Healing
+   * Fireburst (and greater)
    * Focusing Chant
    * Foresight
    * Frost Breath
    * Greater Mirror Image
+   * Hail of Stone
    * Heart Ripper
    * Herald's Call
+   * Hunter's Eye
    * Invisibilty Swift
    * Ironthunder Horn
+   * Mass fire shield
    * Mind Blank
    * Moment of Prescience
    * Nightshield
    * Nixie's Grace
+   * Orb of Acid/Cold/Electricity/Fire/Sound (and lesser versions)
+   * Prismatic Ray
    * Quick March
    * Ray of Exhaustion
    * Ray of Light
@@ -237,6 +253,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Slashing Darkness
    * Sound Lance
    * Sticky Fingers
+   * Sure Strike
+   * Tactical Precision
    * Touch of Fatigue
    * Touch of Madness
    * Undersong
@@ -336,7 +354,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Expanded Craft Magic Arms & Armor:
         * +4 and +5 enhancement bonuses now possible
         * New weapon [enchantments](http://www.d20srd.org/srd/magicItems/magicWeapons.htm#speed) available: Merciful, Seeking, Speed, Thundering, Wounding
-        * New Armor/Shield enchantments available: Spell Resistance 15/17/19, Energy Resistance, Freedom, Silent Moves, Shadow
+        * New Armor/Shield enchantments available: Spell Resistance 15/17/19, Energy Resistance, Freedom, Silent Moves, Shadow, Bashing
         * Optional effects (enabled with Non-Core Material option):
           * Berserker, Hunting, Precise, Warning
           * Armor/Shield: Axeblock, Hammerblock, Spearblock, Twilight Armor (-10% spell failure chance), Agility, Nimbleness, Stamina, Mobility, Quickness
@@ -667,7 +685,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fix double stacking some NPC save bonus  (dolio)
 * Fixed the way enhancement bonuses to armor and shields work, to prevent stacking and erroneous information in the UI.   (dolio)
 * Fixed fast healing.   (dolio)
-* Unseen seer has now known spells removed from advanced learning options
+* Unseen seer now has known spells removed from advanced learning options
 * Improved hydras to have more paper and pencil correct mechanics (does not effect the hydra in the tmple) (dolio)
 * Shield bashing and enhanced options related to two weapon fighting (dolio):
     * There is a toggle radial for controlling whether you actually use two weapon fighting. This lets you do the following:
