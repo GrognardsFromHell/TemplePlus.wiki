@@ -696,7 +696,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
         * Attack with just your left hand if two weapon fighting is off, so you can fight with just your left hand without a penalty
         * Shield bash as your primary attack
         * Use the opposite end of your double weapon as a primary attack (only affects animation at the moment)
-* New Spells:  Mass fire shield, Prismatic Ray, Hunter's Eye, Sure Strike, Tactical Precision, Accuracy. Hail of Stone, Lesser Orb of Acid/Cold/Electricity/Fire/Sound, Blades of Fire, Fireburst, Greater Fireburst, Blast of Flame, Orb of Acid/Cold/Electricity/Fire/Sound
+* New Spells:  Mass fire shield, Prismatic Ray, Hunter's Eye, Sure Strike, Tactical Precision, Accuracy, Hail of Stone, Lesser Orb of Acid/Cold/Electricity/Fire/Sound, Blades of Fire, Fireburst, Greater Fireburst, Blast of Flame, Orb of Acid/Cold/Electricity/Fire/Sound
 * New Feats:  Improved Shield Bash, Active Shield Defense, Shield Charge, Shield Specialization, Shield Ward, Agile Shield Fighter
 * Added bashing enhancement for shields
 * Added Electic Learning PHB2 options for the warmage (more advanced learning spells will now be available)
