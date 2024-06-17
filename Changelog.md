@@ -15,7 +15,7 @@
    6 new Base Classes such as Favored Soul, Swashbuckler, Warmage
 1. **New Feats and combat actions**  
    Over 60 new feats including Battlecaster, Divine Might, Practised Spellcaster, Sudden Metamagic  
-   Disarm Attack, make Trip Attack of Opportunity & use Trips attack as part of Full Attacks
+   Disarm Attack, Shield Bash, make Trip Attack of Opportunity & use Trips attack as part of Full Attacks
 1. **House Rules options**  
    Including: number of point buy points, HP on levelup, townsfolk tolerating monstrous companions, fast sneak animation, party-wide dialogue skill checks, NPC stat boost
 1. **AI enhancements & fixes**  
