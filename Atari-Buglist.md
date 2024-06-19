@@ -66,6 +66,7 @@ Bugs fixed in Temple+:
 556 - Trip dex/str bug  
 570 - Halfling bonus to slings  
 571 - Combat reflexes miscalculated number of bonus AoOs
+
 572 - Copy scroll from stack destroyed the whole stack  
 576 - Remove Fear doing nothing  
 583 - Chain lightning crash when large number of targets
