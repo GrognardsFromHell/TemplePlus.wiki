@@ -27,9 +27,9 @@ Bugs fixed in Temple+:
 098 - Crash due to long crafted item name  
 115,248 - Scrolls/Wands with spell selection  
 116 - Double charge for miscasting sorcs/bards  
-119 - Don't do begin-round break free from hold effects when character has freedom of movement; if you succeed, it wastes your turn.
+119 - Don't do begin-round break free from hold effects when character has freedom of movement; if you succeed, it wastes your turn.  
 123 - Crafting items when inventory full issue  
-124 - Fixed failing to copy one scroll letting you retry others
+124 - Fixed failing to copy one scroll letting you retry others  
 132 - Divine Power BAB not stacking with Weapon Enh. bonus  
 135 - weapon damage dice when enlarged (I think Longsword was actually ok but others weren't)  
 139 - AI doesn't try to Break Free (replaces Co8 fix)  
