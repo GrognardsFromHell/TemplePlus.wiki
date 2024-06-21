@@ -47,7 +47,7 @@ Bugs fixed in Temple+:
 267 - Necklace of Prayer Beads  
 280 - Enemy summons enmity (lack summoner factions)  
 294 - Heal spell hostility  
-343 - You can pick feat twice despite it being greyed out (by rightclick)
+343 - You can pick feat twice despite it being greyed out (by rightclick)  
 413 - losing turns from concurrent turns  
 415 - Prot. from Align. preventing  
 431 - Neck. of Adaptation  
@@ -65,7 +65,7 @@ Bugs fixed in Temple+:
 536 - Fixed issue when selecting multiple targets for spell and the mouse goes into Fog of War  
 556 - Trip dex/str bug  
 570 - Halfling bonus to slings  
-571 - Combat reflexes miscalculated number of bonus AoOs
+571 - Combat reflexes miscalculated number of bonus AoOs  
 572 - Copy scroll from stack destroyed the whole stack  
 576 - Remove Fear doing nothing  
 583 - Chain lightning crash when large number of targets
