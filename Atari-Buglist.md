@@ -191,11 +191,11 @@ Fixed: Troika 2
 <em><span style="color: #000066">Ability scores should not be drainable below 0.</span></em>  
 
 <strong>030</strong>  
-Confirmed  
+Fixed:  Temple+ 1.0.94  
 <em>The +4 to attack roll for Helpless creatures should occur only on melee strikes, not ranged strikes.</em>  
 
 <strong>031</strong>  
-Confirmed  
+Fixed:  Temple+ 1.0.94  
 <em>Paralyzed and sleeping opponents should get -5 Dex Penalty just like unconscious opponents.</em>  
 
 <strong>032</strong>  
@@ -207,7 +207,7 @@ Cannot reproduce
 <em>Rogues with Improved Trip suffer a -4 non-lethal damage penalty to trip attack attempts.</em>  
 
 <strong>034</strong>  
-Confirmed  
+Fixed:  Temple+ 1.0.94  
 <em>Characters get +4 vs. trip attempts from Improved Trip.</em>  
 
 <strong><span style="color: #000066">035</span></strong>  
@@ -239,7 +239,7 @@ Misreported
 <em>Uncanny Dodge does not prevent flatfooted characters from being Sneak Attacked. It does, however, correctly allow them to apply their Dex bonus to AC while flatfooted.</em>  
 
 <strong>042</strong>  
-Confirmed  
+Fixed:  Temple+ 1.0.94  
 <em>Stunned characters should be vulnerable to Sneak Attack. They are not.</em>  
 
 <strong><span style="color: #000066">043</span></strong>  
@@ -545,7 +545,7 @@ Confirmed
 <em>Spell-like abilities (salamander's fireball) are counterspellable.</em>  
 
 <strong>119</strong>  
-Confirmed  
+Fixed:  Temple+ 1.0.94  
 <em>The interaction of freedom of movement and hold person is bugged. Freedom of movement correctly allows you to take actions while held. However, you still have the condition "held" and attempt Will saves every round to break free; on the round that you succeed, you are unable to act. So, you get actions if you fail the save; when you pass, you lose your turn and are rid of the hold.</em>  
 
 <strong>120</strong>  
@@ -563,7 +563,7 @@ Fixed: Co8 4.0.0
 <em><span style="color: #000066">Scribing when pack completely full - no scroll scribed. That spell remain unscribable on repeat attempts . The item seems to be going into an unreachable slot.</span></em>  
 
 <strong>124</strong>  
-Confirmed  
+Fixed:  Temple+ 1.0.94  
 <em>You can reattempt to copy a scroll which you failed the first time by failing to copy another scroll and then going back to the first one (new scroll flagged as Invalid).</em>  
 
 <strong>125</strong>  
