@@ -5,12 +5,12 @@ Bugs fixed in Temple+:
 003 - Power Attack damage when using shield  
 027 - Buckler damage when two-handed wielding  
 029 - Ability damage can reduce stats below 0  
-030 - Remove +4 ranged attack bonus against helpless targets
+030 - Remove +4 ranged attack bonus against helpless targets  
 031 - Treat sleeping/held (helpless) critters as having 0 dex, held as 0 str. Unconscious already did this, but it was missing from these others
-034 - Remove +4 bonus to avoid being tripped from Improved Trip.
+034 - Remove +4 bonus to avoid being tripped from Improved Trip.  
 035 - Opportunist  
 039 - Ochre Jellies taking damage from Piercing+Slashing weapons  
-042 - Enable sneak attack on Color Spray stun.  Stunning fist seems okay already.
+042 - Enable sneak attack on Color Spray stun.  Stunning fist seems okay already.  
 043 - Monster charge attack nonlethal  
 049 - Silence should disrupt scrolls and wands  
 051 - Secretdoor bug  
