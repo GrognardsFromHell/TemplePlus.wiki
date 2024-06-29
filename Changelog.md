@@ -669,7 +669,18 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.94**
+### **v1.0.95 (unrelesaed)**
+* Fixed agile shield fighter to hit penalty for TWF Rangers
+* Fixed a bug where staggering strike was always applied
+* Fixed bug in tripping bite that would allow wildshaped druids to trip with spells
+* Fix Enlarge Person and Righteous Might stacking Atari Bug 138  (dolio)
+* Fixed reduce spells so they stack properly properly with other spells that change size  (dolio)
+* Fixed reduce animals so it only works on willing animals and lasts 1hr/lvl  (dolio)
+* Additions to the stricter rules option  (dolio):
+    * Mirror Image interact with Magic Missile (Atari Bug 161)
+* The TOEE module is automatically imported into the console again
+
+### **v1.0.94 (released 2026-06-16)**
 * Skill point penalties were off at level 1. Odd numbers were rounding toward zero instead of down (dolio).
 * Disarm, trip and unarmed strikes now only provoke AoOs from the target, not everyone who threatens (dolio).
 * Made finger of death damage negative energy type. Unspecified seems to get cancelled by all damage reduction (dolio).
