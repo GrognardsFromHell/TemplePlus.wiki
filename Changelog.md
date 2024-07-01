@@ -671,11 +671,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 
 ### **v1.0.95 (unrelesaed)**
 * Fixed agile shield fighter to hit penalty for TWF Rangers
-* Fixed a bug where staggering strike was always applied
+* Fixed a bug where staggering strike was applied even if there was no sneak attack
 * Fixed bug in tripping bite that would allow wildshaped druids to trip with spells
-* Fix Enlarge Person and Righteous Might stacking Atari Bug 138  (dolio)
-* Fixed reduce spells so they stack properly properly with other spells that change size  (dolio)
-* Fixed reduce animals so it only works on willing animals and lasts 1hr/lvl  (dolio)
 * Additions to the stricter rules option  (dolio):
     * Mirror Image interact with Magic Missile (Atari Bug 161)
 * The TOEE module is automatically imported into the console again
