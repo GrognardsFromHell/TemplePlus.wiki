@@ -676,6 +676,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Additions to the stricter rules option  (dolio):
     * Mirror Image interact with Magic Missile (Atari Bug 161)
 * The TOEE module is automatically imported into the console again
+* Fixed quench not working against fire elementals
+* Now logging and handling Paladin's Cove Module but it is not correctly supported in Temple+ yet
 
 ### **v1.0.94 (released 2026-06-16)**
 * Skill point penalties were off at level 1. Odd numbers were rounding toward zero instead of down (dolio).
