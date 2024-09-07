@@ -670,16 +670,16 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <summary></summary>
 
 ### **v1.0.95 (unrelesaed)**
-* Fixed agile shield fighter to hit penalty for TWF Rangers
-* Fixed a bug where staggering strike was applied even if there was no sneak attack
-* Fixed bug in tripping bite that would allow wildshaped druids to trip with spells
-* Additions to the stricter rules option  (dolio):
-    * Mirror Image interact with Magic Missile (Atari Bug 161)
-* The TOEE module is automatically imported into the console again
-* Fixed quench not working against fire elementals
-* Logging Paladin's Cove Module and first attempt at temple+ compatibility
-* Fixed spell level progression when extrapolated beyond spells_known definition.
+* Logging Paladin's Cove Module and first attempt at temple+ compatibility.
+* The TOEE module is automatically imported into the console again.
+* Fixed agile shield fighter to hit penalty for TWF Rangers.
+* Fixed a bug where staggering strike was applied even if there was no sneak attack.
+* Fixed bug in tripping bite that would allow wildshaped druids to trip with spells.
+* Fixed quench not working against fire elementals.
+* Fixed spell level progression when extrapolated (nwalshgit).
 * Fixed for raise dead and aasumars and tieflings.
+* Additions to the stricter rules option.  (dolio):
+    * Mirror Image interact with Magic Missile. (Atari Bug 161)
 
 ### **v1.0.94 (released 2026-06-16)**
 * Skill point penalties were off at level 1. Odd numbers were rounding toward zero instead of down (dolio).
