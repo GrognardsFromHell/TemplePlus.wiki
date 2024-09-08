@@ -1,4 +1,4 @@
-**Current Release: 1.0.94**
+**Current Release: 1.0.95**
 
 # **Highlights**
 
@@ -669,7 +669,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.95 (unrelesaed)**
+### **v1.0.95 (2024-09-07)**
 * Logging Paladin's Cove Module and first attempt at temple+ compatibility.
 * The TOEE module is automatically imported into the console again.
 * Fixed agile shield fighter to hit penalty for TWF Rangers.
@@ -681,7 +681,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Additions to the stricter rules option.  (dolio):
     * Mirror Image interact with Magic Missile. (Atari Bug 161)
 
-### **v1.0.94 (released 2026-06-16)**
+### **v1.0.94 (released 2024-06-16)**
 * Skill point penalties were off at level 1. Odd numbers were rounding toward zero instead of down (dolio).
 * Disarm, trip and unarmed strikes now only provoke AoOs from the target, not everyone who threatens (dolio).
 * Made finger of death damage negative energy type. Unspecified seems to get cancelled by all damage reduction (dolio).
