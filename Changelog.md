@@ -676,8 +676,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed a bug where staggering strike was applied even if there was no sneak attack.
 * Fixed bug in tripping bite that would allow wildshaped druids to trip with spells.
 * Fixed quench not working against fire elementals.
+* Fixed raise dead for aasumars and tieflings.
 * Fixed spell level progression when extrapolated (nwalshgit).
-* Fixed for raise dead and aasumars and tieflings.
 * Additions to the stricter rules option.  (dolio):
     * Mirror Image interact with Magic Missile. (Atari Bug 161)
 
