@@ -669,6 +669,11 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.96 (unrelesaed)**
+* A bit better temple+ Paladin's Cove compatibility.
+* Fixed ultimate magus treating widen spell as if it only required one spell slot higher instead of three.
+* Fixed incorrect commented out dialog line handling.
+
 ### **v1.0.95 (2024-09-07)**
 * Logging Paladin's Cove Module and first attempt at temple+ compatibility.
 * The TOEE module is automatically imported into the console again.
