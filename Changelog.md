@@ -669,10 +669,16 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.96 (unrelesaed)**
+### **v1.0.96 (unreleased)**
 * A bit better temple+ Paladin's Cove compatibility.
 * Fixed ultimate magus treating widen spell as if it only required one spell slot higher instead of three.
 * Fixed incorrect commented out dialog line handling.
+* Fixed Raise Dead to properly act on Tieflings and Aasimar
+    * This is via a new subtype for native outsiders, which the above two now have. Other exceptions have been rolled into this rather than hard-coding.
+* Other Raise Dead related fixes/tweaks
+    * With Strict Rules enabled, Raise Dead now adds a permanent negative level to the target instead of just subtracting experience.
+    * Experience draining from Raise Dead and drained levels now takes level adjustment into account to reset to the right level. The former also takes drained levels into account to avoid setting the XP higher than it should.
+    * Some other fixes have been incorporated directly into the core resurrection function so that the vanilla spell scripts should actually behave correctly without fixes.
 
 ### **v1.0.95 (2024-09-07)**
 * Logging Paladin's Cove Module and first attempt at temple+ compatibility.
