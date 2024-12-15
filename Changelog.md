@@ -677,6 +677,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
     * This is via a new subtype for native outsiders, which the above two now have. Other exceptions have been rolled into this rather than hard-coding.
 * Other Raise Dead related fixes/tweaks
     * With Strict Rules enabled, Raise Dead now adds a permanent negative level to the target instead of just subtracting experience.
+    * Also on strict rules, being raised will cause 50% chance of losing each memorized spell or spontaneous spell slot
     * Experience draining from Raise Dead and drained levels now takes level adjustment into account to reset to the right level. The former also takes drained levels into account to avoid setting the XP higher than it should.
     * Some other fixes have been incorporated directly into the core resurrection function so that the vanilla spell scripts should actually behave correctly without fixes.
 
