@@ -680,7 +680,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
     * Also on strict rules, being raised will cause 50% chance of losing each memorized spell or spontaneous spell slot
     * Experience draining from Raise Dead and drained levels now takes level adjustment into account to reset to the right level. The former also takes drained levels into account to avoid setting the XP higher than it should.
     * Some other fixes have been incorporated directly into the core resurrection function so that the vanilla spell scripts should actually behave correctly without fixes.
-* Fixed incorrect nonproficency penalties Atari bugs 406 and 582.
+* Fixed incorrect nonproficency penalties (Atari bugs 406 and 582).
+* New assassin spells:  Critical Strike, Fell the Greatest Foe, Find the Gap, Sniper's Shot, Wrathstrike.
 
 ### **v1.0.95 (2024-09-07)**
 * Logging Paladin's Cove Module and first attempt at temple+ compatibility.
