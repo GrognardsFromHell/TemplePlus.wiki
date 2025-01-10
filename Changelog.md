@@ -683,8 +683,9 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed incorrect nonproficency penalties (Atari bugs 406 and 582).
 * New assassin spells:  Critical Strike, Fell the Greatest Foe, Find the Gap, Sniper's Shot, Wrathstrike (Sagenlicht).
 * New spell:  Bonefiddle (Sagenlicht).
-* Spike Stones is now correctly dismissable
-* Green slimes and other ooze can now never be tripped
+* Spike Stones can now be dismissed
+* With stricter rules enforcement, entangle and spike stones can now only be cast outside (TOEE only)
+* Green slime and other ooze creatures can now never be tripped
 * Fixed divine protection being treated as an offensive spell
 * Fixed invalid characters sometimes displaying in wine
 * Spike Growth and Spike Stones movement decrease now ends on a new day
