@@ -681,7 +681,13 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
     * Experience draining from Raise Dead and drained levels now takes level adjustment into account to reset to the right level. The former also takes drained levels into account to avoid setting the XP higher than it should.
     * Some other fixes have been incorporated directly into the core resurrection function so that the vanilla spell scripts should actually behave correctly without fixes.
 * Fixed incorrect nonproficency penalties (Atari bugs 406 and 582).
-* New assassin spells:  Critical Strike, Fell the Greatest Foe, Find the Gap, Sniper's Shot, Wrathstrike.
+* New assassin spells:  Critical Strike, Fell the Greatest Foe, Find the Gap, Sniper's Shot, Wrathstrike (Sagenlicht).
+* New spell:  Bonefiddle (Sagenlicht).
+* Spike Stones is now correctly dismissable
+* Green slimes and other ooze can now never be tripped
+* Fixed divine protection being treated as an offensive spell
+* Fixed invalid characters sometimes displaying in wine
+* Spike Growth and Spike Stones movement decrease now ends on a new day
 * Fixed stacking of size increasing spells (Enlarge Person, Animal Growth, Righteous Might) (Atari bug 138)
 * Changed the way reach, space, etc. is handled by size modifying spells. They are now calculated dynamically based on the size offset and the base value, rather than having the spells modify variables on the critter.
     * This eliminates the need for Co8 persistent storage. It should be okay to load an old save with the conditions already in effect, but reach values may be a bit wacky for 1 combat round.
