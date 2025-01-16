@@ -681,11 +681,11 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
     * Experience draining from Raise Dead and drained levels now takes level adjustment into account to reset to the right level. The former also takes drained levels into account to avoid setting the XP higher than it should.
     * Some other fixes have been incorporated directly into the core resurrection function so that the vanilla spell scripts should actually behave correctly without fixes.
 * Fixed stacking of size increasing spells (Enlarge Person, Animal Growth, Righteous Might) (Atari bug 138)
-* Fixed Pishella not taking scribed scrolls when destroying the golden orb of death
 * Changed the way reach, space, etc. is handled by size modifying spells. They are now calculated dynamically based on the size offset and the base value, rather than having the spells modify variables on the critter.
     * This eliminates the need for Co8 persistent storage. It should be okay to load an old save with the conditions already in effect, but reach values may be a bit wacky for 1 combat round.
     * Various physical attributes are also calculated dynamically now (look at your height and weight in the character screen). This currently has no gameplay consequences.
 * Duration and targeting of Reduce Animal has been made in line with P&P
+* Fixed Pishella not taking scribed scrolls when destroying the golden orb of death
 * Spike Stones can now be dismissed
 * Spike Growth and Spike Stones movement decrease now ends on a new day
 * With stricter rules enforcement, entangle and spike stones can now only be cast outside (TOEE module only)
