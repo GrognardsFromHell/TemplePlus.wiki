@@ -693,8 +693,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Ultimate magus now correctly treats widen spell as requiring 3 spell slots higher instead of one
 * Fixed divine protection being treated as an offensive spell
 * Fixed invalid characters sometimes displaying in wine
-* Fixed incorrect commented out dialog line handling
 * A bit better temple+ Paladin's Cove beta compatibility (still experimental)
+* Note for modders:  Fixed incorrect commented out dialog line handling
 
 ### **v1.0.95 (2024-09-07)**
 * Logging Paladin's Cove Module and first attempt at temple+ compatibility.
