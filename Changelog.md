@@ -208,9 +208,11 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Blast of Flame
    * Blessed Aim
    * Blessing of Bahamut
+   * Bonefiddle
    * Cacaphonic Burst
    * Camouflage
    * Conviction (and mass version)
+   * Critical Strike
    * Curse of Ill Fortune
    * Curse of Impending Blades (and mass version)
    * Deific Vengeance
@@ -224,6 +226,8 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Energy Vortex
    * Enervation
    * Faith Healing
+   * Fell the Greatest Foe
+   * Find the Gap
    * Fireburst (and greater)
    * Focusing Chant
    * Foresight
@@ -251,6 +255,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Serene Visage
    * Sirine's Grace
    * Slashing Darkness
+   * Sniper's Shot
    * Sound Lance
    * Sticky Fingers
    * Sure Strike
@@ -263,6 +268,7 @@ Note: New feats, classes and races are optional. Use configuration menu to enabl
    * Waves of Exhaustion
    * Waves of Fatigue
    * Wave of Grief
+   * Wrathstrike
 1. High level class features: (levels 11+)
    * XP table now scales to level 20 properly
    * Druids:
@@ -669,7 +675,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.96 (unreleased)**
+### **v1.0.96 (2025-03-19)**
 * New assassin spells:  Critical Strike, Fell the Greatest Foe, Find the Gap, Sniper's Shot, Wrathstrike (Sagenlicht)
 * New spell:  Bonefiddle (Sagenlicht)
 * Fixed incorrect nonproficency penalties (Atari bugs 406 and 582)
