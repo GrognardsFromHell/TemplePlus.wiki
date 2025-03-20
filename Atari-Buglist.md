@@ -70,7 +70,7 @@ Bugs fixed in Temple+:
 571 - Combat reflexes miscalculated number of bonus AoOs  
 572 - Copy scroll from stack destroyed the whole stack  
 576 - Remove Fear doing nothing  
-582 - 
+582 - Gnome sorcerers are not proficient with small quarterstaffs
 583 - Chain lightning crash when large number of targets
 
 
