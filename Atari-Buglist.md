@@ -32,6 +32,7 @@ Bugs fixed in Temple+:
 124 - Fixed failing to copy one scroll letting you retry others  
 132 - Divine Power BAB not stacking with Weapon Enh. bonus  
 135 - weapon damage dice when enlarged (I think Longsword was actually ok but others weren't)  
+138 - Enlarge Person: Stacks with Righteous Might, resulting in a character model two size categories larger than normal.
 139 - AI doesn't try to Break Free (replaces Co8 fix)  
 143 - grease vs. freedom of movement  
 149 - color spray knocking prone  
@@ -48,6 +49,7 @@ Bugs fixed in Temple+:
 280 - Enemy summons enmity (lack summoner factions)  
 294 - Heal spell hostility  
 343 - You can pick feat twice despite it being greyed out (by rightclick)  
+406 - Halfling druid was not proficient in the "small quarterstaff"
 413 - losing turns from concurrent turns  
 415 - Prot. from Align. preventing  
 431 - Neck. of Adaptation  
@@ -68,6 +70,7 @@ Bugs fixed in Temple+:
 571 - Combat reflexes miscalculated number of bonus AoOs  
 572 - Copy scroll from stack destroyed the whole stack  
 576 - Remove Fear doing nothing  
+582 - 
 583 - Chain lightning crash when large number of targets
 
 
@@ -619,7 +622,7 @@ Fixed: Co8 5.0.2
 <em>Enlarge Person: Weapon reach does not increase.</em>  
 
 <strong>138</strong>  
-Confirmed  
+Fixed: Temple+ v1.0.96
 <em>Enlarge Person: Stacks with Righteous Might, resulting in a character model two size categories larger than normal.</em>  
 
 <strong><span style="color: #000066">139</span></strong>  
@@ -1681,7 +1684,7 @@ Misreported
 <em>Halfling druids get the bonus feat martial weapon longspear (which is not supposed to be a martial weapon anyway), even though they are too small to use it. Halflings should be able to use a small sized longspear, and it being martial weapon is just a separate bug.</em>  
 
 <strong>406</strong>  
-Confirmed  
+Fixed: Temple+ v1.0.96
 <em>My halfling druid was not proficient in the "small quarterstaff" I bought off the smith in holmlet, but my human druid was.</em>  
 
 <strong>407</strong>  
