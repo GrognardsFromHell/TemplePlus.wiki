@@ -675,6 +675,9 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.97 (2025-03-23)**
+* Hotfix for NPC death crash
+
 ### **v1.0.96 (2025-03-19)**
 * New assassin spells:  Critical Strike, Fell the Greatest Foe, Find the Gap, Sniper's Shot, Wrathstrike (Sagenlicht)
 * New spell:  Bonefiddle (Sagenlicht)
