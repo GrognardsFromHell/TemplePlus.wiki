@@ -675,6 +675,26 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.98**
+* Reworked armor check penalties to be more by the book, display correctly, and fix some incorrect bonuses on particular items
+* Fixed some odd behavior of racial penalties to already very low ability scores
+* Poison fixes
+    * Delay Poison has been implemented properly on strict rules. It actually delays the poison effect until after the spell ends, rather than cancelling it.
+    * Delay Poison removes Hezrou stench effects
+    * Neutralize Poison duration corrected
+    * Corrected Vrock spores ability to be more P&P accurate
+    * Added an option to use `poisons.json` which will correct some poisons (e.g. the Moathouse snake has the wrong poison in vanilla)
+* Made Temple+ base classes able to get starting equipment, and added appropriate mes entries for some modules
+* Fixed a bug where enchanted ammo was applied to every attack with a throwable weapon
+* Fixed Uncanny Dodge and Blind-Fight not protecting you from sneak attacks in relevant situations
+* Fixed a bug that was skipping ammo usage for crossbows during full attacks
+* Corrected reloading cost for heavy crossbows under strict rules
+* Made slings require loading on strict rules
+* Made equipping a buckler not uncheck two weapon fighting toggle
+* Made wearing a buckler not use two-handed weapon animations when two-weapon fighting
+* Fixed a dialogue loop during the Zuggtmoy fight
+
+
 ### **v1.0.97 (2025-03-23)**
 * Hotfix for NPC death crash
 
