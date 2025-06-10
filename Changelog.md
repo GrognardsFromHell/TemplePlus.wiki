@@ -675,25 +675,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.99 (Unreleased)**
-* Fixed lockup in the Zuggtmoy bargaining dialogue
-* New base classes now correctly getting starting equipment for exotic weapon proficiencies and weapon focus 
-* Disallowed dragging rolls during point buy (Atari bug 338)
-* Fixed a bug where ammo enhancements were applied to (possibly) throwable weapons
-* Improved Ray of Clumsiness description
-* The flat-footed condition no longer allows sneak attacks for creatures with uncanny dodge
-* Spells can be disabled for particular source books
-* Spells have been moved to the universal school where appropriate
-* Fixes a bug that caused the projectile animation to be skipped when making individual attacks as part of a full attack with crossbows
-* Trip check now displays touch attack misses
-* Untripable log text now correctly has a new line character in the combat log
-* The two-handed animation for one-handed weapons is no longer used when wielding an off hand weapon with a buckler.
-* Two weapon fighting toggle bug with bucklers is now fixed
-* Stricter rules enforcement:
-  * Reloading a heavy crossbow is a full round action, or a move action with Rapid Reload. Vanilla was move/free exactly like a light crossbow.
-  * Slings are now a weapon that requires loading, costing a move action (with no Rapid Reload according to the SRD)
-
-### **v1.0.98**
+### **v1.0.98 (Unreleased)**
 * Reworked armor check penalties to be more by the book, display correctly, and fix some incorrect bonuses on particular items
 * Fixed some odd behavior of racial penalties to already very low ability scores
 * Poison fixes
@@ -703,6 +685,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
     * Corrected Vrock spores ability to be more P&P accurate
     * Added an option to use `poisons.json` which will correct some poisons (e.g. the Moathouse snake has the wrong poison in vanilla)
 * Made Temple+ base classes able to get starting equipment, and added appropriate mes entries for some modules
+* Trip check now displays touch attack misses
+* Untripable log text now correctly has a new line character in the combat log
 * Fixed a bug where enchanted ammo was applied to every attack with a throwable weapon
 * Fixed Uncanny Dodge and Blind-Fight not protecting you from sneak attacks in relevant situations
 * Fixed a bug that was skipping ammo usage for crossbows during full attacks
@@ -711,7 +695,8 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Made equipping a buckler not uncheck two weapon fighting toggle
 * Made wearing a buckler not use two-handed weapon animations when two-weapon fighting
 * Fixed a dialogue loop during the Zuggtmoy fight
-
+* Disallowed dragging rolls during point buy (Atari bug 338)
+* Improved Ray of Clumsiness description
 
 ### **v1.0.97 (2025-03-23)**
 * Hotfix for NPC death crash
