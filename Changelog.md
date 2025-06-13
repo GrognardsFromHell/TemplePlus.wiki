@@ -697,6 +697,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Fixed a dialogue loop during the Zuggtmoy fight
 * Disallowed dragging rolls during point buy (Atari bug 338)
 * Improved Ray of Clumsiness description
+* Non-core spells can be enabled/disabled by source book in the configurator
 
 ### **v1.0.97 (2025-03-23)**
 * Hotfix for NPC death crash
