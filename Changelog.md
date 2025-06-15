@@ -686,7 +686,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
     * Added an option to use `poisons.json` which will correct some poisons (e.g. the Moathouse snake has the wrong poison in vanilla)
 * Made Temple+ base classes able to get starting equipment, and added appropriate mes entries for some modules
 * Trip check now displays touch attack misses
-* Untripable log text now correctly has a new line character in the combat log
+* Untrippable log text now correctly has a new line character in the combat log
 * Fixed a bug where enchanted ammo was applied to every attack with a throwable weapon
 * Fixed Uncanny Dodge and Blind-Fight not protecting you from sneak attacks in relevant situations
 * Fixed a bug that was skipping ammo usage for crossbows during full attacks
