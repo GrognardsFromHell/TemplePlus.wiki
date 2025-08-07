@@ -1,4 +1,4 @@
-**Current Release: 1.0.97**
+**Current Release: 1.0.98**
 
 # **Highlights**
 
@@ -675,7 +675,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
-### **v1.0.98 (Unreleased)**
+### **v1.0.98 (2025-09-06)**
 * Reworked armor check penalties to be more by the book, display correctly, and fix some incorrect bonuses on particular items
 * Fixed some odd behavior of racial penalties to already very low ability scores
 * Poison fixes
@@ -695,10 +695,10 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 * Made equipping a buckler not uncheck two weapon fighting toggle
 * Made wearing a buckler not use two-handed weapon animations when two-weapon fighting
 * Fixed a dialogue loop during the Zuggtmoy fight
-* Disallowed dragging rolls during point buy (Atari bug 338)
 * Improved Ray of Clumsiness description
 * Non-core spells can be enabled/disabled by source book in the configurator
 * Skirmish damage now correctly applies to weaponlike spells
+* Fixed a crash that sometimes happened during startup
 
 ### **v1.0.97 (2025-03-23)**
 * Hotfix for NPC death crash
