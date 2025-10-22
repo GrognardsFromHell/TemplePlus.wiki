@@ -675,6 +675,16 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <details open>
 <summary></summary>
 
+### **v1.0.99 (Unreleased)**
+* Made Widen Spell increase the range of cones and lines (and not increase the width of lines)
+* Various Silence spell fixes
+    * Avoid creatures becoming permanently silenced by checking spell resistance when _leaving_ the AoE
+    * On strict rules, spell resistance/save is only checked when directly targeted; there is no save/resistance to just being in an area of silence
+    * Casters no longer lose the ability to dismiss the Silence when leaving the AoE; dismiss actually works now
+    * Made Widen Spell affect the Silence AoE
+    * Avoid checking resistance/save on friendly targets to enable tactical use of mobile silence
+* Fixed a script error in Natural Bond that could cause some odd effects
+
 ### **v1.0.98 (2025-09-06)**
 * Reworked armor check penalties to be more by the book, display correctly, and fix some incorrect bonuses on particular items
 * Fixed some odd behavior of racial penalties to already very low ability scores
