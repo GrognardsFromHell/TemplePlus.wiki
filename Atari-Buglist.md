@@ -39,13 +39,17 @@ Bugs fixed in Temple+:
 150 - haste stacking  
 157 - Magic Circle vs Evil AoE  
 160 - Mind fog  
+161 - No interaction of Magic Missle with Mirror Image
 170 - Rays of Enfeeblement: cannot be empowered  
+171 - Ray of Enfeeblement stacks with itself
 179 - Shocking grasp d8  
 180 - Sleet Storm infinite AoO issue (same as 057 really)  
 184 - Stinking Cloud: Nauseated creatures still make Attacks of opportunity but not normal attacks.  
 209 - Calm Emotions particles (and other fubars...)  
 211 - Inspire Greatness particle fx stackage  
 267 - Necklace of Prayer Beads  
+274 - Moathouse viper deals the wrong kind of ability damage
+275 - Hydras have too few attack of opportunity
 280 - Enemy summons enmity (lack summoner factions)  
 294 - Heal spell hostility  
 343 - You can pick feat twice despite it being greyed out (by rightclick)  
@@ -72,6 +76,7 @@ Bugs fixed in Temple+:
 576 - Remove Fear doing nothing  
 582 - Gnome sorcerers are not proficient with small quarterstaffs
 583 - Chain lightning crash when large number of targets
+593 - Blinded creatures weren't limited to 1/2 movement
 
 
 <span style="color: #808080"><strong>001</strong>  
@@ -712,7 +717,7 @@ Unconfirmed
 <em><span style="color: #000066">Mind Fog: incorrectly rolling vs. fortitude. Saves not implemented (targets always get -10 will saves).</span></em>  
 
 <strong>161</strong>  
-Confirmed  
+Fixed: Temple+ 1.0.95  
 <em>Magic Missile: can't hit mirror images.</em>  
 
 <strong>162</strong>  
@@ -758,7 +763,7 @@ Cannot reproduce
 <em>Rays of Enfeeblement: cannot be empowered.</em>  
 
 <strong>171</strong>  
-Confirmed  
+Fixed: Temple+ 1.0.99  
 <em>Rays of Enfeeblement: should not stack. C. Also confirmed in the rules.</em>  
 
 <strong>172</strong>  
@@ -1165,11 +1170,11 @@ Fixed: Co8 3.0.3
 <em>Will o' the Wisps spell immunity not working.</em>  
 
 <strong>274</strong>  
-Confirmed  
+Fixed: Temple+ 1.0.98  
 <em>Snake venom (moathouse viper) is supposed to deal Con damage, but it deals Str damage.</em>  
 
 <strong>275</strong>  
-Confirmed  
+Fixed: Temple+ 1.0.94  
 <em>Hydras have one AoO per round. It should be one per head.</em>  
 
 <strong>276</strong>  
@@ -2381,7 +2386,7 @@ Unconfirmed
 <em>mobs shouldn't get attacks of opportunity <strong>591</strong>when blinded.</em>  
 
 <strong>593</strong>  
-Unconfirmed  
+Fixed: Temple+ 1.0.99  
 <em>You should move at half movement when blind.</em>  
 
 <strong>594</strong>  
