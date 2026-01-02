@@ -676,6 +676,7 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 <summary></summary>
 
 ### **v1.0.99 (Unreleased)**
+* Made INI parsing not crash when lines are longer than 128 characters.
 * Made Widen Spell increase the range of cones and lines (and not increase the width of lines)
 * Various Silence spell fixes
     * Avoid creatures becoming permanently silenced by checking spell resistance when _leaving_ the AoE
@@ -683,7 +684,32 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
     * Casters no longer lose the ability to dismiss the Silence when leaving the AoE; dismiss actually works now
     * Made Widen Spell affect the Silence AoE
     * Avoid checking resistance/save on friendly targets to enable tactical use of mobile silence
+    * Fixed particles to better match the real AoE.
 * Fixed a script error in Natural Bond that could cause some odd effects
+* Fixed many problems with conditions
+    * Holy Word and the like no longer keep causing saves on dead creatures, and have various other tweaks
+    * Uniformized stat caps (to 0) from helplessness conditions.
+    * Fixed some issues with Ghoul/Ghast paralysis. E.G. elves weren't actually immune to ghouls, and already being paralyzed would prevent them from further paralyzing you.
+    * Fixed summoned creatures to actually disappear when they are dispelled/die.
+    * Made Ray of Enfeeblement not stack (atari bug 171)
+    * Implemented penalties not reducing abilities below 1 _despite_ other damage.
+    * Implemented heal/restoration removing ability penalties.
+    * Fixed stun from stunning fist expiring early.
+    * Many more, see PR #892 for full details
+* Generalized `Any 30 Feet` targeting mode. Horrid Wilting is now properly `Any 60 Feet`. Magic Missile is `Any 15 Feet`.
+* Made it possible to award bonus skillpoints by responding to a D20Query, so e.g. racial bonus points are now programmable.
+* Fixed T+ classes getting extra weaponry from their class weapon proficiencies.
+* Fixed some inconsistent animations w/r/t off-hand weapon logic.
+* Fixed some problems introduced by reloading rework.
+    * Fixes ready vs. spell AI to actually reload before readying.
+    * Fixed an issue with full attacking with a crossbow and rapid reload
+* Made characters automatically reload if they end their turn with enough time to do so, so you can't forget.
+* Removed the 1d6 target cap for Color Spray (3.0 holdover).
+* Fixed some AoO logic that was causing a crash when retrieving a disarmed weapon.
+* Fixed calculation of ego XP in the log book. It was mistakenly multiplying XP-from-fights by the number of party members.
+* Made beguiler's bonus metamagic feats count as prerequisites for other feats.
+* Added an option to highlight containers when pressing tab, like the steam version.
+* Added Cacophonic Burst to the wizard spell list.
 
 ### **v1.0.98 (2025-09-06)**
 * Reworked armor check penalties to be more by the book, display correctly, and fix some incorrect bonuses on particular items
