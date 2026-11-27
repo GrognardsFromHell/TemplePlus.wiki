@@ -1,4 +1,4 @@
-**Current Release: 1.1.0**
+**Current Release: 1.1.1**
 
 # **Highlights**
 
@@ -674,6 +674,9 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 ## Change History
 <details open>
 <summary></summary>
+
+### **v1.1.1 (2026-11-27)**
+* Fixes summoned creatures disappearing when saving the game. A familiar or other summon could fade out and leave the party a few seconds after a save (reported by a Co8 player after updating to 1.1.0). Thanks to Codex for the fix: [#957](https://github.com/GrognardsFromHell/TemplePlus/pull/957).
 
 ### **v1.1.0 (2026-11-24)**
 * **New class: Dragon Disciple**
