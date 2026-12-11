@@ -1,4 +1,4 @@
-**Current Release: 1.1.1**
+**Current Release: 1.1.2**
 
 # **Highlights**
 
@@ -674,6 +674,11 @@ https://github.com/GrognardsFromHell/TemplePlus/wiki/Atari-Buglist
 ## Change History
 <details open>
 <summary></summary>
+
+### **v1.1.2 (2026-12-11)**
+* **DPI-aware window (`dpiAware`, on by default).** Fixes the game window being stretched and blurred by Windows display scaling (for example at 125%) since 1.1.1. The window now keeps the exact size you configured and renders sharply. Can be turned off in the configurator. ([#959](https://github.com/GrognardsFromHell/TemplePlus/issues/959))
+* **Lanczos2 upscale filter (`upscaleFilter`).** When the render resolution is smaller than the window, the image can now be upscaled with Lanczos2 for crisper text and UI edges than linear.
+* Configurator: the "linear filtering" checkbox is replaced by an Upscale filter dropdown (Linear, Nearest neighbor (pixelated), Lanczos), with tooltips for it and for DPI Aware. The legacy `upscaleLinearFiltering` setting is still honored. [#961](https://github.com/GrognardsFromHell/TemplePlus/pull/961)
 
 ### **v1.1.1 (2026-11-27)**
 * Fixes summoned creatures disappearing when saving the game. A familiar or other summon could fade out and leave the party a few seconds after a save (reported by a Co8 player after updating to 1.1.0). Thanks to Codex for the fix: [#957](https://github.com/GrognardsFromHell/TemplePlus/pull/957).
